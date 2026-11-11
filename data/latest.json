@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "date_hkt": "2026-11-11",
-  "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00",
+  "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00",
   "method": "public_rendered_pages_no_login",
-  "run_id": "43042126691",
-  "commit_sha": "1117ce6d62e3e94e1004715673b1e78d0f289c16",
+  "run_id": "43043223890",
+  "commit_sha": "a3ee1b4cda1ced7bc63a578fc831000c91a186eb",
   "status": "partial",
   "sources": [
     {
@@ -39,18 +39,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "作為北部多個新發展區公共交通骨幹的港鐵（00066）北環線，昨天獲政府批准項目第二部分財務安排，建造成本預算約548億元，連同項目第一部分，整個北環線造價862億元，當局稱比原先預算降低28%，即原先造價預算接近1200億元。同時，政府批准採用「鐵路加物業」模式向港鐵批出牛潭尾、新田、古洞北和凹頭新 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562338",
@@ -60,18 +60,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "今年尚有兩個月才結束，中國貿易順差已突破一萬億美元，超越去年十二個月累積創出的驕人紀錄。如此榮景，喜中藏憂，因為有可能由於貿易不平衡而造成國際摩擦，為方興未艾的保護主義添柴加火。不過有一點值得注意，中國十月出口金額遜預期，進口表現則勝預期，如果出口與進口的差距持續縮窄，可望紓緩貿易夥伴提高採取限制措 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562402",
@@ -80,18 +80,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "立法會的公眾關注度愈來愈低，一直是「老大難」問題，其中每周立法會大會的無約束力議員議案環節更是重災區。就連不少有主持會議經驗的資深議員都說，許多同儕的發言都欠缺焦點，不像辯論。不過，今日立法會大會議程中，由九龍西議員梁文廣動議的「優化公營房屋政策，促進市民向上流動」議案，當中提出有關「公屋富戶」的具 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562453",
@@ -101,18 +101,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "輝達創辦人黃仁勳陷美人計間諜疑雲，聲譽大損，國會及白宮加速推動3項法案，全面堵塞中國科企使用美國先進AI晶片的漏洞，當中包括監管境外遠端存儲（Remote Access）服務，換言之，東南亞的數據中心不能再租予中資使用。美國強硬的態度隨時引爆新一輪中美科技戰。 不論是拜登或是特朗普，一向對遠端存取保 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562457",
@@ -122,18 +122,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "11月10日，周二。美國國會中期選舉塵埃落定，民主黨重奪參眾兩院控制權，正式開啟「分治政府」（divided government）時代。政治版圖大洗牌引發華爾街劇烈震盪，連日大漲大跌，正好反映股市這台「投票機器」仍在高速運作。 急升暴挫總有「理由」，選後政治不確定性消除、「藍色海嘯」觸發AI監管疑 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557330",
@@ -142,18 +142,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "一男子在拍拖三周年，給網紅女友送上「驚喜禮物」，邊拍片邊冷靜地展示手機截圖「罪證」，踢爆對方偷情，頓成全城熱話。帖文兩日錄得400多萬次觀看，不僅傳遍華語地區，甚至衝出國際。萬萬料不到，「出軌」都有接力者，輝達（Nvidia）行政總裁黃仁勳日前承認對妻子不忠。 諾貝爾經濟學獎得主、美國經濟學家貝 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562340",
@@ -162,18 +162,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "港鐵（00066）同步推展多條新鐵路線構成沉重財政負擔，現有7個集中在北部都會區、大嶼山和屯門的新鐵路項目（計入北環線第一部分、未計第二部分），整體投資額已約1400億元，加上是次北環線第二部分造價548億元，以及未有明確造價的南港島線西段（高盛早前估約300億元），預計總資本開支將近2300億元。 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562341",
@@ -182,18 +182,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "金管局建議修訂《銀行業（資本）規則》，加強銀行業對北部都會區（北都）項目的融資支持，指定包括11間專上院校和3間園區公司的政府關聯機構為「本地公營單位」。此舉有助降低銀行資金成本，促進相關機構獲取銀行融資，以加速落實北都項目。 11院校3園區公司列公營單位 據了解，現時獲指定為「本地公營單位」的機構 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562342",
@@ -203,18 +203,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "美國10月份通脹較預期熾熱，加上聯儲局官員放鷹，令美國加息預期升溫，美股反彈告一段落，道指周二回吐逾400點後收窄跌勢；現貨金價一度重挫3.08%，低見每盎斯4013.72美元。 道指曾跌412 輝達未止瀉 道指低開226點後，跌幅擴大至最多412點，最低報51977點，標指曾降1.05%，以科技股 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562343",
@@ -223,18 +223,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "美國中期選舉後民主黨掌控國會，市場憂慮當地人工智能（AI）數據中心建設步伐會因此受限。富達認為市場對此過分憂慮，預期到2028年才會看到當地數據中心落成減慢，美國AI資本開支周期短期前景料大致維持不變。至於中美在AI領域的競爭合作，將取決於兩國元首會面結果。 富達國際宏觀經濟策略師Ashray ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562344",
@@ -243,18 +243,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "亞太區股市昨跟隨美股反彈，韓股進賬約4.5%，日股及台股分別升逾2%，港股高收逾百點。全球半導體股大反撲，加上美國人工智能（AI）公司Anthropic預期將於11月26日在納斯特上市，引發本港上市相關股份炒上。 智譜及天數智芯飆逾一成 恒指昨高開172點後，早段升幅一度擴大至226點，高見2467 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562345",
@@ -264,18 +264,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "中美科技角力持續，儘管近年內地科企正努力擺脫對輝達（Nvidia）晶片的依賴，惟據彭博報道，內地人工智能（AI）企業月之暗面（Moonshot），仍嘗試繞過美國限制，取得輝達先進晶片的使用權；報道引述北京監管機構接獲的文件顯示，月之暗面在今年8月簽署合約，租用32部超微電腦（Super Micro ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562346",
@@ -284,18 +284,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "花旗發表報告指出，隨着本港住宅供應減少、用家自住需求持續增長，以及租金和樓價上漲，明年發展商將跑贏收租股成為行業領先者，獲取更高的利潤率、現金流及每股資產淨值釋放。該行維持預測明年本港樓價升6%，料新樓銷量約2.2萬伙，落成量約1.5萬至1.6萬伙。 明年料成地產股領頭羊 該行明年首選目標依序為住宅 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562347",
@@ -305,18 +305,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "阿里巴巴（09988）公布，港交所已確認該公司可以分拆旗下半導體子公司平頭哥在主板上市。平頭哥為中國一家領先的全棧數據中心晶片供應商，該等晶片可實現系統級算力解決方案。分拆完成後，預期平頭哥將繼續為阿里巴巴的子公司。 阿里巴巴表示，平頭哥於今年9月11日以保密形式向港交所（00388）遞交上市申請表 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562451",
@@ -325,18 +325,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "美國中期選舉民主黨重奪國會兩院控制權後，市場焦點都放在人工智能（AI）數據中心發展及整個AI板塊之上，導致華爾街股市大幅波動；同樣與總統特朗普施政相關的油價亦顯著回落，紐約期油上周暴瀉12.76%下乏力反彈，昨天亞洲時段跌至每桶85美元邊緣。 美國夥以色列進襲伊朗刺激油價爆升，戰事被視為共和黨選舉失 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562454",
@@ -346,18 +346,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "輝達（Nvidia）CEO黃仁勳與黃樂（Alice Huang）的婚外情，成為全球關注的「大花生」。不過，在這粒大花生背後，為何會在此時此刻被揭露，以及之後會如何影響中國AI產業發展，似乎還沒有拆解得太透徹。 黃仁勳與黃樂的關係，似乎在業內而言是「公開的秘密」。今年5月沽空機構Culper ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562455",
@@ -367,18 +367,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "無論是執教NBA球隊，還是帶領英超豪門，主帥最忌的從來不只是輸掉一場比賽，而是頭號球星在場外捲入風波。輝達（Nvidia）當下面對的，正是這種「場外事故」風險。黃仁勳日前向員工承認婚外情，涉事對象Alice Huang被指與中國情報網絡有關。她曾任董事的新加坡公司，亦據稱曾購入大量輝達晶片，再租予阿 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562458",
@@ -387,18 +387,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "港股昨回升108點，全日高低波幅只有204點，燭身呈待變的陀螺狀，上周四盤中勁升952點的高位24871點為短期阻力，可看200天線約25200點能否突破，否則不排除要回落至兩萬四，甚至回補上升裂口底23919點。慢步隨機指數%K快線升至81，開始超買，現水平開好倉要三思，恒指輪證暫時不好操作。 大 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562460",
@@ -408,18 +408,18 @@
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "日本動畫《FX戰士久留美》講少女炒外滙，觀眾卻懷疑她連台股也一起炒散。截至11月5日，6個首播日有5天台股下跌，網民於是戲稱「播一集，跌一次」，是新一代丁蟹效應。秋官的股災代言人席位，原來也有跨海而來的接班人。 「秋官效應」有跨海接班人 香港人對這種故事並不陌生。1992年《大時代》之後，秋官便長 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562461",
@@ -428,18 +428,18 @@
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "publication_time": "2026-11-11",
+      "publication_time_verified": true,
+      "publication_precision": "date",
+      "publication_evidence": "2026年11月11日",
+      "text_access": "public_summary",
+      "summary": "在AI發展帶動下，環球存儲晶片需求緊張，手機等電子產品所使用的記憶體價格亦隨之飆升。為緩解成本壓力，部分廠商開始使用回收的舊記憶體。有行業統計報告預測，明年智能手機市場使用回收記憶體的佔比可能升至近一成，廉價入門級手機將成為重災區。 記憶體成本佔比升至40% 美國民主黨獲勝中期選舉後，不少人擔心當地 ...",
       "full_text_verified": false,
-      "article_access": "headline_only",
+      "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562463",
@@ -459,7 +459,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562464",
@@ -479,7 +479,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562466",
@@ -499,7 +499,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562465",
@@ -519,7 +519,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562467",
@@ -539,7 +539,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562474",
@@ -559,7 +559,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562452",
@@ -579,7 +579,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562456",
@@ -599,7 +599,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562469",
@@ -619,7 +619,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562470",
@@ -639,7 +639,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562471",
@@ -659,7 +659,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562472",
@@ -679,7 +679,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562473",
@@ -699,7 +699,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562459",
@@ -719,7 +719,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562462",
@@ -739,7 +739,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562468",
@@ -759,7 +759,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562640",
@@ -779,7 +779,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562403",
@@ -799,7 +799,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562404",
@@ -819,7 +819,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562405",
@@ -839,7 +839,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562406",
@@ -860,7 +860,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562407",
@@ -880,7 +880,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562348",
@@ -901,7 +901,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562349",
@@ -922,7 +922,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562350",
@@ -943,7 +943,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562351",
@@ -964,7 +964,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562352",
@@ -985,7 +985,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562356",
@@ -1006,7 +1006,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562357",
@@ -1027,7 +1027,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562358",
@@ -1048,7 +1048,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562359",
@@ -1069,7 +1069,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562360",
@@ -1090,7 +1090,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562361",
@@ -1111,7 +1111,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562362",
@@ -1132,7 +1132,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562364",
@@ -1153,7 +1153,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562365",
@@ -1174,7 +1174,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562366",
@@ -1195,7 +1195,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562367",
@@ -1216,7 +1216,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562368",
@@ -1237,7 +1237,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562369",
@@ -1258,7 +1258,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562370",
@@ -1279,7 +1279,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562371",
@@ -1300,7 +1300,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562372",
@@ -1320,7 +1320,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562373",
@@ -1340,7 +1340,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562374",
@@ -1360,7 +1360,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562375",
@@ -1380,7 +1380,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562378",
@@ -1400,7 +1400,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562379",
@@ -1420,7 +1420,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562380",
@@ -1440,7 +1440,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562381",
@@ -1460,7 +1460,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562382",
@@ -1480,7 +1480,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562383",
@@ -1500,7 +1500,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562384",
@@ -1520,7 +1520,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562385",
@@ -1540,7 +1540,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562388",
@@ -1560,7 +1560,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562389",
@@ -1580,7 +1580,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562390",
@@ -1600,7 +1600,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562391",
@@ -1620,7 +1620,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562392",
@@ -1640,7 +1640,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562393",
@@ -1660,7 +1660,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562394",
@@ -1680,7 +1680,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562395",
@@ -1700,7 +1700,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562396",
@@ -1720,7 +1720,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562397",
@@ -1740,7 +1740,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562398",
@@ -1760,7 +1760,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562399",
@@ -1780,7 +1780,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562400",
@@ -1800,7 +1800,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562401",
@@ -1820,7 +1820,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562408",
@@ -1840,7 +1840,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562409",
@@ -1860,7 +1860,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562410",
@@ -1880,7 +1880,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562411",
@@ -1900,7 +1900,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562414",
@@ -1920,7 +1920,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562415",
@@ -1940,7 +1940,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562416",
@@ -1960,7 +1960,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562417",
@@ -1980,7 +1980,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562418",
@@ -2001,7 +2001,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562419",
@@ -2021,7 +2021,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562420",
@@ -2041,7 +2041,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562421",
@@ -2061,7 +2061,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562422",
@@ -2081,7 +2081,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562423",
@@ -2101,7 +2101,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562425",
@@ -2121,7 +2121,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562426",
@@ -2141,7 +2141,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562427",
@@ -2161,7 +2161,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562428",
@@ -2181,7 +2181,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562429",
@@ -2201,7 +2201,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562430",
@@ -2221,7 +2221,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562431",
@@ -2241,7 +2241,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562432",
@@ -2261,7 +2261,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562433",
@@ -2281,7 +2281,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562434",
@@ -2301,7 +2301,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562435",
@@ -2321,7 +2321,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562436",
@@ -2341,7 +2341,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562437",
@@ -2361,7 +2361,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562438",
@@ -2381,7 +2381,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557331",
@@ -2401,7 +2401,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557332",
@@ -2421,7 +2421,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557333",
@@ -2441,7 +2441,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557334",
@@ -2461,7 +2461,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557335",
@@ -2481,7 +2481,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4554479",
@@ -2501,7 +2501,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557337",
@@ -2521,7 +2521,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557338",
@@ -2541,7 +2541,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557339",
@@ -2561,7 +2561,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557340",
@@ -2581,7 +2581,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557341",
@@ -2601,7 +2601,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557342",
@@ -2621,7 +2621,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557345",
@@ -2641,7 +2641,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557346",
@@ -2661,7 +2661,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557347",
@@ -2681,7 +2681,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557348",
@@ -2701,7 +2701,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557349",
@@ -2721,7 +2721,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557350",
@@ -2741,7 +2741,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557351",
@@ -2761,7 +2761,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557352",
@@ -2781,7 +2781,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557353",
@@ -2801,7 +2801,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557354",
@@ -2821,7 +2821,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557355",
@@ -2841,7 +2841,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4557356",
@@ -2861,7 +2861,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562873",
@@ -2881,7 +2881,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4563597",
@@ -2901,7 +2901,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4563513",
@@ -2921,7 +2921,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4563476",
@@ -2941,7 +2941,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4563222",
@@ -2961,7 +2961,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4563088",
@@ -2981,7 +2981,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562871",
@@ -3001,7 +3001,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562858",
@@ -3021,7 +3021,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562840",
@@ -3041,7 +3041,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562830",
@@ -3061,7 +3061,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562821",
@@ -3081,7 +3081,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562808",
@@ -3101,7 +3101,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562800",
@@ -3121,7 +3121,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562776",
@@ -3141,7 +3141,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562771",
@@ -3161,7 +3161,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562766",
@@ -3181,7 +3181,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562749",
@@ -3201,7 +3201,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562733",
@@ -3221,7 +3221,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562744",
@@ -3241,7 +3241,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562700",
@@ -3261,7 +3261,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562680",
@@ -3281,7 +3281,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562624",
@@ -3301,7 +3301,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562542",
@@ -3321,7 +3321,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562533",
@@ -3341,7 +3341,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562527",
@@ -3361,7 +3361,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562331",
@@ -3381,7 +3381,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562826",
@@ -3401,7 +3401,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562849",
@@ -3421,7 +3421,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562852",
@@ -3441,7 +3441,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562868",
@@ -3461,7 +3461,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562832",
@@ -3481,7 +3481,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4562791",
@@ -3501,47 +3501,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
-    },
-    {
-      "article_id": "4562845",
-      "title": "大埔中心兩房39年升值14倍",
-      "url": "https://www.hkej.com/instantnews/property/article/4562845/%E5%A4%A7%E5%9F%94%E4%B8%AD%E5%BF%83%E5%85%A9%E6%88%BF39%E5%B9%B4%E5%8D%87%E5%80%BC14%E5%80%8D",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
-    },
-    {
-      "article_id": "4563093",
-      "title": "香港國際警務學院成立 李家超:維護全球安全至關重要",
-      "url": "https://www.hkej.com/instantnews/current/article/4563093/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%AD%A6%E5%8B%99%E5%AD%B8%E9%99%A2%E6%88%90%E7%AB%8B+%E6%9D%8E%E5%AE%B6%E8%B6%85%3A%E7%B6%AD%E8%AD%B7%E5%85%A8%E7%90%83%E5%AE%89%E5%85%A8%E8%87%B3%E9%97%9C%E9%87%8D%E8%A6%81",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     },
     {
       "article_id": "4563163",
@@ -3561,7 +3521,47 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-11T14:49:12.593037+00:00"
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
+    },
+    {
+      "article_id": "4563093",
+      "title": "香港國際警務學院成立 李家超:維護全球安全至關重要",
+      "url": "https://www.hkej.com/instantnews/current/article/4563093/%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%AD%A6%E5%8B%99%E5%AD%B8%E9%99%A2%E6%88%90%E7%AB%8B+%E6%9D%8E%E5%AE%B6%E8%B6%85%3A%E7%B6%AD%E8%AD%B7%E5%85%A8%E7%90%83%E5%AE%89%E5%85%A8%E8%87%B3%E9%97%9C%E9%87%8D%E8%A6%81",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
+    },
+    {
+      "article_id": "4562845",
+      "title": "大埔中心兩房39年升值14倍",
+      "url": "https://www.hkej.com/instantnews/property/article/4562845/%E5%A4%A7%E5%9F%94%E4%B8%AD%E5%BF%83%E5%85%A9%E6%88%BF39%E5%B9%B4%E5%8D%87%E5%80%BC14%E5%80%8D",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-11T14:55:55.197946+00:00"
     }
   ],
   "duplicates_removed": 89,
@@ -3570,13 +3570,14 @@
   "truncated": false,
   "count": 175,
   "links_verified": 40,
-  "publication_dates_verified": 0,
+  "publication_dates_verified": 20,
   "article_dates": {
-    "unknown": 175
+    "2026-11-11": 20,
+    "unknown": 155
   },
   "access_counts": {
-    "headline_only": 130,
-    "public_summary": 45
+    "public_summary": 65,
+    "headline_only": 110
   },
   "source_success_rate": 1.0
 }
