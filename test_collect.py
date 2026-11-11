@@ -5,6 +5,15 @@ import collect
 
 
 class PublicMetadataTests(unittest.TestCase):
+    def test_hkej_rendered_article_date_and_subscriber_excerpt(self):
+        html = '<div id="article-detail-wrapper"><p id="date">2026年11月11日</p><h1 id="article-title">測試文章</h1></div><footer>2025年1月1日</footer>'
+        body = '2026年11月11日\n測試文章\n放大圖片 / 顯示原圖\n可公開讀取的新聞節錄 ...\n（節錄）'
+        result = collect.parse_article(html, body + '\n訂戶\n登入', body)
+        self.assertEqual(result['publication_time'], '2026-11-11')
+        self.assertEqual(result['article_access'], 'login_or_paywall')
+        self.assertEqual(result['public_excerpt'], '可公開讀取的新聞節錄 ...')
+        self.assertFalse(result['full_text_verified'])
+
     def test_stock_listing_preserves_public_summary(self):
         html = '<div class="hkej_toc_listingAll_news2_2014"><h3><a href="/instantnews/stock/article/54321/x">港股新聞</a></h3><p class="hkej_toc_listingAll_news2_recap_2014">公開股票新聞摘要 ... <a>全文</a></p><span class="hkej_toc_top2_timeStamp_2014">18:40</span></div>'
         rows, _ = collect.parse_listing(html, 'instant_stock')
