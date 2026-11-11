@@ -1,0 +1,11 @@
+{
+  "run_id": 43042126691,
+  "run_attempt": "1",
+  "run_url": "https://github.com/anthonylam1030/hkej-news-monitor/actions/runs/43042126691",
+  "artifact_url": "https://github.com/anthonylam1030/hkej-news-monitor/actions/runs/43042126691/artifacts/13865841518",
+  "status": "success",
+  "collection_status": "partial",
+  "article_count": 175,
+  "finished_at_utc": "2026-11-11T14:51:01.402Z",
+  "commit_sha": "1117ce6d62e3e94e1004715673b1e78d0f289c16"
+}
