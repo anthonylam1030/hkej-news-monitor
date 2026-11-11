@@ -102,7 +102,7 @@ def parse_listing(html, source):
 def parse_article(html, visible_text, visible_body):
     soup = BeautifulSoup(html, 'html.parser')
     result = dict(publication_time='', publication_precision='', publication_evidence='',
-                  article_access='headline_only', full_text_verified=False)
+                  article_access='headline_only', full_text_verified=False, public_excerpt='')
     for selector in ('meta[property="article:published_time"]', 'meta[name="datePublished"]',
                      'time[datetime]'):
         node = soup.select_one(selector)
@@ -115,15 +115,25 @@ def parse_article(html, visible_text, visible_body):
                 break
     if not result['publication_time']:
         # Narrow article date elements; never use unrelated page/footer dates.
-        for node in soup.select('.article_date, .article-date, #article_date, #articleDate, .dateTime, .article_time'):
+        for node in soup.select('#article-detail-wrapper #date, .article_date, .article-date, #article_date, #articleDate, .dateTime, .article_time'):
             raw = node.get_text(' ', strip=True)
             date, precision = parse_date(raw)
             if date:
                 result.update(publication_time=date, publication_precision=precision,
                               publication_evidence=raw)
                 break
-    paywall = any(x in visible_text for x in ('訂閱閱讀全文', '登入閱讀全文', '訂戶專享',
-                  '訂戶專用', '訂戶全文', '請先登入', '請登入或訂閱', '訂閱後閱讀'))
+    # Only the rendered public excerpt is retained; the subscriber gate is never opened.
+    heading = soup.select_one('#article-title')
+    if heading and '（節錄）' in visible_body:
+        title = clean(heading.get_text(' ', strip=True))
+        body = clean(visible_body)
+        if title in body:
+            excerpt = body.split(title, 1)[1].split('（節錄）', 1)[0]
+            excerpt = excerpt.replace('放大圖片 / 顯示原圖', '').strip()
+            result['public_excerpt'] = excerpt[:350]
+    paywall = ('（節錄）' in visible_body or bool(re.search(r'訂戶\s*登入', visible_text))
+               or any(x in visible_text for x in ('訂閱閱讀全文', '登入閱讀全文', '訂戶專享',
+                  '訂戶專用', '訂戶全文', '請先登入', '請登入或訂閱', '訂閱後閱讀')))
     if paywall:
         result['article_access'] = 'login_or_paywall'
     elif (soup.select_one('meta[itemprop="isAccessibleForFree"][content="true"]')
@@ -266,13 +276,16 @@ def main():
                     blocked = error in ('bot_restriction', 'rate_limited')
                     continue
                 body = ''
-                for selector in ('.article-content', '#article-content', '.article_content',
+                for selector in ('#article-detail-wrapper', '.article-content', '#article-content', '.article_content',
                                  '#article_content', '.articleText', '#articleText'):
                     node = page.locator(selector)
                     if node.count() == 1 and node.is_visible():
                         body = node.inner_text(timeout=3000)
                         break
                 result = parse_article(html, text, body)
+                excerpt = result.pop('public_excerpt')
+                if excerpt and len(excerpt) > len(row['summary']):
+                    row.update(summary=excerpt, text_access='public_summary')
                 row.update(result, link_verified=True,
                            publication_time_verified=bool(result['publication_time']))
                 if result['full_text_verified']:
