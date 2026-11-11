@@ -204,7 +204,7 @@ def main():
     deadline = time.monotonic() + 360
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
+            browser = p.chromium.launch(headless=True, **({'channel': os.environ['PLAYWRIGHT_CHANNEL']} if os.getenv('PLAYWRIGHT_CHANNEL') else {}))
             context = browser.new_context(locale='zh-HK', timezone_id='Asia/Hong_Kong')
             # Reduce bandwidth; scripts remain enabled and identity is unmodified.
             context.route('**/*', lambda route: route.abort() if route.request.resource_type in
