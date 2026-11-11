@@ -3,6 +3,10 @@ on:
   push:
     paths:
       - '.github/workflows/daily.yml'
+      - 'collect.py'
+      - 'test_collect.py'
+      - 'validate_output.py'
+      - 'requirements.txt'
   schedule:
     - cron: '30 22 * * *' # Daily 06:30 Asia/Hong_Kong, previous UTC day
   workflow_dispatch:
