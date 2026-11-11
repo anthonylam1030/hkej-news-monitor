@@ -1,27 +1,86 @@
 name: HKEJ public news monitor
 on:
   schedule:
-    - cron: '30 22 * * *' # 06:30 HKT (UTC+8), next calendar day
+    - cron: '30 22 * * *' # Daily 06:30 Asia/Hong_Kong, previous UTC day
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: hkej-public-collector
+  cancel-in-progress: false
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write # Persist public metadata privately; no external service or PAT.
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: pip
-      - run: pip install -r requirements.txt
-      - run: python -m playwright install --with-deps chromium
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Install Chromium
+        run: python -m playwright install --with-deps chromium
+      - name: Test metadata safety and parsing
+        run: python -m unittest discover -v
       - name: Collect public articles only
         run: python collect.py
-      - uses: actions/upload-artifact@v4
+      - name: Validate JSON and CSV
+        run: python validate_output.py
+      - name: Upload news and diagnostic logs
+        id: artifact
         if: always()
+        uses: actions/upload-artifact@v4
         with:
-          name: hkej-news-${{ github.run_id }}
+          name: hkej-news-${{ github.run_id }}-${{ github.run_attempt }}
           path: output/
-          retention-days: 30
+          if-no-files-found: error
+          retention-days: 7
+      - name: Publish latest public metadata to private repository
+        if: success()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const {owner, repo} = context.repo;
+            const latest = JSON.parse(fs.readFileSync('output/latest.json', 'utf8'));
+            if (!latest.count || latest.status === 'failed') throw new Error('Refusing empty/failed handoff');
+            const {data: ref} = await github.rest.git.getRef({owner, repo, ref: 'heads/main'});
+            const {data: head} = await github.rest.git.getCommit({owner, repo, commit_sha: ref.object.sha});
+            const tree = ['latest.json', 'latest.csv', 'summary.md'].map(name => ({
+              path: `data/${name}`, mode: '100644', type: 'blob',
+              content: fs.readFileSync(`output/${name}`, 'utf8')
+            }));
+            const {data: newTree} = await github.rest.git.createTree({owner, repo, base_tree: head.tree.sha, tree});
+            const {data: commit} = await github.rest.git.createCommit({owner, repo,
+              message: `Update public news ${latest.date_hkt} (run ${context.runId})`,
+              tree: newTree.sha, parents: [head.sha]});
+            await github.rest.git.updateRef({owner, repo, ref: 'heads/main', sha: commit.sha, force: false});
+            core.notice(`Private handoff updated: data/latest.json, commit ${commit.sha}`);
+      - name: Write run summary and failure warning
+        if: always()
+        env:
+          ARTIFACT_URL: ${{ steps.artifact.outputs.artifact-url }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          summary = Path('output/summary.md')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              f.write(summary.read_text(encoding='utf-8') if summary.exists() else '# Collection did not produce output\n')
+              f.write('\nWorkflow job status: **' + os.environ['JOB_STATUS'] + '**\n')
+              url = os.environ.get('ARTIFACT_URL', '')
+              f.write('\n[Download JSON, CSV and logs](' + url + ')\n' if url else '\n**Artifact unavailable: inspect upload step.**\n')
+              f.write('\n[Latest private data](https://github.com/' + os.environ['GITHUB_REPOSITORY'] + '/tree/main/data)\n')
+          if os.environ['JOB_STATUS'] != 'success':
+              print('::error::HKEJ monitor failed. Inspect artifact and logs; do not treat previous private data as today\'s news.')
+          PY
