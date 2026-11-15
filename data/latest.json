@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "date_hkt": "2026-11-14",
-  "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00",
+  "date_hkt": "2026-11-15",
+  "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00",
   "method": "public_rendered_pages_no_login",
-  "run_id": "43547130131",
-  "commit_sha": "e0fa11c08fb959aef0bb3a03ea7fffae67bf7365",
+  "run_id": "43665820880",
+  "commit_sha": "548933136a16cb8f09d446941342b827c834bed9",
   "status": "partial",
   "sources": [
     {
@@ -25,7 +25,7 @@
       "source": "instant_stock",
       "url": "https://www.hkej.com/instantnews/stock",
       "status": "success",
-      "count": 35,
+      "count": 30,
       "http_status": 200
     }
   ],
@@ -50,7 +50,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565194",
@@ -71,7 +71,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565295",
@@ -92,7 +92,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559751",
@@ -112,7 +112,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565196",
@@ -133,7 +133,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565197",
@@ -153,7 +153,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565198",
@@ -174,7 +174,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565199",
@@ -195,7 +195,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565200",
@@ -216,7 +216,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565201",
@@ -237,7 +237,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565202",
@@ -258,7 +258,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565203",
@@ -279,7 +279,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565293",
@@ -300,7 +300,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565296",
@@ -321,7 +321,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565297",
@@ -341,7 +341,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565302",
@@ -362,7 +362,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565303",
@@ -382,7 +382,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565304",
@@ -403,7 +403,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565305",
@@ -423,7 +423,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565306",
@@ -443,7 +443,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565307",
@@ -463,7 +463,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565308",
@@ -483,7 +483,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565309",
@@ -503,7 +503,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565577",
@@ -523,7 +523,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565311",
@@ -543,7 +543,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565313",
@@ -563,7 +563,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565315",
@@ -583,7 +583,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565294",
@@ -603,7 +603,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565298",
@@ -623,7 +623,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565299",
@@ -643,7 +643,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565301",
@@ -663,7 +663,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565300",
@@ -683,7 +683,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565310",
@@ -703,7 +703,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565312",
@@ -723,7 +723,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565314",
@@ -743,7 +743,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565316",
@@ -763,7 +763,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565617",
@@ -783,7 +783,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565317",
@@ -803,7 +803,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565318",
@@ -823,7 +823,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565319",
@@ -843,7 +843,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565320",
@@ -863,7 +863,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565321",
@@ -883,7 +883,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565322",
@@ -903,7 +903,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565248",
@@ -924,7 +924,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565249",
@@ -944,7 +944,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565250",
@@ -964,7 +964,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565204",
@@ -985,7 +985,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565205",
@@ -1006,7 +1006,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565206",
@@ -1027,7 +1027,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565207",
@@ -1048,7 +1048,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565208",
@@ -1069,7 +1069,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565209",
@@ -1090,7 +1090,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565210",
@@ -1111,7 +1111,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565212",
@@ -1132,7 +1132,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565213",
@@ -1153,7 +1153,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565214",
@@ -1174,7 +1174,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565216",
@@ -1195,7 +1195,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565217",
@@ -1216,7 +1216,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565218",
@@ -1237,7 +1237,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565219",
@@ -1258,7 +1258,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565220",
@@ -1279,7 +1279,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565221",
@@ -1300,7 +1300,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565237",
@@ -1320,7 +1320,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565238",
@@ -1340,7 +1340,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565239",
@@ -1360,7 +1360,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565240",
@@ -1380,7 +1380,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565241",
@@ -1400,7 +1400,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565242",
@@ -1420,7 +1420,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565243",
@@ -1440,7 +1440,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565245",
@@ -1460,7 +1460,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565246",
@@ -1480,7 +1480,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565247",
@@ -1500,7 +1500,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565222",
@@ -1520,7 +1520,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565223",
@@ -1540,7 +1540,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565224",
@@ -1560,7 +1560,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565225",
@@ -1580,7 +1580,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565226",
@@ -1600,7 +1600,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565227",
@@ -1620,7 +1620,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565228",
@@ -1640,7 +1640,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565230",
@@ -1660,7 +1660,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565231",
@@ -1680,7 +1680,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565232",
@@ -1700,7 +1700,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565233",
@@ -1720,7 +1720,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565234",
@@ -1740,7 +1740,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565235",
@@ -1760,7 +1760,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565236",
@@ -1780,7 +1780,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565251",
@@ -1800,7 +1800,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565252",
@@ -1820,7 +1820,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565253",
@@ -1840,7 +1840,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565256",
@@ -1860,7 +1860,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565254",
@@ -1880,7 +1880,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565255",
@@ -1900,7 +1900,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565260",
@@ -1920,7 +1920,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565261",
@@ -1940,7 +1940,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565262",
@@ -1960,7 +1960,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565263",
@@ -1980,7 +1980,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565264",
@@ -2000,7 +2000,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565265",
@@ -2020,7 +2020,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565266",
@@ -2040,7 +2040,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565267",
@@ -2060,7 +2060,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565268",
@@ -2080,7 +2080,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565269",
@@ -2100,7 +2100,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565270",
@@ -2120,7 +2120,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565271",
@@ -2140,7 +2140,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565273",
@@ -2160,7 +2160,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565274",
@@ -2180,7 +2180,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565275",
@@ -2200,7 +2200,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565276",
@@ -2220,7 +2220,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565277",
@@ -2240,7 +2240,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565278",
@@ -2260,7 +2260,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565280",
@@ -2280,7 +2280,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565281",
@@ -2300,7 +2300,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565282",
@@ -2320,7 +2320,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565283",
@@ -2340,7 +2340,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565284",
@@ -2360,7 +2360,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559717",
@@ -2380,7 +2380,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559718",
@@ -2400,7 +2400,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559719",
@@ -2420,7 +2420,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559720",
@@ -2440,7 +2440,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559721",
@@ -2460,7 +2460,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559723",
@@ -2480,7 +2480,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559724",
@@ -2500,7 +2500,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559725",
@@ -2520,7 +2520,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565007",
@@ -2540,7 +2540,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559727",
@@ -2560,7 +2560,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559728",
@@ -2580,7 +2580,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559729",
@@ -2600,7 +2600,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559730",
@@ -2620,7 +2620,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559731",
@@ -2640,7 +2640,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559732",
@@ -2660,7 +2660,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559733",
@@ -2680,7 +2680,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559734",
@@ -2700,7 +2700,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559735",
@@ -2720,7 +2720,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559736",
@@ -2740,7 +2740,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559737",
@@ -2760,7 +2760,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559738",
@@ -2780,7 +2780,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559739",
@@ -2800,7 +2800,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559740",
@@ -2820,7 +2820,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559741",
@@ -2840,7 +2840,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559742",
@@ -2860,7 +2860,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559743",
@@ -2880,7 +2880,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559744",
@@ -2900,7 +2900,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559746",
@@ -2920,7 +2920,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559750",
@@ -2940,7 +2940,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559752",
@@ -2960,7 +2960,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4559753",
@@ -2980,7 +2980,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564824",
@@ -3000,7 +3000,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565633",
@@ -3020,7 +3020,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565622",
@@ -3040,7 +3040,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565576",
@@ -3060,7 +3060,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565539",
@@ -3080,7 +3080,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565412",
@@ -3100,7 +3100,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565423",
@@ -3120,7 +3120,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565397",
@@ -3140,7 +3140,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4565037",
@@ -3160,7 +3160,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564825",
@@ -3180,7 +3180,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564769",
@@ -3200,7 +3200,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564770",
@@ -3220,7 +3220,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564715",
@@ -3240,7 +3240,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564694",
@@ -3260,7 +3260,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564690",
@@ -3280,7 +3280,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564679",
@@ -3300,7 +3300,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564663",
@@ -3320,7 +3320,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564659",
@@ -3340,7 +3340,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564647",
@@ -3360,7 +3360,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564644",
@@ -3380,7 +3380,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564623",
@@ -3400,7 +3400,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4563784",
@@ -3420,7 +3420,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564616",
@@ -3440,7 +3440,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564602",
@@ -3460,7 +3460,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564451",
@@ -3480,7 +3480,7 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
       "article_id": "4564452",
@@ -3500,12 +3500,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
-      "article_id": "4565628",
-      "title": "美國聯邦航管局發布全國性地面停飛指令",
-      "url": "https://www.hkej.com/instantnews/current/article/4565628/%E7%BE%8E%E5%9C%8B%E8%81%AF%E9%82%A6%E8%88%AA%E7%AE%A1%E5%B1%80%E7%99%BC%E5%B8%83%E5%85%A8%E5%9C%8B%E6%80%A7%E5%9C%B0%E9%9D%A2%E5%81%9C%E9%A3%9B%E6%8C%87%E4%BB%A4",
+      "article_id": "4564504",
+      "title": "市建局削賠償 舊樓價值動搖",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4564504/%E5%B8%82%E5%BB%BA%E5%B1%80%E5%89%8A%E8%B3%A0%E5%84%9F+%E8%88%8A%E6%A8%93%E5%83%B9%E5%80%BC%E5%8B%95%E6%90%96",
       "source_sections": [
         "instant_stock"
       ],
@@ -3520,12 +3520,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
-      "article_id": "4565615",
-      "title": "黃仁勳出軌丨輝達CEO繼任人選浮現 董事會接洽Arm主管哈斯",
-      "url": "https://www.hkej.com/instantnews/international/article/4565615/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%87%BA%E8%BB%8C%E4%B8%A8%E8%BC%9D%E9%81%94CEO%E7%B9%BC%E4%BB%BB%E4%BA%BA%E9%81%B8%E6%B5%AE%E7%8F%BE+%E8%91%A3%E4%BA%8B%E6%9C%83%E6%8E%A5%E6%B4%BDArm%E4%B8%BB%E7%AE%A1%E5%93%88%E6%96%AF",
+      "article_id": "4565652",
+      "title": "維港泳今早舉行 海陸交通有特別安排",
+      "url": "https://www.hkej.com/instantnews/current/article/4565652/%E7%B6%AD%E6%B8%AF%E6%B3%B3%E4%BB%8A%E6%97%A9%E8%88%89%E8%A1%8C+%E6%B5%B7%E9%99%B8%E4%BA%A4%E9%80%9A%E6%9C%89%E7%89%B9%E5%88%A5%E5%AE%89%E6%8E%92",
       "source_sections": [
         "instant_stock"
       ],
@@ -3540,12 +3540,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
-      "article_id": "4565560",
-      "title": "美股走勢丨PPI低預期 道指早段升逾百點",
-      "url": "https://www.hkej.com/instantnews/international/article/4565560/%E7%BE%8E%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8PPI%E4%BD%8E%E9%A0%90%E6%9C%9F+%E9%81%93%E6%8C%87%E6%97%A9%E6%AE%B5%E5%8D%87%E9%80%BE%E7%99%BE%E9%BB%9E",
+      "article_id": "4565653",
+      "title": "謝鋒:中美應共同促進亞太經濟開放繁榮",
+      "url": "https://www.hkej.com/instantnews/current/article/4565653/%E8%AC%9D%E9%8B%92%3A%E4%B8%AD%E7%BE%8E%E6%87%89%E5%85%B1%E5%90%8C%E4%BF%83%E9%80%B2%E4%BA%9E%E5%A4%AA%E7%B6%93%E6%BF%9F%E9%96%8B%E6%94%BE%E7%B9%81%E6%A6%AE",
       "source_sections": [
         "instant_stock"
       ],
@@ -3560,12 +3560,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     },
     {
-      "article_id": "4565566",
-      "title": "BIGBANG演唱會丨羅淑佩:BIGBANG香港開四場創紀錄",
-      "url": "https://www.hkej.com/instantnews/current/article/4565566/BIGBANG%E6%BC%94%E5%94%B1%E6%9C%83%E4%B8%A8%E7%BE%85%E6%B7%91%E4%BD%A9%3ABIGBANG%E9%A6%99%E6%B8%AF%E9%96%8B%E5%9B%9B%E5%A0%B4%E5%89%B5%E7%B4%80%E9%8C%84",
+      "article_id": "4565654",
+      "title": "港珠澳大橋香港段半馬拉松今早舉行",
+      "url": "https://www.hkej.com/instantnews/current/article/4565654/%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B%E9%A6%99%E6%B8%AF%E6%AE%B5%E5%8D%8A%E9%A6%AC%E6%8B%89%E6%9D%BE%E4%BB%8A%E6%97%A9%E8%88%89%E8%A1%8C",
       "source_sections": [
         "instant_stock"
       ],
@@ -3580,103 +3580,23 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
-    },
-    {
-      "article_id": "4565559",
-      "title": "天氣丨天文台:明日氣溫介乎23至27度 下周中期氣溫顯著下降",
-      "url": "https://www.hkej.com/instantnews/current/article/4565559/%E5%A4%A9%E6%B0%A3%E4%B8%A8%E5%A4%A9%E6%96%87%E5%8F%B0%3A%E6%98%8E%E6%97%A5%E6%B0%A3%E6%BA%AB%E4%BB%8B%E4%B9%8E23%E8%87%B327%E5%BA%A6+%E4%B8%8B%E5%91%A8%E4%B8%AD%E6%9C%9F%E6%B0%A3%E6%BA%AB%E9%A1%AF%E8%91%97%E4%B8%8B%E9%99%8D",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
-    },
-    {
-      "article_id": "4565574",
-      "title": "美股走勢丨道指掉頭回落 蘋果創新高",
-      "url": "https://www.hkej.com/instantnews/international/article/4565574/%E7%BE%8E%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E9%81%93%E6%8C%87%E6%8E%89%E9%A0%AD%E5%9B%9E%E8%90%BD+%E8%98%8B%E6%9E%9C%E5%89%B5%E6%96%B0%E9%AB%98",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
-    },
-    {
-      "article_id": "4565551",
-      "title": "黃仁勳出軌丨貝桑:一直支持將Megaspeed列入貿易黑名單",
-      "url": "https://www.hkej.com/instantnews/international/article/4565551/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%87%BA%E8%BB%8C%E4%B8%A8%E8%B2%9D%E6%A1%91%3A%E4%B8%80%E7%9B%B4%E6%94%AF%E6%8C%81%E5%B0%87Megaspeed%E5%88%97%E5%85%A5%E8%B2%BF%E6%98%93%E9%BB%91%E5%90%8D%E5%96%AE",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
-    },
-    {
-      "article_id": "4565573",
-      "title": "柴灣聖米迦勒小學男生疑遭同學插傷臀 警列襲擊",
-      "url": "https://www.hkej.com/instantnews/current/article/4565573/%E6%9F%B4%E7%81%A3%E8%81%96%E7%B1%B3%E8%BF%A6%E5%8B%92%E5%B0%8F%E5%AD%B8%E7%94%B7%E7%94%9F%E7%96%91%E9%81%AD%E5%90%8C%E5%AD%B8%E6%8F%92%E5%82%B7%E8%87%80+%E8%AD%A6%E5%88%97%E8%A5%B2%E6%93%8A",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-14T02:35:52.618820+00:00"
+      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
     }
   ],
-  "duplicates_removed": 79,
+  "duplicates_removed": 78,
   "detail_limit": 40,
   "article_limit": 180,
-  "truncated": true,
-  "count": 180,
+  "truncated": false,
+  "count": 176,
   "links_verified": 40,
   "publication_dates_verified": 20,
   "article_dates": {
     "2026-11-14": 20,
-    "unknown": 160
+    "unknown": 156
   },
   "access_counts": {
     "public_summary": 61,
-    "headline_only": 119
+    "headline_only": 115
   },
   "source_success_rate": 1.0
 }
