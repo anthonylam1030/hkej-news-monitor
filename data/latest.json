@@ -1,454 +1,452 @@
 {
   "schema_version": 2,
-  "date_hkt": "2026-11-15",
-  "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00",
+  "date_hkt": "2026-11-16",
+  "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00",
   "method": "public_rendered_pages_no_login",
-  "run_id": "43665820880",
-  "commit_sha": "548933136a16cb8f09d446941342b827c834bed9",
+  "run_id": "43791390122",
+  "commit_sha": "5c6730c59fc5a73f98815daafd0069a5af54b320",
   "status": "partial",
   "sources": [
     {
       "source": "daily_toc",
       "url": "https://www.hkej.com/dailynews/toc",
       "status": "success",
-      "count": 146,
+      "count": 125,
       "http_status": 200
     },
     {
       "source": "daily_finnews",
       "url": "https://www.hkej.com/dailynews/finnews",
       "status": "success",
-      "count": 31,
+      "count": 36,
       "http_status": 200
     },
     {
       "source": "instant_stock",
       "url": "https://www.hkej.com/instantnews/stock",
       "status": "success",
-      "count": 30,
+      "count": 36,
       "http_status": 200
     }
   ],
   "errors": [],
   "articles": [
     {
-      "article_id": "4565195",
-      "title": "港府再上調預測 今年增長4.8%",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565195/%E6%B8%AF%E5%BA%9C%E5%86%8D%E4%B8%8A%E8%AA%BF%E9%A0%90%E6%B8%AC+%E4%BB%8A%E5%B9%B4%E5%A2%9E%E9%95%B74.8%25",
+      "article_id": "4565774",
+      "title": "新世界1供11籌249億 盼削債500億",
+      "url": "https://www.hkej.com/dailynews/headline/article/4565774/%E6%96%B0%E4%B8%96%E7%95%8C1%E4%BE%9B11%E7%B1%8C249%E5%84%84+%E7%9B%BC%E5%89%8A%E5%82%B5500%E5%84%84",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "受惠本地消費回暖及外貿表現改善，香港經濟今年以來持續展現穩健的復甦勢頭。政府統計處周五（13日）公布，本港今年第三季本地生產總值（GDP）按年增長5.2%，與預先估計相同。經季節性調整後按季升1.9%。總結今年首三季GDP增長5.1%，創5年來同期最快的增速。 已考慮美國加息因素 考慮到首三季的實際 ...",
+      "summary": "總負債逾千億元的新世界發展（00017）公布，以「1供11」大比例供股，發行最多276億股，每股供股價0.9元，較股份停牌前收報4.87元折讓82%，籌集249億元，由大股東周大福企業、滙豐及星展銀行全面包銷。新世界執行董事兼行政總裁黃少媚形容，今次建議供股集資是集團全面資本重新整合計劃「組合拳」的 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565194",
-      "title": "黃仁勳辭職震動AI產業 中美晶片角力添變數",
-      "url": "https://www.hkej.com/dailynews/commentary/article/4565194/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%BE%AD%E8%81%B7%E9%9C%87%E5%8B%95AI%E7%94%A2%E6%A5%AD+%E4%B8%AD%E7%BE%8E%E6%99%B6%E7%89%87%E8%A7%92%E5%8A%9B%E6%B7%BB%E8%AE%8A%E6%95%B8",
+      "article_id": "4565773",
+      "title": "瑪麗醫院升降機全出錯 工程監管崩壞須檢討",
+      "url": "https://www.hkej.com/dailynews/commentary/article/4565773/%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2%E5%8D%87%E9%99%8D%E6%A9%9F%E5%85%A8%E5%87%BA%E9%8C%AF+%E5%B7%A5%E7%A8%8B%E7%9B%A3%E7%AE%A1%E5%B4%A9%E5%A3%9E%E9%A0%88%E6%AA%A2%E8%A8%8E",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "十一月十二日，黃仁勳在婚外情及國家安全疑雲持續發酵後，即時辭去輝達總裁、行政總裁及董事職務。黃仁勳掌舵全球最大的圖像處理器（GPU）設計企業數十年，是全球AI發展最重要的人物之一。他驟然去職，離開輝達決策核心，可能對輝達以至美國AI布局帶來深遠影響，並衝擊全球AI爭霸戰。 在目前大型語言模型訓練及A ...",
+      "summary": "瑪麗醫院新臨床大樓二十八部升降機全部出現不同程度問題，部分井道偏差達八十二毫米。截至十一月十日，十八部升降機完成修復，其中只有七部經驗收後開放使用，大樓全面啟用因而延誤。發展局十一月十二日公布的調查報告，揭示施工、專業監察與政府驗收接連失守。政府除了要求修復升降機，亦提出一系列改善措施。然而，香港近 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565295",
-      "title": "輝達失靈魂人物 估值難回到從前",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565295/%E8%BC%9D%E9%81%94%E5%A4%B1%E9%9D%88%E9%AD%82%E4%BA%BA%E7%89%A9+%E4%BC%B0%E5%80%BC%E9%9B%A3%E5%9B%9E%E5%88%B0%E5%BE%9E%E5%89%8D",
+      "article_id": "4565838",
+      "title": "悼念宏福彌撒順利舉行有玄機",
+      "url": "https://www.hkej.com/dailynews/commentary/article/4565838/%E6%82%BC%E5%BF%B5%E5%AE%8F%E7%A6%8F%E5%BD%8C%E6%92%92%E9%A0%86%E5%88%A9%E8%88%89%E8%A1%8C%E6%9C%89%E7%8E%84%E6%A9%9F",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "黃仁勳辭去輝達（Nvidia）所有職務的消息，對公司股價的短期影響快速被消化，開市曾大跌14%，收市僅跌4%。散戶在社交媒體疾呼趁低撈貨，連「沽神」布瑞（Michael Burry）都說這是極佳短炒機會。炒家們認為，公司訂單鎖定到了2028年，本月18日（周三）公布的季績也不可能突然走樣，在估值跌至 ...",
+      "summary": "大埔宏福苑火災發生將近一周年，早前本欄就披露過，天主教大埔聖母無玷之心堂原定舉行悼念宏福苑死難者的彌撒，因「多方面關注」而要改為其他主題。有神父和教友公開指出，其中也有警方向他們「查詢」相關悼念活動的詳情。事件發酵數日後，天主教香港教區主教周守仁樞機上周五（13日）去信各堂區，籲請在下周四（26日） ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559751",
-      "title": "偽娘講師 挑戰包容底線 牛津大學無視投訴",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559751/%E5%81%BD%E5%A8%98%E8%AC%9B%E5%B8%AB+%E6%8C%91%E6%88%B0%E5%8C%85%E5%AE%B9%E5%BA%95%E7%B7%9A+%E7%89%9B%E6%B4%A5%E5%A4%A7%E5%AD%B8%E7%84%A1%E8%A6%96%E6%8A%95%E8%A8%B4",
+      "article_id": "4565740",
+      "title": "老黃下台融資緊縮 AI擴張急煞車",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565740/%E8%80%81%E9%BB%83%E4%B8%8B%E5%8F%B0%E8%9E%8D%E8%B3%87%E7%B7%8A%E7%B8%AE+AI%E6%93%B4%E5%BC%B5%E6%80%A5%E7%85%9E%E8%BB%8A",
       "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "普通一個男性大學講師，平日上課應該穿什麼衣服？T恤短褲涼鞋？太隨便了吧。名牌西裝皮鞋，太招搖嗎？還是平實一點比較好…… 英國最高學府牛津大學一位男講師，對上班衣着極其講究，而且為了彰顯社會多元化、尊重個人自由，他選擇呈現真正的自己；留了一臉長鬍子的他，每天悉心化妝，塗上唇膏指甲油，穿一條美麗長裙，為 ...",
+      "summary": "輝達（Nvidia）上周四股價在黃仁勳辭職後一度暴跌達14%，但隨後跌幅大為收窄，曾經讓市場相信壞消息是見底訊號。到上周五，科技股再一次重挫，納指曾挫逾2%，與AI相關的晶片股、新興雲商跌幅居前。有報道指出，黃仁勳離任後，輝達牽頭的5000億美元銀團貸款有阻滯，至少6家參與機構中的一家正在討論退出。 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565196",
-      "title": "高盛估計明年GDP僅升3.1%",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565196/%E9%AB%98%E7%9B%9B%E4%BC%B0%E8%A8%88%E6%98%8E%E5%B9%B4GDP%E5%83%85%E5%8D%873.1%25",
+      "article_id": "4565579",
+      "title": "惜糞如金 古代肥水業智慧",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565579/%E6%83%9C%E7%B3%9E%E5%A6%82%E9%87%91+%E5%8F%A4%E4%BB%A3%E8%82%A5%E6%B0%B4%E6%A5%AD%E6%99%BA%E6%85%A7",
       "source_sections": [
-        "daily_toc",
-        "daily_finnews"
+        "daily_toc"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "政府上調今年經濟增長預測至4.8%，市場關注明年能否維持強勁勢頭。高盛發表2027年展望報告指出，隨着貿易、金融市場和住宅樓市帶來的支撐力減弱，預計明年香港經濟增速將由今年估算的5%放緩至3.1%。 2027樓價漲幅料放緩至7% 高盛報告稱，全球持續進行的人工智能投資仍可支持本港貿易和物流活動，惟相 ...",
+      "summary": "俗語有云：「肥水不流外人田。」肥水，又稱糞土，指人類及動物的糞溺、廚餘及其他可以生物化解、用作肥料的垃圾。在未有化學肥料的年代，農作物產量多寡，除了看天氣，就要看是否善用糞土。 英國佐治斯當東爵士（Sir George L. Staunton, 1737—1801），隨馬戛爾尼使團訪華，在1797年 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565197",
-      "title": "洪水橋物流圈收16意向書",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565197/%E6%B4%AA%E6%B0%B4%E6%A9%8B%E7%89%A9%E6%B5%81%E5%9C%88%E6%94%B616%E6%84%8F%E5%90%91%E6%9B%B8",
+      "article_id": "4565581",
+      "title": "港島東藝聚 串連跨世代創作",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565581/%E6%B8%AF%E5%B3%B6%E6%9D%B1%E8%97%9D%E8%81%9A+%E4%B8%B2%E9%80%A3%E8%B7%A8%E4%B8%96%E4%BB%A3%E5%89%B5%E4%BD%9C",
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "政府積極發展北部都會區不同項目，運輸及物流局聯同土木工程拓展署於今年8月13日，邀請物流業界及其他持份者，就發展洪水橋/厦村新發展區現代物流圈（洪水橋物流圈）的選定地塊提交意向書。 意向書提交於周五（13日）截止，當局共接獲16份來自發展商、物流營運商、物流業界協會及專業服務提供者的意向書，預計最快 ...",
+      "summary": "喜歡藝術的又多一個新去處，今年5月開幕的「心畫廊」（heART & Gallery），落戶柴灣銀星中心，一口氣打通3層空間，地下是會所，3樓設有主展館和「優閒廳」，4樓則是繽紛展館連露天平台花園。目前正舉辦免費群展「港島東藝聚」（展期至11月29日），展出中港台三地跨世代藝術家約一百件作品，從水墨、 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565198",
-      "title": "輝達未止跌 納指曾挫近2%",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565198/%E8%BC%9D%E9%81%94%E6%9C%AA%E6%AD%A2%E8%B7%8C+%E7%B4%8D%E6%8C%87%E6%9B%BE%E6%8C%AB%E8%BF%912%25",
+      "article_id": "4565775",
+      "title": "「雲+AI」看俏 阿里經調整淨利料倍飆",
+      "url": "https://www.hkej.com/dailynews/headline/article/4565775/%E3%80%8C%E9%9B%B2%2BAI%E3%80%8D%E7%9C%8B%E4%BF%8F+%E9%98%BF%E9%87%8C%E7%B6%93%E8%AA%BF%E6%95%B4%E6%B7%A8%E5%88%A9%E6%96%99%E5%80%8D%E9%A3%86",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "美國最新物價數據有助紓緩對聯儲局進取加息的擔憂，美股周五個別發展，道指高開193點之後，最多上升224點，高見52521點，標指曾跌1.22%，納指挫1.95%，以重磅科企掛帥的納斯特100指數最多滑落2.4%。 輝達（Nvidia）周五股價先彈後跌，最多挫4.7%，收市回落2%，本周累計急跌12. ...",
+      "summary": "人工智能（AI）正在驅動雲廠商新一輪上行周期。阿里巴巴（09988）將在本周四（19日）公布財政年度第二季（截至9月底）業績，據彭博綜合券商預測，阿里上季收入料2705億元（人民幣．下同），按年升9%；經調整淨利潤增長172%，至282億元，電商以及雲與AI業務的盈利能力均有改善。 券商估計，阿里雲 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565199",
-      "title": "AI基建投資 摩通料可持續多一年 供應鏈庫存未見累積 難言過熱",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565199/AI%E5%9F%BA%E5%BB%BA%E6%8A%95%E8%B3%87+%E6%91%A9%E9%80%9A%E6%96%99%E5%8F%AF%E6%8C%81%E7%BA%8C%E5%A4%9A%E4%B8%80%E5%B9%B4",
+      "article_id": "4565776",
+      "title": "騰訊周三季績 AI投資勢損盈利",
+      "url": "https://www.hkej.com/dailynews/headline/article/4565776/%E9%A8%B0%E8%A8%8A%E5%91%A8%E4%B8%89%E5%AD%A3%E7%B8%BE+AI%E6%8A%95%E8%B3%87%E5%8B%A2%E6%90%8D%E7%9B%88%E5%88%A9",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "持續逾3年的人工智能（AI）熱潮開始受市場質疑，AI板塊近月走勢波動。摩根大通認為，目前供應鏈庫存與交期指標尚未出現「過熱預警」（yellow flag），估計AI基建投資周期再持續至少12個月，考慮到Token需求急速增長、模型能力顯著提升，支撐AI基建周期的基本面仍相當穩固。當前AI晶片供不應求 ...",
+      "summary": "騰訊（00700）優先分配算力資源予模型升級及內部AI產品需求，而非對外算力租賃，令其AI投資回報周期較同業更長。集團本周三（18日）將公布第三季業績，礙於AI投資壓力，利潤率恐承壓，市場預期上季經調整盈利按年跌近6%至665億元（人民幣．下同），收入增長9%至2105億元。 繼第二季大幅增加資本開 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565200",
-      "title": "中芯預測全年收入飆三成",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565200/%E4%B8%AD%E8%8A%AF%E9%A0%90%E6%B8%AC%E5%85%A8%E5%B9%B4%E6%94%B6%E5%85%A5%E9%A3%86%E4%B8%89%E6%88%90",
+      "article_id": "4565777",
+      "title": "高盛上調中國H股及印股至「超配」",
+      "url": "https://www.hkej.com/dailynews/headline/article/4565777/%E9%AB%98%E7%9B%9B%E4%B8%8A%E8%AA%BF%E4%B8%AD%E5%9C%8BH%E8%82%A1%E5%8F%8A%E5%8D%B0%E8%82%A1%E8%87%B3%E3%80%8C%E8%B6%85%E9%85%8D%E3%80%8D",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "中芯國際（00981）聯合首席執行官趙海軍在第三季業績會表示，公司全年收入預計超過120億美元（約936億港元），按年增長接近三成。在折舊總額較去年增長約三成的情況下，毛利率預計為26%左右，按年增加約5個百分點。 金額直逼千億 毛利率料26% 同時，全球設備供應鏈整體緊張，交付周期拉長，部分設備交 ...",
+      "summary": "彭博報道，高盛預計，雖然人工智能（AI）領域的不確定性可能加劇市場波動，但企業盈利增長仍將推動MSCI日本以外亞洲指數（MSCI Asia ex-Japan Index）明年以美元計價實現19%的回報率。 該行把中國H股和印度股市的評級上調至「超配」，同時維持對南韓和日本股市的「超配」評級。 韓台造 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565201",
-      "title": "國星宇航首日掛牌跌3.5%",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565201/%E5%9C%8B%E6%98%9F%E5%AE%87%E8%88%AA%E9%A6%96%E6%97%A5%E6%8E%9B%E7%89%8C%E8%B7%8C3.5%25",
+      "article_id": "4565778",
+      "title": "點心債指數登場 ETF產品接力推 港交所稱反應踴躍 冀增人幣資產配置",
+      "url": "https://www.hkej.com/dailynews/headline/article/4565778/%E9%BB%9E%E5%BF%83%E5%82%B5%E6%8C%87%E6%95%B8%E7%99%BB%E5%A0%B4+ETF%E7%94%A2%E5%93%81%E6%8E%A5%E5%8A%9B%E6%8E%A8++",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "內地民營商業航天企業國星宇航（06935）周五（13日）首日掛牌，股價低開低走，開市報24.44元，已較招股價24.9元低開1.8%，早段雖一度倒升，但午後受大市氣氛拖累再度潛水，最低見23.8元，最終收報24.02元，較招股價下跌3.53%，以每手100股計算，不計手續費，投資者每手賬面蝕88元。 ...",
+      "summary": "港交所（00388）今日（16日）正式推出其首個離岸人民幣債券指數（俗稱點心債指數），港交所固定收益及貨幣產品發展部主管范文超表示，期望借鑑股票市場經驗，透過建立一個具代表性、清晰且透明的市場基準，帶動ETF及指數追蹤產品發展，吸引更多全球資金配置人民幣資產，進而壯大點心債市場。他又透露，已與主要發 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565202",
-      "title": "字節擬以估值3.1萬億回購股份",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565202/%E5%AD%97%E7%AF%80%E6%93%AC%E4%BB%A5%E4%BC%B0%E5%80%BC3.1%E8%90%AC%E5%84%84%E5%9B%9E%E8%B3%BC%E8%82%A1%E4%BB%BD",
+      "article_id": "4565779",
+      "title": "港發離岸人債佔38% 首超美債",
+      "url": "https://www.hkej.com/dailynews/headline/article/4565779/%E6%B8%AF%E7%99%BC%E9%9B%A2%E5%B2%B8%E4%BA%BA%E5%82%B5%E4%BD%9438%25+%E9%A6%96%E8%B6%85%E7%BE%8E%E5%82%B5",
       "source_sections": [
-        "daily_toc",
-        "daily_finnews"
+        "daily_toc"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "科技媒體The Information報道，TikTok母公司字節跳動擬以4000億美元（約3.12萬億港元）估值，回購60億美元（約468億港元）股份，估值較去年回購時升約兩成。 涉額468億 估值升兩成 據悉，字節跳動最近去信投資者公布要約，回購價定為每股241.35美元，並提議把「上市或授予外 ...",
+      "summary": "財政司司長陳茂波發表網誌提到，今年以來，在香港發行的離岸人民幣債券（俗稱「點心債」）增長迅速。單計首三季，「點心債」佔香港上市債券總發行額的比例達38%，歷史上首次超越美元債券。發行人也日趨多元，由內地科技企業到海外政府及金融機構，都日益視「點心債」為重要的融資渠道。 陳茂波：新指數屬香港基準 陳 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565203",
-      "title": "月之暗面目標明年初赴港上市",
-      "url": "https://www.hkej.com/dailynews/headline/article/4565203/%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2%E7%9B%AE%E6%A8%99%E6%98%8E%E5%B9%B4%E5%88%9D%E8%B5%B4%E6%B8%AF%E4%B8%8A%E5%B8%82",
+      "article_id": "4565780",
+      "title": "渣打誓做增長股 拓非利息業務",
+      "url": "https://www.hkej.com/dailynews/headline/article/4565780/%E6%B8%A3%E6%89%93%E8%AA%93%E5%81%9A%E5%A2%9E%E9%95%B7%E8%82%A1+%E6%8B%93%E9%9D%9E%E5%88%A9%E6%81%AF%E6%A5%AD%E5%8B%99",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "《華爾街日報》引述知情人士透露，中國內地人工智能（AI）初創公司月之暗面（Moonshot AI）正接近完成公司架構重組，為明年初赴香港進行首次公開招股（IPO）鋪路，計劃募資高達50億美元（約390億港元）。 報道又指出，該公司在最近完成的新一輪融資中估值約達500億美元（3900億港元）。 重組 ...",
+      "summary": "渣打集團（02888）年中公布新一輪中期目標，財務總監（CFO）文諾思（Manus Costello）解讀策略時指出，集團無意靠「瘦身」帶動盈利增長，未來要持續擴充資產負債表，而且要利用中高端個人和跨境企業客戶基礎，推動非利息收入上升，目標要達到收入增長優於同業，直言渣打定位為增長股。 CFO：攻費 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565293",
-      "title": "輝達變天散戶勇 大市警報三重奏",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565293/%E8%BC%9D%E9%81%94%E8%AE%8A%E5%A4%A9%E6%95%A3%E6%88%B6%E5%8B%87+%E5%A4%A7%E5%B8%82%E8%AD%A6%E5%A0%B1%E4%B8%89%E9%87%8D%E5%A5%8F",
+      "article_id": "4565781",
+      "title": "CFO曾任分析員 熟悉銀行優缺點",
+      "url": "https://www.hkej.com/dailynews/headline/article/4565781/CFO%E6%9B%BE%E4%BB%BB%E5%88%86%E6%9E%90%E5%93%A1+%E7%86%9F%E6%82%89%E9%8A%80%E8%A1%8C%E5%84%AA%E7%BC%BA%E9%BB%9E",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "短短一周，由婚外情傳聞、捲入中國間諜案，到董事會逼宮，最終演變成黃仁勳請辭，輝達股價周四（12日）一度插水14.3%，收市跌幅雖縮窄至4.3%，惟市值從高位蒸發近1.8萬億美元，4萬億美元關口也瀕不保。 股價巨震，究竟誰出手「接飛刀」？據Vanda Research統計，周四開市首30分鐘，散戶狂掃 ...",
+      "summary": "50歲的文諾思（Manus Costello）年中成為渣打集團（02888）財務總監（CFO），曾任銀行股分析員，由研究銀行財務轉變為管理集團財政，他提出，多年面對國際銀行的經驗，見盡各金融機構優點和缺點，希望把相關元素帶進渣打，助集團執行策略，推動收入增長並跑贏同業。 渣打在5月19日舉行投資者日 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565296",
-      "title": "太多任揀自添煩 未必真的是老闆",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565296/%E5%A4%AA%E5%A4%9A%E4%BB%BB%E6%8F%80%E8%87%AA%E6%B7%BB%E7%85%A9+%E6%9C%AA%E5%BF%85%E7%9C%9F%E7%9A%84%E6%98%AF%E8%80%81%E9%97%86",
+      "article_id": "4565739",
+      "title": "輝達急挫拖累 港股走勢再度轉弱",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565739/%E8%BC%9D%E9%81%94%E6%80%A5%E6%8C%AB%E6%8B%96%E7%B4%AF+%E6%B8%AF%E8%82%A1%E8%B5%B0%E5%8B%A2%E5%86%8D%E5%BA%A6%E8%BD%89%E5%BC%B1",
       "source_sections": [
-        "daily_toc",
-        "daily_finnews"
+        "daily_toc"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "微軟系統出事，全人類太依賴，結果叫苦連天。本來正常小事，一下子癱瘓，遠的不說，若電郵系統出事，寫好的稿，能否送達，恐怕也成問題。在一切digital的今天，無人記得analog年代，人們一樣可以正常生活，反而如今太方便，一下子停頓，似末日預演。 不久前各地呼籲儲兩三天糧，生怕AI變得太聰明又太邪惡， ...",
+      "summary": "金融市場上周焦點繼續落在輝達（NVDA）高層風暴。上周四（12日）黃仁勳辭任總裁及董事等職務，即時生效，輝達股價持續受壓，按周再挫12.7%，連續第六周錄得跌幅，累計下跌逾三成。以全球第二大市值、規模逾萬億美元的企業而言，短時間內出現如此急挫，實屬罕見。 儘管輝達股價尚未止瀉，美股三大指數上周已見回 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565297",
-      "title": "口岸紅利逐步釋放 樓市價值需時印證",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565297/%E5%8F%A3%E5%B2%B8%E7%B4%85%E5%88%A9%E9%80%90%E6%AD%A5%E9%87%8B%E6%94%BE+%E6%A8%93%E5%B8%82%E5%83%B9%E5%80%BC%E9%9C%80%E6%99%82%E5%8D%B0%E8%AD%89",
+      "article_id": "4565741",
+      "title": "康偉黃樂是Nvidia說客還是間諜?",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565741/%E5%BA%B7%E5%81%89%E9%BB%83%E6%A8%82%E6%98%AFNvidia%E8%AA%AA%E5%AE%A2%E9%82%84%E6%98%AF%E9%96%93%E8%AB%9C%3F",
       "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "新皇崗口岸啟用至今滿一個月，這座全球最大陸路口岸綜合體，以「合作查驗、一次放行」將通關時間壓縮至最快5分鐘，市場普遍預期將有助帶動新界北住宅租賃及買賣市場。 不過，筆者認為口岸的價值終將在樓市中體現，但現階段價格預期不宜過度超前，需要較長時間來證明。 新皇崗跨境上班搶高深圳租金 新口岸開通最直接受惠 ...",
+      "summary": "上周輝達（Nvidia）CEO黃仁勳與黃樂之間的婚外情，釀成環球AI股災。後者有傳是中國間諜，而前者的「偷食歷史」也被傳媒愈揭愈多，曾經「專一純愛」人設的道德光環變成滿地碎片，並陷入「出賣美國」的質疑，最終被Nvidia董事會「逼宮」，辭任一手湊大、任職33年的CEO一職。 在董事會的角度，這是公司 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565302",
-      "title": "《諜影紅狸記》謝幕 「贊生優化」何處尋",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565302/%E3%80%8A%E8%AB%9C%E5%BD%B1%E7%B4%85%E7%8B%B8%E8%A8%98%E3%80%8B%E8%AC%9D%E5%B9%95+%E3%80%8C%E8%B4%8A%E7%94%9F%E5%84%AA%E5%8C%96%E3%80%8D%E4%BD%95%E8%99%95%E5%B0%8B",
+      "article_id": "4565747",
+      "title": "行業寬度助打維穩策略",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565747/%E8%A1%8C%E6%A5%AD%E5%AF%AC%E5%BA%A6%E5%8A%A9%E6%89%93%E7%B6%AD%E7%A9%A9%E7%AD%96%E7%95%A5",
       "source_sections": [
-        "daily_toc",
-        "daily_finnews"
+        "daily_toc"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "一周以來，花生友不愁沒角度。由嚴肅政經到二次創作不正經，從投資點評到美醜品評。隨時日推移，不只開場時少許線索，原本埋的伏線逐漸曝光，角色陸續登場，人物關係清楚，看官大致心中有數。 擠牙膏 不見血不收工 當日一聽「諜影」，倒沒聯想本身最愛《北非諜影》，反而是《蝶影紅梨記》。忽發奇想，《諜影紅妮記》與《 ...",
+      "summary": "環球股市情緒過去一周基本上受到輝達黃仁勳辭任事件左右，輝達本月以來已急瀉兩成，多隻獲輝達支持的新雲（Neocloud）股份也顯著受壓，Neocloud ETF（NCLD）上周五插6.4%；2倍南方輝達（07788）上周成交明顯活躍，炒鬼從來最喜愛波幅。 老黃視野、人脈及號召力就是輝達享有的溢價，事件 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565303",
-      "title": "黃仁勳辭職 引爆晶片地緣博弈",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565303/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%BE%AD%E8%81%B7+%E5%BC%95%E7%88%86%E6%99%B6%E7%89%87%E5%9C%B0%E7%B7%A3%E5%8D%9A%E5%BC%88",
+      "article_id": "4565749",
+      "title": "港股陰乾急彈 勿望風光重現",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565749/%E6%B8%AF%E8%82%A1%E9%99%B0%E4%B9%BE%E6%80%A5%E5%BD%88+%E5%8B%BF%E6%9C%9B%E9%A2%A8%E5%85%89%E9%87%8D%E7%8F%BE",
       "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "黃仁勳自爆出軌並辭去公司所有職務，結束他33年掌舵輝達的日子。然而，外界大多熱議個人私德與兩黨政爭之際，卻鮮少觸及事件背後的龐大利益盲區，就是新加坡算力樞紐與高階晶片轉口背後的龐大戰略利益，才是牽動輝達估值的真正命門。 與黃仁勳傳出婚外情的是新加坡數據企業Megaspeed高層黃樂，而新加坡正處於美 ...",
+      "summary": "上星期接受網上財經頻道訪問之後，重燃賭馬的興趣。當時重申過去兩三年是硬件股的黃金時代，預期不會停步的軍備競賽中，銷售由巨企現金流照住，毋須理會外在宏觀經濟環境。時移世易，就算沒有黃仁勳事件，因為風險提升，也要經歷一次估值向下重置的過程，撈貨博反彈無所謂，卻不能期望風光重現。因此現在要珍惜袁幸堯、周俊 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565304",
-      "title": "黃樂怎樣當起間諜來？",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565304/%E9%BB%83%E6%A8%82%E6%80%8E%E6%A8%A3%E7%95%B6%E8%B5%B7%E9%96%93%E8%AB%9C%E4%BE%86%EF%BC%9F",
+      "article_id": "4565752",
+      "title": "港島超級商業區霸主之爭",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565752/%E6%B8%AF%E5%B3%B6%E8%B6%85%E7%B4%9A%E5%95%86%E6%A5%AD%E5%8D%80%E9%9C%B8%E4%B8%BB%E4%B9%8B%E7%88%AD",
       "source_sections": [
-        "daily_toc",
-        "daily_finnews"
+        "daily_toc"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "亞馬遜創辦人貝索斯和曾是他的「小三」桑切斯從全網轟動的私密照開始，如今修成正果，桑切斯四處接受訪問，大談人生哲學；馬斯克的情史不計其數，與多名女性育有至少14名子女，反而可宣揚自己為人類傳承優秀基因；比爾蓋茨的牽扯似乎更多，不僅與愛潑斯坦案有關，微軟董事會也曾經為他與女員工的關係展開調查，這也被視為 ...",
+      "summary": "港島區超級商業霸主近月蠢蠢欲動，中環大地主發起「中區聯盟」，希望重新定義中環規矩，集結力量更新舊城，然後太古地產（01972）又殺出，提出「太古坊一體化」概念，這場大型商業區競技相當精采。 「中區聯盟」持份者十分多，擁有置地廣場及交易廣場12幢寫字樓及商場的置地公司，是核心的內圍；核心的外圍都是中環 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565305",
-      "title": "CHIIKAWA「入鄉隨俗」 撼贏Labubu",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565305/CHIIKAWA%E3%80%8C%E5%85%A5%E9%84%89%E9%9A%A8%E4%BF%97%E3%80%8D+%E6%92%BC%E8%B4%8FLabubu",
+      "article_id": "4565767",
+      "title": "群眾智慧「投票」 管好消費者荷包",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565767/%E7%BE%A4%E7%9C%BE%E6%99%BA%E6%85%A7%E3%80%8C%E6%8A%95%E7%A5%A8%E3%80%8D+%E7%AE%A1%E5%A5%BD%E6%B6%88%E8%B2%BB%E8%80%85%E8%8D%B7%E5%8C%85",
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "這個11月，香港的男人只會在乎兩件事：一個是在機場富豪酒店舉辦的「MEGA FANS EXPO」（MFE），一眾明星級AV女優雲集香港，舉辦粉絲見面會及攝影會；另一件事則是下周發售的電玩界遊戲大作GTA 6，「一切是虛無，但世界太枯燥」，大白天要說得出「我嘅訴求就係想返工」的鬼話，晚上則可在虛擬世界 ...",
+      "summary": "筆者上周談及澳洲初創科企Apate.ai將人工智能（AI）代理，化身成為接收電騙訊息的「AI假人」，以「以其人之道還治其人之身」方式，對付電話及網絡詐騙集團，虛耗騙徒的行騙時間，剝奪他們接觸其他真實潛在受害人的時間和機會，通過壓縮其時間成本效益，直接衝擊行騙集團的盈利結構根基，以收防禦與打擊之效。 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565306",
-      "title": "美妝減速見真章 毛戈平守價不守量",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565306/%E7%BE%8E%E5%A6%9D%E6%B8%9B%E9%80%9F%E8%A6%8B%E7%9C%9F%E7%AB%A0+%E6%AF%9B%E6%88%88%E5%B9%B3%E5%AE%88%E5%83%B9%E4%B8%8D%E5%AE%88%E9%87%8F",
+      "article_id": "4565760",
+      "title": "皮褸哥眾星伴月高光時刻不再",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565760/%E7%9A%AE%E8%A4%B8%E5%93%A5%E7%9C%BE%E6%98%9F%E4%BC%B4%E6%9C%88%E9%AB%98%E5%85%89%E6%99%82%E5%88%BB%E4%B8%8D%E5%86%8D",
       "source_sections": [
         "daily_toc"
       ],
-      "publication_time": "2026-11-14",
+      "publication_time": "2026-11-16",
       "publication_time_verified": true,
       "publication_precision": "date",
-      "publication_evidence": "2026年11月14日",
+      "publication_evidence": "2026年11月16日",
       "text_access": "public_summary",
-      "summary": "去年中國化妝品全渠道交易額突破1.1萬億元人民幣，增速卻回落至個位數。體量還在，但增量沒有了：市場淘汰近2.7萬個品牌，尾部加速出清，資源向頭部品牌、科技創新企業與具備長期品牌資產的企業加速聚集；國貨份額升至57.37%，靠的不再是便宜，同期72%的消費者現在買之前先看功效數據。所以筆者看這條賽道， ...",
+      "summary": "上周費城半導體指數（SOX）嘗試反彈，扭轉下行趨勢，依我們的資金流觀察，上周五似乎較多長倉基金和對沖基金在淨拋售一邊，領先指標的蠱惑錢直至上周末似乎未有明顯方向。 大兒子逸研上周沒有什麼動作，依然少量淨沽空SOXX及MAGS。我們也在等待資金流的訊號或周三閉門會議後，市場會不會轉變敍事方向；亦關注1 ...",
       "full_text_verified": false,
       "article_access": "login_or_paywall",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565307",
-      "title": "仿效英超兩大名帥 凝聚企業團隊",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565307/%E4%BB%BF%E6%95%88%E8%8B%B1%E8%B6%85%E5%85%A9%E5%A4%A7%E5%90%8D%E5%B8%A5+%E5%87%9D%E8%81%9A%E4%BC%81%E6%A5%AD%E5%9C%98%E9%9A%8A",
+      "article_id": "4565743",
+      "title": "避險資金泊內銀 科企候反彈造淡",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565743/%E9%81%BF%E9%9A%AA%E8%B3%87%E9%87%91%E6%B3%8A%E5%85%A7%E9%8A%80+%E7%A7%91%E4%BC%81%E5%80%99%E5%8F%8D%E5%BD%88%E9%80%A0%E6%B7%A1",
       "source_sections": [
         "daily_toc"
       ],
@@ -463,12 +461,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565308",
-      "title": "從黃仁勳出軌 看CEO「人設」藝術",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565308/%E5%BE%9E%E9%BB%83%E4%BB%81%E5%8B%B3%E5%87%BA%E8%BB%8C+%E7%9C%8BCEO%E3%80%8C%E4%BA%BA%E8%A8%AD%E3%80%8D%E8%97%9D%E8%A1%93",
+      "article_id": "4565744",
+      "title": "華虹料末季績佳 可趁低吸納",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565744/%E8%8F%AF%E8%99%B9%E6%96%99%E6%9C%AB%E5%AD%A3%E7%B8%BE%E4%BD%B3+%E5%8F%AF%E8%B6%81%E4%BD%8E%E5%90%B8%E7%B4%8D",
       "source_sections": [
         "daily_toc"
       ],
@@ -483,12 +481,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565309",
-      "title": "輝達護城河還在嗎?",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565309/%E8%BC%9D%E9%81%94%E8%AD%B7%E5%9F%8E%E6%B2%B3%E9%82%84%E5%9C%A8%E5%97%8E%3F",
+      "article_id": "4565746",
+      "title": "香港股市上周收市統計",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565746/%E9%A6%99%E6%B8%AF%E8%82%A1%E5%B8%82%E4%B8%8A%E5%91%A8%E6%94%B6%E5%B8%82%E7%B5%B1%E8%A8%88",
       "source_sections": [
         "daily_toc"
       ],
@@ -503,12 +501,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565577",
-      "title": "#MeToo的避嫌成本",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565577/%23MeToo%E7%9A%84%E9%81%BF%E5%AB%8C%E6%88%90%E6%9C%AC",
+      "article_id": "4565761",
+      "title": "環球科企震盪 國產晶片避險首選",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565761/%E7%92%B0%E7%90%83%E7%A7%91%E4%BC%81%E9%9C%87%E7%9B%AA+%E5%9C%8B%E7%94%A2%E6%99%B6%E7%89%87%E9%81%BF%E9%9A%AA%E9%A6%96%E9%81%B8",
       "source_sections": [
         "daily_toc"
       ],
@@ -523,12 +521,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565311",
-      "title": "老黃掀巨震 台積電立不敗之地",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565311/%E8%80%81%E9%BB%83%E6%8E%80%E5%B7%A8%E9%9C%87+%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%AB%8B%E4%B8%8D%E6%95%97%E4%B9%8B%E5%9C%B0",
+      "article_id": "4565762",
+      "title": "滬深港通成交統計（2026年11月13日）",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565762/%E6%BB%AC%E6%B7%B1%E6%B8%AF%E9%80%9A%E6%88%90%E4%BA%A4%E7%B5%B1%E8%A8%88%EF%BC%882026%E5%B9%B411%E6%9C%8813%E6%97%A5%EF%BC%89",
       "source_sections": [
         "daily_toc"
       ],
@@ -543,12 +541,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565313",
-      "title": "美民主黨得勢 儲能產業料爆發",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565313/%E7%BE%8E%E6%B0%91%E4%B8%BB%E9%BB%A8%E5%BE%97%E5%8B%A2+%E5%84%B2%E8%83%BD%E7%94%A2%E6%A5%AD%E6%96%99%E7%88%86%E7%99%BC",
+      "article_id": "4565763",
+      "title": "打通內需雙循環 重塑經濟新平衡",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565763/%E6%89%93%E9%80%9A%E5%85%A7%E9%9C%80%E9%9B%99%E5%BE%AA%E7%92%B0+%E9%87%8D%E5%A1%91%E7%B6%93%E6%BF%9F%E6%96%B0%E5%B9%B3%E8%A1%A1",
       "source_sections": [
         "daily_toc"
       ],
@@ -563,12 +561,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565315",
-      "title": "商業地產打造「體育城市」突圍",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565315/%E5%95%86%E6%A5%AD%E5%9C%B0%E7%94%A2%E6%89%93%E9%80%A0%E3%80%8C%E9%AB%94%E8%82%B2%E5%9F%8E%E5%B8%82%E3%80%8D%E7%AA%81%E5%9C%8D",
+      "article_id": "4565759",
+      "title": "對華鷹派迫害黃仁勳 MAGA崩盤",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565759/%E5%B0%8D%E8%8F%AF%E9%B7%B9%E6%B4%BE%E8%BF%AB%E5%AE%B3%E9%BB%83%E4%BB%81%E5%8B%B3+MAGA%E5%B4%A9%E7%9B%A4",
       "source_sections": [
         "daily_toc"
       ],
@@ -583,332 +581,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565294",
-      "title": "360市況概覽",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565294/360%E5%B8%82%E6%B3%81%E6%A6%82%E8%A6%BD",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565298",
-      "title": "香港股市周五收市統計",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565298/%E9%A6%99%E6%B8%AF%E8%82%A1%E5%B8%82%E5%91%A8%E4%BA%94%E6%94%B6%E5%B8%82%E7%B5%B1%E8%A8%88",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565299",
-      "title": "始作俑者退場 循環融資前途未卜",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565299/%E5%A7%8B%E4%BD%9C%E4%BF%91%E8%80%85%E9%80%80%E5%A0%B4+%E5%BE%AA%E7%92%B0%E8%9E%8D%E8%B3%87%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565301",
-      "title": "輝達「願景構建者」辭職 創辦人牽動企業興衰",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565301/%E8%BC%9D%E9%81%94%E3%80%8C%E9%A1%98%E6%99%AF%E6%A7%8B%E5%BB%BA%E8%80%85%E3%80%8D%E8%BE%AD%E8%81%B7++%E5%89%B5%E8%BE%A6%E4%BA%BA%E7%89%BD%E5%8B%95%E4%BC%81%E6%A5%AD%E8%88%88%E8%A1%B0",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565300",
-      "title": "AI基建盲擴張 周期見頂訊號",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565300/AI%E5%9F%BA%E5%BB%BA%E7%9B%B2%E6%93%B4%E5%BC%B5+%E5%91%A8%E6%9C%9F%E8%A6%8B%E9%A0%82%E8%A8%8A%E8%99%9F",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565310",
-      "title": "Nvidia風暴蔓延 美光富貴能否守",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565310/Nvidia%E9%A2%A8%E6%9A%B4%E8%94%93%E5%BB%B6+%E7%BE%8E%E5%85%89%E5%AF%8C%E8%B2%B4%E8%83%BD%E5%90%A6%E5%AE%88",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565312",
-      "title": "AI難助散戶變身基金經理",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565312/AI%E9%9B%A3%E5%8A%A9%E6%95%A3%E6%88%B6%E8%AE%8A%E8%BA%AB%E5%9F%BA%E9%87%91%E7%B6%93%E7%90%86",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565314",
-      "title": "憂慮AI爆泡 不如擔心人類存亡",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565314/%E6%86%82%E6%85%AEAI%E7%88%86%E6%B3%A1+%E4%B8%8D%E5%A6%82%E6%93%94%E5%BF%83%E4%BA%BA%E9%A1%9E%E5%AD%98%E4%BA%A1",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565316",
-      "title": "「大道歉時代」降臨 良藥勿濫用",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565316/%E3%80%8C%E5%A4%A7%E9%81%93%E6%AD%89%E6%99%82%E4%BB%A3%E3%80%8D%E9%99%8D%E8%87%A8+%E8%89%AF%E8%97%A5%E5%8B%BF%E6%BF%AB%E7%94%A8",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565617",
-      "title": "【30天免費閱讀】加息預期續升溫 美元上升格局未變",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565617/%E3%80%9030%E5%A4%A9%E5%85%8D%E8%B2%BB%E9%96%B1%E8%AE%80%E3%80%91%E5%8A%A0%E6%81%AF%E9%A0%90%E6%9C%9F%E7%BA%8C%E5%8D%87%E6%BA%AB+%E7%BE%8E%E5%85%83%E4%B8%8A%E5%8D%87%E6%A0%BC%E5%B1%80%E6%9C%AA%E8%AE%8A",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565317",
-      "title": "「30．50綠色餐飲會議及展覽2026」將於12月8日假會展舉行",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565317/%E3%80%8C30%EF%BC%8E50%E7%B6%A0%E8%89%B2%E9%A4%90%E9%A3%B2%E6%9C%83%E8%AD%B0%E5%8F%8A%E5%B1%95%E8%A6%BD2026%E3%80%8D%E5%B0%87%E6%96%BC12%E6%9C%888%E6%97%A5%E5%81%87%E6%9C%83%E5%B1%95%E8%88%89%E8%A1%8C",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565318",
-      "title": "經民聯：推動樓宇安全改革十項建議",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565318/%E7%B6%93%E6%B0%91%E8%81%AF%EF%BC%9A%E6%8E%A8%E5%8B%95%E6%A8%93%E5%AE%87%E5%AE%89%E5%85%A8%E6%94%B9%E9%9D%A9%E5%8D%81%E9%A0%85%E5%BB%BA%E8%AD%B0",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565319",
-      "title": "2026年中銀國際「科創菁英．賦能興港」青年科技人才助學培育計畫",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565319/2026%E5%B9%B4%E4%B8%AD%E9%8A%80%E5%9C%8B%E9%9A%9B%E3%80%8C%E7%A7%91%E5%89%B5%E8%8F%81%E8%8B%B1%EF%BC%8E%E8%B3%A6%E8%83%BD%E8%88%88%E6%B8%AF%E3%80%8D%E9%9D%92%E5%B9%B4%E7%A7%91%E6%8A%80%E4%BA%BA%E6%89%8D%E5%8A%A9%E5%AD%B8%E5%9F%B9%E8%82%B2%E8%A8%88%E7%95%AB",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565320",
-      "title": "Pingu™登陸尖沙咀LCX「NOOT NOOT聖誕冰FUN小鎮」登場",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565320/Pingu%E2%84%A2%E7%99%BB%E9%99%B8%E5%B0%96%E6%B2%99%E5%92%80LCX%E3%80%8CNOOT+NOOT%E8%81%96%E8%AA%95%E5%86%B0FUN%E5%B0%8F%E9%8E%AE%E3%80%8D%E7%99%BB%E5%A0%B4",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565321",
-      "title": "MegaBox呈獻「聖誕音樂館：璀璨聖誕之旅」",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565321/MegaBox%E5%91%88%E7%8D%BB%E3%80%8C%E8%81%96%E8%AA%95%E9%9F%B3%E6%A8%82%E9%A4%A8%EF%BC%9A%E7%92%80%E7%92%A8%E8%81%96%E8%AA%95%E4%B9%8B%E6%97%85%E3%80%8D",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565322",
-      "title": "全港首個「煙韌市集 2.0」首度進駐上水廣場",
-      "url": "https://www.hkej.com/dailynews/investment/article/4565322/%E5%85%A8%E6%B8%AF%E9%A6%96%E5%80%8B%E3%80%8C%E7%85%99%E9%9F%8C%E5%B8%82%E9%9B%86+2.0%E3%80%8D%E9%A6%96%E5%BA%A6%E9%80%B2%E9%A7%90%E4%B8%8A%E6%B0%B4%E5%BB%A3%E5%A0%B4",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565248",
-      "title": "年輕人掀反抗浪潮 新型民主扎根",
-      "url": "https://www.hkej.com/dailynews/commentary/article/4565248/%E5%B9%B4%E8%BC%95%E4%BA%BA%E6%8E%80%E5%8F%8D%E6%8A%97%E6%B5%AA%E6%BD%AE+%E6%96%B0%E5%9E%8B%E6%B0%91%E4%B8%BB%E6%89%8E%E6%A0%B9",
+      "article_id": "4565750",
+      "title": "我笑他人看不穿 別誤會星爺",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565750/%E6%88%91%E7%AC%91%E4%BB%96%E4%BA%BA%E7%9C%8B%E4%B8%8D%E7%A9%BF+%E5%88%A5%E8%AA%A4%E6%9C%83%E6%98%9F%E7%88%BA",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -924,12 +602,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565249",
-      "title": "樓宇維修局向多方負責考驗大",
-      "url": "https://www.hkej.com/dailynews/commentary/article/4565249/%E6%A8%93%E5%AE%87%E7%B6%AD%E4%BF%AE%E5%B1%80%E5%90%91%E5%A4%9A%E6%96%B9%E8%B2%A0%E8%B2%AC%E8%80%83%E9%A9%97%E5%A4%A7",
+      "article_id": "4565754",
+      "title": "「標準危疾定義」新規格 創長遠價值",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565754/%E3%80%8C%E6%A8%99%E6%BA%96%E5%8D%B1%E7%96%BE%E5%AE%9A%E7%BE%A9%E3%80%8D%E6%96%B0%E8%A6%8F%E6%A0%BC+%E5%89%B5%E9%95%B7%E9%81%A0%E5%83%B9%E5%80%BC",
       "source_sections": [
         "daily_toc"
       ],
@@ -944,12 +622,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565250",
-      "title": "深入九龍城尖沙咀 看草根全球化與無形網絡",
-      "url": "https://www.hkej.com/dailynews/commentary/article/4565250/%E6%B7%B1%E5%85%A5%E4%B9%9D%E9%BE%8D%E5%9F%8E%E5%B0%96%E6%B2%99%E5%92%80+%E7%9C%8B%E8%8D%89%E6%A0%B9%E5%85%A8%E7%90%83%E5%8C%96%E8%88%87%E7%84%A1%E5%BD%A2%E7%B6%B2%E7%B5%A1",
+      "article_id": "4565755",
+      "title": "金價弱勢未改 3841美元不容失",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565755/%E9%87%91%E5%83%B9%E5%BC%B1%E5%8B%A2%E6%9C%AA%E6%94%B9+3841%E7%BE%8E%E5%85%83%E4%B8%8D%E5%AE%B9%E5%A4%B1",
       "source_sections": [
         "daily_toc"
       ],
@@ -964,12 +642,112 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565204",
-      "title": "新世界突停牌 傳供股籌250億 規模達市值兩倍 銀行「軟包銷」降風險",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565204/%E6%96%B0%E4%B8%96%E7%95%8C%E7%AA%81%E5%81%9C%E7%89%8C+%E5%82%B3%E4%BE%9B%E8%82%A1%E7%B1%8C250%E5%84%84",
+      "article_id": "4565764",
+      "title": "英雄敍事終結 進入後黃仁勳時代",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565764/%E8%8B%B1%E9%9B%84%E6%95%8D%E4%BA%8B%E7%B5%82%E7%B5%90+%E9%80%B2%E5%85%A5%E5%BE%8C%E9%BB%83%E4%BB%81%E5%8B%B3%E6%99%82%E4%BB%A3",
+      "source_sections": [
+        "daily_toc"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565765",
+      "title": "TCL電子基本面良好 伺機低吸",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565765/TCL%E9%9B%BB%E5%AD%90%E5%9F%BA%E6%9C%AC%E9%9D%A2%E8%89%AF%E5%A5%BD+%E4%BC%BA%E6%A9%9F%E4%BD%8E%E5%90%B8",
+      "source_sections": [
+        "daily_toc"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565770",
+      "title": "輝達變曼聯 炒人容易收拾難",
+      "url": "https://www.hkej.com/dailynews/investment/article/4565770/%E8%BC%9D%E9%81%94%E8%AE%8A%E6%9B%BC%E8%81%AF+%E7%82%92%E4%BA%BA%E5%AE%B9%E6%98%93%E6%94%B6%E6%8B%BE%E9%9B%A3",
+      "source_sections": [
+        "daily_toc"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565839",
+      "title": "重燃內需之火：讓資源跟着人走",
+      "url": "https://www.hkej.com/dailynews/commentary/article/4565839/%E9%87%8D%E7%87%83%E5%85%A7%E9%9C%80%E4%B9%8B%E7%81%AB%EF%BC%9A%E8%AE%93%E8%B3%87%E6%BA%90%E8%B7%9F%E7%9D%80%E4%BA%BA%E8%B5%B0",
+      "source_sections": [
+        "daily_toc"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565841",
+      "title": "「萬聖月」大成功大啟示",
+      "url": "https://www.hkej.com/dailynews/commentary/article/4565841/%E3%80%8C%E8%90%AC%E8%81%96%E6%9C%88%E3%80%8D%E5%A4%A7%E6%88%90%E5%8A%9F%E5%A4%A7%E5%95%9F%E7%A4%BA",
+      "source_sections": [
+        "daily_toc"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565842",
+      "title": "IT巨頭壟斷釀大癱瘓 企業應預設應急機制",
+      "url": "https://www.hkej.com/dailynews/commentary/article/4565842/IT%E5%B7%A8%E9%A0%AD%E5%A3%9F%E6%96%B7%E9%87%80%E5%A4%A7%E7%99%B1%E7%98%93+%E4%BC%81%E6%A5%AD%E6%87%89%E9%A0%90%E8%A8%AD%E6%87%89%E6%80%A5%E6%A9%9F%E5%88%B6",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -985,12 +763,33 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565205",
-      "title": "財政部：港MPF不屬離岸信託稅範圍",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565205/%E8%B2%A1%E6%94%BF%E9%83%A8%EF%BC%9A%E6%B8%AFMPF%E4%B8%8D%E5%B1%AC%E9%9B%A2%E5%B2%B8%E4%BF%A1%E8%A8%97%E7%A8%85%E7%AF%84%E5%9C%8D",
+      "article_id": "4565783",
+      "title": "從黃樂「改名」看香港價值",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565783/%E5%BE%9E%E9%BB%83%E6%A8%82%E3%80%8C%E6%94%B9%E5%90%8D%E3%80%8D%E7%9C%8B%E9%A6%99%E6%B8%AF%E5%83%B9%E5%80%BC",
+      "source_sections": [
+        "daily_toc",
+        "daily_finnews"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565784",
+      "title": "餐飲業進軍灣區 靠「港式特色」突圍 價格定位因地制宜 食安品質服務致勝",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565784/%E9%A4%90%E9%A3%B2%E6%A5%AD%E9%80%B2%E8%BB%8D%E7%81%A3%E5%8D%80+%E9%9D%A0%E3%80%8C%E6%B8%AF%E5%BC%8F%E7%89%B9%E8%89%B2%E3%80%8D%E7%AA%81%E5%9C%8D",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1000,18 +799,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "為打擊離岸信託納稅人逃稅情況，國家財政部與稅務總局今年7月宣布，將對居民納稅人從海外信託中所獲收益，徵收20%稅款，並要求他們在上月22日之 ...",
+      "summary": "隨着港人北上消費常態化及粵港澳大灣區一體化推進，不少香港餐飲品牌正積極「北上」開拓擁有逾8600 萬人口的龐大市場，但很多人說，內地市場對價 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565206",
-      "title": "建滔「三折價」27億 購銀主盤綠景NEO",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565206/%E5%BB%BA%E6%BB%94%E3%80%8C%E4%B8%89%E6%8A%98%E5%83%B9%E3%80%8D27%E5%84%84++%E8%B3%BC%E9%8A%80%E4%B8%BB%E7%9B%A4%E7%B6%A0%E6%99%AFNEO",
+      "article_id": "4565785",
+      "title": "金百加北上33年 拓精品咖啡市場",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565785/%E9%87%91%E7%99%BE%E5%8A%A0%E5%8C%97%E4%B8%8A33%E5%B9%B4++%E6%8B%93%E7%B2%BE%E5%93%81%E5%92%96%E5%95%A1%E5%B8%82%E5%A0%B4",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1021,18 +820,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "建滔集團（00148）公布，以總代價27億元收購位於觀塘海濱道123號的物業，即綠景NEO，收購價27億元，以總樓面約59.62萬方呎計，呎 ...",
+      "summary": "近年不少本港餐飲公司積極拓展大灣區市場，食品及飲料批發商金百加集團逾33年前就已看好內地前景並銳意拓展當地市場，亦是其中一個成功例子。集團主 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565207",
-      "title": "內地推進新型儲能市場化",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565207/%E5%85%A7%E5%9C%B0%E6%8E%A8%E9%80%B2%E6%96%B0%E5%9E%8B%E5%84%B2%E8%83%BD%E5%B8%82%E5%A0%B4%E5%8C%96",
+      "article_id": "4565787",
+      "title": "鄧白氏香港續約CCRA營運商",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565787/%E9%84%A7%E7%99%BD%E6%B0%8F%E9%A6%99%E6%B8%AF%E7%BA%8C%E7%B4%84CCRA%E7%87%9F%E9%81%8B%E5%95%86",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1042,18 +841,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "為積極培育新興支柱產業，大力發展新型儲能，國家發改委、國家能源局聯合印發《十五五新型儲能實施方案》（下稱《方案》），提出十五五時期，要推動新 ...",
+      "summary": "收集本地中小企信貸紀錄的香港商業信貸資料庫（CCRA），一直由鄧白氏商業信貸資料（香港）（Dun & Bradstreet〔HK〕，下稱鄧白 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565208",
-      "title": "科企累恒指挫370 夜期高水84點",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565208/%E7%A7%91%E4%BC%81%E7%B4%AF%E6%81%92%E6%8C%87%E6%8C%AB370+%E5%A4%9C%E6%9C%9F%E9%AB%98%E6%B0%B484%E9%BB%9E",
+      "article_id": "4565788",
+      "title": "保德信籲多元配置優質債",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565788/%E4%BF%9D%E5%BE%B7%E4%BF%A1%E7%B1%B2%E5%A4%9A%E5%85%83%E9%85%8D%E7%BD%AE%E5%84%AA%E8%B3%AA%E5%82%B5",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1063,18 +862,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "市場憂慮輝達（Nvidia）行政總裁黃仁勳辭職對人工智能（AI）產業前景帶來的衝擊，港股周五（13日）顯著受壓，進一步失守兩萬四關口及20天 ...",
+      "summary": "保德信全球債券主管兼首席投資策略師Robert Tipp認為，美國中期選舉結果不會對美國債市與經濟造成全面影響，他相對更關注美國加息步伐加快 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565209",
-      "title": "衍生品收市後 下月中數碼支付",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565209/%E8%A1%8D%E7%94%9F%E5%93%81%E6%94%B6%E5%B8%82%E5%BE%8C+%E4%B8%8B%E6%9C%88%E4%B8%AD%E6%95%B8%E7%A2%BC%E6%94%AF%E4%BB%98",
+      "article_id": "4565789",
+      "title": "證券無紙化今實施 攻略有別 鍾絳虹：長揸放持股易 短炒存倉券商",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565789/%E8%AD%89%E5%88%B8%E7%84%A1%E7%B4%99%E5%8C%96%E4%BB%8A%E5%AF%A6%E6%96%BD+%E6%94%BB%E7%95%A5%E6%9C%89%E5%88%A5++",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1084,18 +883,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "港交所（00388）宣布，將於12月14日推出新的數碼支付方案，便利結算參與者在衍生產品市場收市後交易時段支付預繳按金。 便利5時至凌晨1點 ...",
+      "summary": "證券無紙化今日起正式實施，投資者可開立「持股易」戶口（USI設施），為日後持有無紙股票做準備。Vistra卓佳董事總經理兼IPO及過戶處總監 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565210",
-      "title": "貼現窗拆出77億 規模七年來最大",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565210/%E8%B2%BC%E7%8F%BE%E7%AA%97%E6%8B%86%E5%87%BA77%E5%84%84++%E8%A6%8F%E6%A8%A1%E4%B8%83%E5%B9%B4%E4%BE%86%E6%9C%80%E5%A4%A7",
+      "article_id": "4565790",
+      "title": "新股市場遇冷 難斷言步入下行周期",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565790/%E6%96%B0%E8%82%A1%E5%B8%82%E5%A0%B4%E9%81%87%E5%86%B7+%E9%9B%A3%E6%96%B7%E8%A8%80%E6%AD%A5%E5%85%A5%E4%B8%8B%E8%A1%8C%E5%91%A8%E6%9C%9F",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1105,18 +904,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "貼現窗是金融管理局為銀行在港元資金市場收市後提供的隔夜流動資金借貸機制，公開資料顯示，有銀行於周四（12日）透過貼現窗操作，向該局借入76. ...",
+      "summary": "有「新股女王」之稱的Vistra卓佳董事總經理兼IPO及過戶處總監鍾絳虹坦言，新股市場近期有所冷卻，參與IPO的散戶人數確實較今年高峰時期大 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565212",
-      "title": "港超級豪宅成交額 稱冠全球 去季123億飆五成 4年來首超杜拜",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565212/%E6%B8%AF%E8%B6%85%E7%B4%9A%E8%B1%AA%E5%AE%85%E6%88%90%E4%BA%A4%E9%A1%8D+%E7%A8%B1%E5%86%A0%E5%85%A8%E7%90%83++",
+      "article_id": "4565791",
+      "title": "Lazard：AI助主動型基金跑贏大市",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565791/Lazard%EF%BC%9AAI%E5%8A%A9%E4%B8%BB%E5%8B%95%E5%9E%8B%E5%9F%BA%E9%87%91%E8%B7%91%E8%B4%8F%E5%A4%A7%E5%B8%82",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1126,18 +925,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "物業顧問萊坊發表《全球超級豪宅報告》顯示，今年第三季本港錄得78宗價值1000萬美元以上的住宅交易，總成交額按年增51.6%，至15.77億 ...",
+      "summary": "環球金融機構陸續引入人工智能（AI）等科技，提升營運效益，基金公司Lazard資產管理表示，利用AI協助投資令整個工作流程逆轉，過往要花長時 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565213",
-      "title": "新投資移民申請破五千宗",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565213/%E6%96%B0%E6%8A%95%E8%B3%87%E7%A7%BB%E6%B0%91%E7%94%B3%E8%AB%8B%E7%A0%B4%E4%BA%94%E5%8D%83%E5%AE%97",
+      "article_id": "4565792",
+      "title": "恒瑞12產品納國家醫保目錄",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565792/%E6%81%92%E7%91%9E12%E7%94%A2%E5%93%81%E7%B4%8D%E5%9C%8B%E5%AE%B6%E9%86%AB%E4%BF%9D%E7%9B%AE%E9%8C%84",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1147,18 +946,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "財經事務及庫務局表示，「新資本投資者入境計劃」（「新計劃」）自2024年3月實施以來，廣受業界及資產擁有人歡迎，持續吸引環球高淨值人士和資本 ...",
+      "summary": "多家本港上市的醫藥股公布有藥品納入國家醫保目錄，包括恒瑞醫藥（01276）、遠大醫藥（00512）、派格生物醫藥（02565）、綠葉製藥（0 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565214",
-      "title": "港研引入「受保護單元公司」架構",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565214/%E6%B8%AF%E7%A0%94%E5%BC%95%E5%85%A5%E3%80%8C%E5%8F%97%E4%BF%9D%E8%AD%B7%E5%96%AE%E5%85%83%E5%85%AC%E5%8F%B8%E3%80%8D%E6%9E%B6%E6%A7%8B",
+      "article_id": "4565793",
+      "title": "環球匯「數碼分身模型」助環保減廢",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565793/%E7%92%B0%E7%90%83%E5%8C%AF%E3%80%8C%E6%95%B8%E7%A2%BC%E5%88%86%E8%BA%AB%E6%A8%A1%E5%9E%8B%E3%80%8D%E5%8A%A9%E7%92%B0%E4%BF%9D%E6%B8%9B%E5%BB%A2",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1168,18 +967,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "財政司司長陳茂波周五（13日）在2026亞洲保險論壇致詞時表示，香港將鞏固保險業監管及資本基礎，並拓展航運、新興產業及保險相連證券市場，提升 ...",
+      "summary": "企業日趨關注辦公室的環保效能。新地（00016）旗下啟勝管理服務副董事總經理朱啟明表示，位於高鐵西九龍站上蓋的環球匯（IGC）已獲得10個綠 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565216",
-      "title": "內地上月人幣貸款減1000億 相隔兩月再收縮 料需財策托底",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565216/%E5%85%A7%E5%9C%B0%E4%B8%8A%E6%9C%88%E4%BA%BA%E5%B9%A3%E8%B2%B8%E6%AC%BE%E6%B8%9B1000%E5%84%84++",
+      "article_id": "4565794",
+      "title": "中證監研長效機制 應對跨境行業風險",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565794/%E4%B8%AD%E8%AD%89%E7%9B%A3%E7%A0%94%E9%95%B7%E6%95%88%E6%A9%9F%E5%88%B6++%E6%87%89%E5%B0%8D%E8%B7%A8%E5%A2%83%E8%A1%8C%E6%A5%AD%E9%A2%A8%E9%9A%AA",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1189,18 +988,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "內地需求持續疲弱，今年10月份人民幣貸款再度按月轉跌。根據人民銀行最新的金融統計數據報告顯示，10月底人民幣貸款餘額為283.33萬億元（人 ...",
+      "summary": "中證監主席吳清【圖】11月14日在首屆中國資本市場學術年會開幕式致詞表示，進一步深化市場穩定長效機制研究；中國資本市場從未像今天這樣與全球資 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565217",
-      "title": "中國貨物貿易順差破頂",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565217/%E4%B8%AD%E5%9C%8B%E8%B2%A8%E7%89%A9%E8%B2%BF%E6%98%93%E9%A0%86%E5%B7%AE%E7%A0%B4%E9%A0%82",
+      "article_id": "4565795",
+      "title": "泰國司法部調查 綠茶非執董請辭",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565795/%E6%B3%B0%E5%9C%8B%E5%8F%B8%E6%B3%95%E9%83%A8%E8%AA%BF%E6%9F%A5++%E7%B6%A0%E8%8C%B6%E9%9D%9E%E5%9F%B7%E8%91%A3%E8%AB%8B%E8%BE%AD",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1210,18 +1009,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "國家外管局周五（13日）公布初步數據顯示，按美元計值，今年第三季度，中國經常賬戶順差2761億元（美元．下同），其中，貨物貿易順差3501億 ...",
+      "summary": "綠茶集團（06831）公布，上周五接獲獨立非執行董事Bruno Robert Mercier通知，泰國司法部特別調查署（DSI）正在對其進行 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565218",
-      "title": "人幣全球支付佔比 滙豐：有機會翻倍",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565218/%E4%BA%BA%E5%B9%A3%E5%85%A8%E7%90%83%E6%94%AF%E4%BB%98%E4%BD%94%E6%AF%94++%E6%BB%99%E8%B1%90%EF%BC%9A%E6%9C%89%E6%A9%9F%E6%9C%83%E7%BF%BB%E5%80%8D",
+      "article_id": "4565796",
+      "title": "優必選譚旻：機械人十年內「入屋」 大腦成熟身體跟不上 靠工廠數據打通",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565796/%E5%84%AA%E5%BF%85%E9%81%B8%E8%AD%9A%E6%97%BB%EF%BC%9A%E6%A9%9F%E6%A2%B0%E4%BA%BA%E5%8D%81%E5%B9%B4%E5%85%A7%E3%80%8C%E5%85%A5%E5%B1%8B%E3%80%8D",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1231,18 +1030,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "人民幣在國際支付及應用不斷提升，滙豐人民幣國際化環球主管張捷（Vina Cheung）接受彭博訪問時表示，人民幣在全球支付中的佔比，較目前6 ...",
+      "summary": "近年具身智能（Embodied AI）與人形機械人浪潮席捲全球，將科幻場景帶入現實，具身智能的商業化過程，正由「技術展示」進化為規模化落地； ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565219",
-      "title": "勒令停牌近一個月 茶百道查IPO涉操縱",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565219/%E5%8B%92%E4%BB%A4%E5%81%9C%E7%89%8C%E8%BF%91%E4%B8%80%E5%80%8B%E6%9C%88++%E8%8C%B6%E7%99%BE%E9%81%93%E6%9F%A5IPO%E6%B6%89%E6%93%8D%E7%B8%B1",
+      "article_id": "4565797",
+      "title": "AI路線分化 美重通用華攻場景",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565797/AI%E8%B7%AF%E7%B7%9A%E5%88%86%E5%8C%96+%E7%BE%8E%E9%87%8D%E9%80%9A%E7%94%A8%E8%8F%AF%E6%94%BB%E5%A0%B4%E6%99%AF",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1252,18 +1051,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "內地連鎖茶飲企業茶百道（02555）10月13日遭證監會勒令停牌。證監會當日表示，關注該公司的首次公開發售（IPO）可能曾被人為操縱，以營造 ...",
+      "summary": "近年中美科技競爭激烈，譚旻（Michael）指出，從投資角度，美國對他們口中「超級智能」（SI）的投入，是中國數以千倍，像當地市值最高的七大 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565220",
-      "title": "HKTVmall上月GMV增12%",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565220/HKTVmall%E4%B8%8A%E6%9C%88GMV%E5%A2%9E12%25",
+      "article_id": "4565798",
+      "title": "港產學研忌坐視 籲參與內地競爭",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565798/%E6%B8%AF%E7%94%A2%E5%AD%B8%E7%A0%94%E5%BF%8C%E5%9D%90%E8%A6%96++%E7%B1%B2%E5%8F%83%E8%88%87%E5%85%A7%E5%9C%B0%E7%AB%B6%E7%88%AD",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1273,18 +1072,18 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "香港科技探索（01137）公布，10月HKTVmall訂單總商品交易額（GMV）7.68億元，按年增加11.6%，按月升0.5%。期內，平均 ...",
+      "summary": "2012年成立的優必選，在2023年12月登陸港股市場，譚旻（Michael）直言，作為「人形機械人第一股」，公司在香港收穫三大核心支持：首 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565221",
-      "title": "中國黃金國際上季溢利升79%",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4565221/%E4%B8%AD%E5%9C%8B%E9%BB%83%E9%87%91%E5%9C%8B%E9%9A%9B%E4%B8%8A%E5%AD%A3%E6%BA%A2%E5%88%A9%E5%8D%8779%25",
+      "article_id": "4565799",
+      "title": "大夢敢想 小事肯做",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565799/%E5%A4%A7%E5%A4%A2%E6%95%A2%E6%83%B3++%E5%B0%8F%E4%BA%8B%E8%82%AF%E5%81%9A",
       "source_sections": [
         "daily_toc",
         "daily_finnews"
@@ -1294,258 +1093,144 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "中國黃金國際（02099）公布截至9月底止季度業績，股東應佔溢利2.52億元（美元．下同），按年升78.77%；每股盈利63.65仙。期內， ...",
+      "summary": "在《一語千金》節目中，主持人會邀請嘉賓分享一句人生格言。譚旻的座右銘就是「Dream big、Do small」，首先心懷世界，抱有很大夢想 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565237",
-      "title": "單幢新盤齊上樓書 186伙蠢動 深水埗高逸擬月內賣 北角明翹峯攻兩房",
-      "url": "https://www.hkej.com/dailynews/property/article/4565237/%E5%96%AE%E5%B9%A2%E6%96%B0%E7%9B%A4%E9%BD%8A%E4%B8%8A%E6%A8%93%E6%9B%B8+186%E4%BC%99%E8%A0%A2%E5%8B%95++",
+      "article_id": "4565800",
+      "title": "機械人初現泡沫 下游產業拓賽道 直擊出貨後去向 租售維修有需求",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565800/%E6%A9%9F%E6%A2%B0%E4%BA%BA%E5%88%9D%E7%8F%BE%E6%B3%A1%E6%B2%AB+%E4%B8%8B%E6%B8%B8%E7%94%A2%E6%A5%AD%E6%8B%93%E8%B3%BD%E9%81%93",
       "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565238",
-      "title": "西半山天御5591呎巨宅 5.3億沽",
-      "url": "https://www.hkej.com/dailynews/property/article/4565238/%E8%A5%BF%E5%8D%8A%E5%B1%B1%E5%A4%A9%E5%BE%A15591%E5%91%8E%E5%B7%A8%E5%AE%85+5.3%E5%84%84%E6%B2%BD",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565239",
-      "title": "南豐廣場凶宅呎售7679 低水45%",
-      "url": "https://www.hkej.com/dailynews/property/article/4565239/%E5%8D%97%E8%B1%90%E5%BB%A3%E5%A0%B4%E5%87%B6%E5%AE%85%E5%91%8E%E5%94%AE7679+%E4%BD%8E%E6%B0%B445%25",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565240",
-      "title": "九龍灣啓匯重建 削樓面提覆核",
-      "url": "https://www.hkej.com/dailynews/property/article/4565240/%E4%B9%9D%E9%BE%8D%E7%81%A3%E5%95%93%E5%8C%AF%E9%87%8D%E5%BB%BA+%E5%89%8A%E6%A8%93%E9%9D%A2%E6%8F%90%E8%A6%86%E6%A0%B8",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565241",
-      "title": "謝婷婷THE ASTER 每呎76元租出破頂",
-      "url": "https://www.hkej.com/dailynews/property/article/4565241/%E8%AC%9D%E5%A9%B7%E5%A9%B7THE+ASTER++%E6%AF%8F%E5%91%8E76%E5%85%83%E7%A7%9F%E5%87%BA%E7%A0%B4%E9%A0%82",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565242",
-      "title": "資助房「家有初生」 白表按揭最高95%",
-      "url": "https://www.hkej.com/dailynews/property/article/4565242/%E8%B3%87%E5%8A%A9%E6%88%BF%E3%80%8C%E5%AE%B6%E6%9C%89%E5%88%9D%E7%94%9F%E3%80%8D++%E7%99%BD%E8%A1%A8%E6%8C%89%E6%8F%AD%E6%9C%80%E9%AB%9895%25",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4565243",
-      "title": "CCL連跌5星期",
-      "url": "https://www.hkej.com/dailynews/property/article/4565243/CCL%E9%80%A3%E8%B7%8C5%E6%98%9F%E6%9C%9F",
-      "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
       "publication_time": "",
       "publication_time_verified": false,
       "publication_precision": "",
       "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "text_access": "public_summary",
+      "summary": "自去年春晚登台表演「出圈」後，人形機械人既獲國策支持，也受資本熱烈追捧；其中宇樹科技今年8月登陸A股，上市首日市值一度衝上4449億元（人民 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565245",
-      "title": "中半山雅盈峰 藝文結合奢華 坐擁港島校網王 頂級會所侍酒師駐場",
-      "url": "https://www.hkej.com/dailynews/property/article/4565245/%E4%B8%AD%E5%8D%8A%E5%B1%B1%E9%9B%85%E7%9B%88%E5%B3%B0+%E8%97%9D%E6%96%87%E7%B5%90%E5%90%88%E5%A5%A2%E8%8F%AF++",
+      "article_id": "4565801",
+      "title": "登台費劈八成 避內捲轉戰海外",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565801/%E7%99%BB%E5%8F%B0%E8%B2%BB%E5%8A%88%E5%85%AB%E6%88%90+%E9%81%BF%E5%85%A7%E6%8D%B2%E8%BD%89%E6%88%B0%E6%B5%B7%E5%A4%96",
       "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
       "publication_time": "",
       "publication_time_verified": false,
       "publication_precision": "",
       "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "text_access": "public_summary",
+      "summary": "人形機械人未真正進廠，目前主要靠「登台」謀生。機械人代理商余鵬飛說，9月開學，不少學校預訂機械人表演；粵西年例、遊神等傳統慶典，也把昔日由真 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565246",
-      "title": "俯瞰中環金鐘 享雙公園景致",
-      "url": "https://www.hkej.com/dailynews/property/article/4565246/%E4%BF%AF%E7%9E%B0%E4%B8%AD%E7%92%B0%E9%87%91%E9%90%98+%E4%BA%AB%E9%9B%99%E5%85%AC%E5%9C%92%E6%99%AF%E8%87%B4",
+      "article_id": "4565802",
+      "title": "「真機數採」回報低 投資趨審慎",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565802/%E3%80%8C%E7%9C%9F%E6%A9%9F%E6%95%B8%E6%8E%A1%E3%80%8D%E5%9B%9E%E5%A0%B1%E4%BD%8E+%E6%8A%95%E8%B3%87%E8%B6%A8%E5%AF%A9%E6%85%8E",
       "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
       "publication_time": "",
       "publication_time_verified": false,
       "publication_precision": "",
       "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "text_access": "public_summary",
+      "summary": "人形機械人獲國家重點培育，但要學會拿杯、搬貨、分揀物件，須先有大量動作數據。去年多地興建數據採集廠（數採廠），操作員透過外骨骼或控制器遙控真 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565247",
-      "title": "睇樓精選",
-      "url": "https://www.hkej.com/dailynews/property/article/4565247/%E7%9D%87%E6%A8%93%E7%B2%BE%E9%81%B8",
+      "article_id": "4565803",
+      "title": "催生維修筍工 港人北上學師",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565803/%E5%82%AC%E7%94%9F%E7%B6%AD%E4%BF%AE%E7%AD%8D%E5%B7%A5+%E6%B8%AF%E4%BA%BA%E5%8C%97%E4%B8%8A%E5%AD%B8%E5%B8%AB",
       "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
       "publication_time": "",
       "publication_time_verified": false,
       "publication_precision": "",
       "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "text_access": "public_summary",
+      "summary": "人人都怕機械人搶飯碗，它卻先催生一門「筍工」──機械人維修。有人聞到商機開班授徒，也有人趕來學藝，另謀出路。深圳銀河領航機械人培訓基地屬於前 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565222",
-      "title": "議員促「首長責任制」查瑪麗壞𨋢 譴責醫管局監督不力 甯漢豪稱未達啟動要求",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565222/%E8%AD%B0%E5%93%A1%E4%BF%83%E3%80%8C%E9%A6%96%E9%95%B7%E8%B2%AC%E4%BB%BB%E5%88%B6%E3%80%8D%E6%9F%A5%E7%91%AA%E9%BA%97%E5%A3%9E%F0%A8%8B%A2",
+      "article_id": "4565809",
+      "title": "中國戰隊逆勝南韓 《英雄聯盟》賽奪冠",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565809/%E4%B8%AD%E5%9C%8B%E6%88%B0%E9%9A%8A%E9%80%86%E5%8B%9D%E5%8D%97%E9%9F%93+%E3%80%8A%E8%8B%B1%E9%9B%84%E8%81%AF%E7%9B%9F%E3%80%8B%E8%B3%BD%E5%A5%AA%E5%86%A0",
       "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
       "publication_time": "",
       "publication_time_verified": false,
       "publication_precision": "",
       "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "text_access": "public_summary",
+      "summary": "在美國紐約布魯克林的巴克萊中心舉行的2026《英雄聯盟》世界大賽冠軍戰，中國LPL賽區的BLG電子競技俱樂部，於先失一局的情況下連追三局，以 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565223",
-      "title": "特首讚亞殘運港隊說好香港故事",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565223/%E7%89%B9%E9%A6%96%E8%AE%9A%E4%BA%9E%E6%AE%98%E9%81%8B%E6%B8%AF%E9%9A%8A%E8%AA%AA%E5%A5%BD%E9%A6%99%E6%B8%AF%E6%95%85%E4%BA%8B",
+      "article_id": "4565810",
+      "title": "港機場機械人劃跑道線 全球首創",
+      "url": "https://www.hkej.com/dailynews/finnews/article/4565810/%E6%B8%AF%E6%A9%9F%E5%A0%B4%E6%A9%9F%E6%A2%B0%E4%BA%BA%E5%8A%83%E8%B7%91%E9%81%93%E7%B7%9A+%E5%85%A8%E7%90%83%E9%A6%96%E5%89%B5",
       "source_sections": [
-        "daily_toc"
+        "daily_toc",
+        "daily_finnews"
       ],
       "publication_time": "",
       "publication_time_verified": false,
       "publication_precision": "",
       "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
+      "text_access": "public_summary",
+      "summary": "本港機場今年9月起，應用「自動噴油機械人」，為跑道髹上不同線條及標識，是全球首個應用機械人進行有關工序的機場。該款外形像巡邏車的機械人，可將 ...",
       "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565224",
-      "title": "周守仁籲全港堂區辦宏福彌撒",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565224/%E5%91%A8%E5%AE%88%E4%BB%81%E7%B1%B2%E5%85%A8%E6%B8%AF%E5%A0%82%E5%8D%80%E8%BE%A6%E5%AE%8F%E7%A6%8F%E5%BD%8C%E6%92%92",
+      "article_id": "4565811",
+      "title": "嶺大學者倡安老業設AI私隱指引 陪伴機械人收集對話 長者未必知",
+      "url": "https://www.hkej.com/dailynews/ceoai/article/4565811/%E5%B6%BA%E5%A4%A7%E5%AD%B8%E8%80%85%E5%80%A1%E5%AE%89%E8%80%81%E6%A5%AD%E8%A8%ADAI%E7%A7%81%E9%9A%B1%E6%8C%87%E5%BC%95",
       "source_sections": [
         "daily_toc"
       ],
@@ -1560,12 +1245,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565225",
-      "title": "私隱署查麗港城擬用人臉識別",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565225/%E7%A7%81%E9%9A%B1%E7%BD%B2%E6%9F%A5%E9%BA%97%E6%B8%AF%E5%9F%8E%E6%93%AC%E7%94%A8%E4%BA%BA%E8%87%89%E8%AD%98%E5%88%A5",
+      "article_id": "4565812",
+      "title": "美Muse可代付費訂戶打電話",
+      "url": "https://www.hkej.com/dailynews/ceoai/article/4565812/%E7%BE%8EMuse%E5%8F%AF%E4%BB%A3%E4%BB%98%E8%B2%BB%E8%A8%82%E6%88%B6%E6%89%93%E9%9B%BB%E8%A9%B1",
       "source_sections": [
         "daily_toc"
       ],
@@ -1580,12 +1265,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565226",
-      "title": "蔡樹強出任副廉政專員",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565226/%E8%94%A1%E6%A8%B9%E5%BC%B7%E5%87%BA%E4%BB%BB%E5%89%AF%E5%BB%89%E6%94%BF%E5%B0%88%E5%93%A1",
+      "article_id": "4565813",
+      "title": "金門AI改善工地 奪DALA大獎",
+      "url": "https://www.hkej.com/dailynews/ceoai/article/4565813/%E9%87%91%E9%96%80AI%E6%94%B9%E5%96%84%E5%B7%A5%E5%9C%B0+%E5%A5%AADALA%E5%A4%A7%E7%8D%8E",
       "source_sections": [
         "daily_toc"
       ],
@@ -1600,12 +1285,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565227",
-      "title": "林百欣爭產案上訴 先審陳嘉信涉抄襲",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565227/%E6%9E%97%E7%99%BE%E6%AC%A3%E7%88%AD%E7%94%A2%E6%A1%88%E4%B8%8A%E8%A8%B4++%E5%85%88%E5%AF%A9%E9%99%B3%E5%98%89%E4%BF%A1%E6%B6%89%E6%8A%84%E8%A5%B2",
+      "article_id": "4565814",
+      "title": "AWS工程師：精英要多疑兼懶惰",
+      "url": "https://www.hkej.com/dailynews/ceoai/article/4565814/AWS%E5%B7%A5%E7%A8%8B%E5%B8%AB%EF%BC%9A%E7%B2%BE%E8%8B%B1%E8%A6%81%E5%A4%9A%E7%96%91%E5%85%BC%E6%87%B6%E6%83%B0",
       "source_sections": [
         "daily_toc"
       ],
@@ -1620,12 +1305,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565228",
-      "title": "法官團周日啟程 赴福建交流訪問",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565228/%E6%B3%95%E5%AE%98%E5%9C%98%E5%91%A8%E6%97%A5%E5%95%9F%E7%A8%8B++%E8%B5%B4%E7%A6%8F%E5%BB%BA%E4%BA%A4%E6%B5%81%E8%A8%AA%E5%95%8F",
+      "article_id": "4565816",
+      "title": "股票代幣平台謀攻AI自主交易",
+      "url": "https://www.hkej.com/dailynews/ceoai/article/4565816/%E8%82%A1%E7%A5%A8%E4%BB%A3%E5%B9%A3%E5%B9%B3%E5%8F%B0%E8%AC%80%E6%94%BBAI%E8%87%AA%E4%B8%BB%E4%BA%A4%E6%98%93",
       "source_sections": [
         "daily_toc"
       ],
@@ -1640,12 +1325,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565230",
-      "title": "鄺港傑曾去信胞弟 圖夾口供證父殺人",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565230/%E9%84%BA%E6%B8%AF%E5%82%91%E6%9B%BE%E5%8E%BB%E4%BF%A1%E8%83%9E%E5%BC%9F+%E5%9C%96%E5%A4%BE%E5%8F%A3%E4%BE%9B%E8%AD%89%E7%88%B6%E6%AE%BA%E4%BA%BA",
+      "article_id": "4565817",
+      "title": "AI發展不能只踩油無煞車",
+      "url": "https://www.hkej.com/dailynews/ceoai/article/4565817/AI%E7%99%BC%E5%B1%95%E4%B8%8D%E8%83%BD%E5%8F%AA%E8%B8%A9%E6%B2%B9%E7%84%A1%E7%85%9E%E8%BB%8A",
       "source_sections": [
         "daily_toc"
       ],
@@ -1660,12 +1345,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565231",
-      "title": "31歲失業漢疑不甘捱罵 怒斬母親 AI搶飯碗衍生社會問題 專家籲加強支援",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565231/31%E6%AD%B2%E5%A4%B1%E6%A5%AD%E6%BC%A2%E7%96%91%E4%B8%8D%E7%94%98%E6%8D%B1%E7%BD%B5+%E6%80%92%E6%96%AC%E6%AF%8D%E8%A6%AA++",
+      "article_id": "4565818",
+      "title": "香港寬頻月租12.5萬進駐怡和街 銅鑼灣首開地舖 租金較高峰平七成",
+      "url": "https://www.hkej.com/dailynews/property/article/4565818/%E9%A6%99%E6%B8%AF%E5%AF%AC%E9%A0%BB%E6%9C%88%E7%A7%9F12.5%E8%90%AC%E9%80%B2%E9%A7%90%E6%80%A1%E5%92%8C%E8%A1%97",
       "source_sections": [
         "daily_toc"
       ],
@@ -1680,12 +1365,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565232",
-      "title": "長期陷困境 恐否定自我",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565232/%E9%95%B7%E6%9C%9F%E9%99%B7%E5%9B%B0%E5%A2%83+%E6%81%90%E5%90%A6%E5%AE%9A%E8%87%AA%E6%88%91",
+      "article_id": "4565819",
+      "title": "10月舖位租賃量額均上升",
+      "url": "https://www.hkej.com/dailynews/property/article/4565819/10%E6%9C%88%E8%88%96%E4%BD%8D%E7%A7%9F%E8%B3%83%E9%87%8F%E9%A1%8D%E5%9D%87%E4%B8%8A%E5%8D%87",
       "source_sections": [
         "daily_toc"
       ],
@@ -1700,12 +1385,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565233",
-      "title": "理大每年5000萬研航天科技",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565233/%E7%90%86%E5%A4%A7%E6%AF%8F%E5%B9%B45000%E8%90%AC%E7%A0%94%E8%88%AA%E5%A4%A9%E7%A7%91%E6%8A%80",
+      "article_id": "4565820",
+      "title": "一手兩日八十成交翻倍 瑅海最旺",
+      "url": "https://www.hkej.com/dailynews/property/article/4565820/%E4%B8%80%E6%89%8B%E5%85%A9%E6%97%A5%E5%85%AB%E5%8D%81%E6%88%90%E4%BA%A4%E7%BF%BB%E5%80%8D+%E7%91%85%E6%B5%B7%E6%9C%80%E6%97%BA",
       "source_sections": [
         "daily_toc"
       ],
@@ -1720,12 +1405,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565234",
-      "title": "警破假客服中心 33人受騙共400萬",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565234/%E8%AD%A6%E7%A0%B4%E5%81%87%E5%AE%A2%E6%9C%8D%E4%B8%AD%E5%BF%83++33%E4%BA%BA%E5%8F%97%E9%A8%99%E5%85%B1400%E8%90%AC",
+      "article_id": "4565821",
+      "title": "十大屋苑周末交投 利嘉閣倍飆表現佳",
+      "url": "https://www.hkej.com/dailynews/property/article/4565821/%E5%8D%81%E5%A4%A7%E5%B1%8B%E8%8B%91%E5%91%A8%E6%9C%AB%E4%BA%A4%E6%8A%95++%E5%88%A9%E5%98%89%E9%96%A3%E5%80%8D%E9%A3%86%E8%A1%A8%E7%8F%BE%E4%BD%B3",
       "source_sections": [
         "daily_toc"
       ],
@@ -1740,12 +1425,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565235",
-      "title": "文化中心露天廣場 展現亞洲多元藝粹",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565235/%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83%E9%9C%B2%E5%A4%A9%E5%BB%A3%E5%A0%B4+%E5%B1%95%E7%8F%BE%E4%BA%9E%E6%B4%B2%E5%A4%9A%E5%85%83%E8%97%9D%E7%B2%B9",
+      "article_id": "4565822",
+      "title": "星漣海四房 轉手蝕696萬",
+      "url": "https://www.hkej.com/dailynews/property/article/4565822/%E6%98%9F%E6%BC%A3%E6%B5%B7%E5%9B%9B%E6%88%BF+%E8%BD%89%E6%89%8B%E8%9D%95696%E8%90%AC",
       "source_sections": [
         "daily_toc"
       ],
@@ -1760,12 +1445,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565236",
-      "title": "兒童染流感亡 今年內第三宗",
-      "url": "https://www.hkej.com/dailynews/hknews/article/4565236/%E5%85%92%E7%AB%A5%E6%9F%93%E6%B5%81%E6%84%9F%E4%BA%A1++%E4%BB%8A%E5%B9%B4%E5%85%A7%E7%AC%AC%E4%B8%89%E5%AE%97",
+      "article_id": "4565823",
+      "title": "赤柱Stanley Crest洋房 連約標售 索價1.6億",
+      "url": "https://www.hkej.com/dailynews/property/article/4565823/%E8%B5%A4%E6%9F%B1Stanley+Crest%E6%B4%8B%E6%88%BF++%E9%80%A3%E7%B4%84%E6%A8%99%E5%94%AE+%E7%B4%A2%E5%83%B91.6%E5%84%84",
       "source_sections": [
         "daily_toc"
       ],
@@ -1780,12 +1465,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565251",
-      "title": "習近平下周南下 主持會議發表講話 中方冀APEC達成「領導人深圳宣言」",
-      "url": "https://www.hkej.com/dailynews/cntw/article/4565251/%E7%BF%92%E8%BF%91%E5%B9%B3%E4%B8%8B%E5%91%A8%E5%8D%97%E4%B8%8B+%E4%B8%BB%E6%8C%81%E6%9C%83%E8%AD%B0%E7%99%BC%E8%A1%A8%E8%AC%9B%E8%A9%B1",
+      "article_id": "4565825",
+      "title": "40堂區料下周四辦宏福悼念彌撒 周守仁籲尊重亡者 大埔教堂昨追思祈禱",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565825/40%E5%A0%82%E5%8D%80%E6%96%99%E4%B8%8B%E5%91%A8%E5%9B%9B%E8%BE%A6%E5%AE%8F%E7%A6%8F%E6%82%BC%E5%BF%B5%E5%BD%8C%E6%92%92",
       "source_sections": [
         "daily_toc"
       ],
@@ -1800,12 +1485,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565252",
-      "title": "中菲元首不會談 金正恩出席機會微",
-      "url": "https://www.hkej.com/dailynews/cntw/article/4565252/%E4%B8%AD%E8%8F%B2%E5%85%83%E9%A6%96%E4%B8%8D%E6%9C%83%E8%AB%87+%E9%87%91%E6%AD%A3%E6%81%A9%E5%87%BA%E5%B8%AD%E6%A9%9F%E6%9C%83%E5%BE%AE",
+      "article_id": "4565826",
+      "title": "警「銳眼」今啟人面識別 強調不濫用",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565826/%E8%AD%A6%E3%80%8C%E9%8A%B3%E7%9C%BC%E3%80%8D%E4%BB%8A%E5%95%9F%E4%BA%BA%E9%9D%A2%E8%AD%98%E5%88%A5+%E5%BC%B7%E8%AA%BF%E4%B8%8D%E6%BF%AB%E7%94%A8",
       "source_sections": [
         "daily_toc"
       ],
@@ -1820,12 +1505,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565253",
-      "title": "香港周二至周五 設兩臨時限飛區",
-      "url": "https://www.hkej.com/dailynews/cntw/article/4565253/%E9%A6%99%E6%B8%AF%E5%91%A8%E4%BA%8C%E8%87%B3%E5%91%A8%E4%BA%94++%E8%A8%AD%E5%85%A9%E8%87%A8%E6%99%82%E9%99%90%E9%A3%9B%E5%8D%80",
+      "article_id": "4565827",
+      "title": "迪士尼1.7萬門票二維碼被盜",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565827/%E8%BF%AA%E5%A3%AB%E5%B0%BC1.7%E8%90%AC%E9%96%80%E7%A5%A8%E4%BA%8C%E7%B6%AD%E7%A2%BC%E8%A2%AB%E7%9B%9C",
       "source_sections": [
         "daily_toc"
       ],
@@ -1840,12 +1525,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565256",
-      "title": "湖北原書記王忠林涉違法紀受查",
-      "url": "https://www.hkej.com/dailynews/cntw/article/4565256/%E6%B9%96%E5%8C%97%E5%8E%9F%E6%9B%B8%E8%A8%98%E7%8E%8B%E5%BF%A0%E6%9E%97%E6%B6%89%E9%81%95%E6%B3%95%E7%B4%80%E5%8F%97%E6%9F%A5",
+      "article_id": "4565828",
+      "title": "瑪麗壞𨋢遲公布 林超英促讓事實見光",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565828/%E7%91%AA%E9%BA%97%E5%A3%9E%F0%A8%8B%A2%E9%81%B2%E5%85%AC%E5%B8%83+%E6%9E%97%E8%B6%85%E8%8B%B1%E4%BF%83%E8%AE%93%E4%BA%8B%E5%AF%A6%E8%A6%8B%E5%85%89",
       "source_sections": [
         "daily_toc"
       ],
@@ -1860,12 +1545,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565254",
-      "title": "《紅樓夢》17演員遭盜臉 控告AI短劇",
-      "url": "https://www.hkej.com/dailynews/cntw/article/4565254/%E3%80%8A%E7%B4%85%E6%A8%93%E5%A4%A2%E3%80%8B17%E6%BC%94%E5%93%A1%E9%81%AD%E7%9B%9C%E8%87%89+%E6%8E%A7%E5%91%8AAI%E7%9F%AD%E5%8A%87",
+      "article_id": "4565829",
+      "title": "夏寶龍赴深圳 聽取工作滙報",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565829/%E5%A4%8F%E5%AF%B6%E9%BE%8D%E8%B5%B4%E6%B7%B1%E5%9C%B3++%E8%81%BD%E5%8F%96%E5%B7%A5%E4%BD%9C%E6%BB%99%E5%A0%B1",
       "source_sections": [
         "daily_toc"
       ],
@@ -1880,12 +1565,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565255",
-      "title": "女童基因編輯亡 負責人被炒禁研5年",
-      "url": "https://www.hkej.com/dailynews/cntw/article/4565255/%E5%A5%B3%E7%AB%A5%E5%9F%BA%E5%9B%A0%E7%B7%A8%E8%BC%AF%E4%BA%A1+%E8%B2%A0%E8%B2%AC%E4%BA%BA%E8%A2%AB%E7%82%92%E7%A6%81%E7%A0%945%E5%B9%B4",
+      "article_id": "4565830",
+      "title": "電子授權票平台 擬明年底前試行",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565830/%E9%9B%BB%E5%AD%90%E6%8E%88%E6%AC%8A%E7%A5%A8%E5%B9%B3%E5%8F%B0++%E6%93%AC%E6%98%8E%E5%B9%B4%E5%BA%95%E5%89%8D%E8%A9%A6%E8%A1%8C",
       "source_sections": [
         "daily_toc"
       ],
@@ -1900,12 +1585,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565260",
-      "title": "黃仁勳遭國會傳召 交代華諜疑雲 黃樂中國間諜指控 美司法部未有定論",
-      "url": "https://www.hkej.com/dailynews/international/article/4565260/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%81%AD%E5%9C%8B%E6%9C%83%E5%82%B3%E5%8F%AC+%E4%BA%A4%E4%BB%A3%E8%8F%AF%E8%AB%9C%E7%96%91%E9%9B%B2",
+      "article_id": "4565831",
+      "title": "北區水貨客死灰復燃 疑隨處便溺 人幣升值添購買力 主打暢銷保健品",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565831/%E5%8C%97%E5%8D%80%E6%B0%B4%E8%B2%A8%E5%AE%A2%E6%AD%BB%E7%81%B0%E5%BE%A9%E7%87%83+%E7%96%91%E9%9A%A8%E8%99%95%E4%BE%BF%E6%BA%BA",
       "source_sections": [
         "daily_toc"
       ],
@@ -1920,12 +1605,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565261",
-      "title": "美媒揭黃樂持多家中企股權",
-      "url": "https://www.hkej.com/dailynews/international/article/4565261/%E7%BE%8E%E5%AA%92%E6%8F%AD%E9%BB%83%E6%A8%82%E6%8C%81%E5%A4%9A%E5%AE%B6%E4%B8%AD%E4%BC%81%E8%82%A1%E6%AC%8A",
+      "article_id": "4565832",
+      "title": "內地人憂「假洋貨」寧買港貨",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565832/%E5%85%A7%E5%9C%B0%E4%BA%BA%E6%86%82%E3%80%8C%E5%81%87%E6%B4%8B%E8%B2%A8%E3%80%8D%E5%AF%A7%E8%B2%B7%E6%B8%AF%E8%B2%A8",
       "source_sections": [
         "daily_toc"
       ],
@@ -1940,12 +1625,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565262",
-      "title": "段永平：暫不沽售輝達股份",
-      "url": "https://www.hkej.com/dailynews/international/article/4565262/%E6%AE%B5%E6%B0%B8%E5%B9%B3%EF%BC%9A%E6%9A%AB%E4%B8%8D%E6%B2%BD%E5%94%AE%E8%BC%9D%E9%81%94%E8%82%A1%E4%BB%BD",
+      "article_id": "4565833",
+      "title": "維港泳水流湍急 首次腰斬",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565833/%E7%B6%AD%E6%B8%AF%E6%B3%B3%E6%B0%B4%E6%B5%81%E6%B9%8D%E6%80%A5+%E9%A6%96%E6%AC%A1%E8%85%B0%E6%96%AC",
       "source_sections": [
         "daily_toc"
       ],
@@ -1960,12 +1645,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565263",
-      "title": "星洲追查晶片流向 批評華府支援不足",
-      "url": "https://www.hkej.com/dailynews/international/article/4565263/%E6%98%9F%E6%B4%B2%E8%BF%BD%E6%9F%A5%E6%99%B6%E7%89%87%E6%B5%81%E5%90%91++%E6%89%B9%E8%A9%95%E8%8F%AF%E5%BA%9C%E6%94%AF%E6%8F%B4%E4%B8%8D%E8%B6%B3",
+      "article_id": "4565834",
+      "title": "港珠澳半馬順利完成 明年勢續辦",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565834/%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%8D%8A%E9%A6%AC%E9%A0%86%E5%88%A9%E5%AE%8C%E6%88%90+%E6%98%8E%E5%B9%B4%E5%8B%A2%E7%BA%8C%E8%BE%A6",
       "source_sections": [
         "daily_toc"
       ],
@@ -1980,12 +1665,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565264",
-      "title": "美參院領袖舒默連任遭挑戰",
-      "url": "https://www.hkej.com/dailynews/international/article/4565264/%E7%BE%8E%E5%8F%83%E9%99%A2%E9%A0%98%E8%A2%96%E8%88%92%E9%BB%98%E9%80%A3%E4%BB%BB%E9%81%AD%E6%8C%91%E6%88%B0",
+      "article_id": "4565835",
+      "title": "急性飛蚊症患者 常有視網膜裂孔",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565835/%E6%80%A5%E6%80%A7%E9%A3%9B%E8%9A%8A%E7%97%87%E6%82%A3%E8%80%85+%E5%B8%B8%E6%9C%89%E8%A6%96%E7%B6%B2%E8%86%9C%E8%A3%82%E5%AD%94",
       "source_sections": [
         "daily_toc"
       ],
@@ -2000,12 +1685,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565265",
-      "title": "特朗普指示萬斯別斡旋伊戰",
-      "url": "https://www.hkej.com/dailynews/international/article/4565265/%E7%89%B9%E6%9C%97%E6%99%AE%E6%8C%87%E7%A4%BA%E8%90%AC%E6%96%AF%E5%88%A5%E6%96%A1%E6%97%8B%E4%BC%8A%E6%88%B0",
+      "article_id": "4565836",
+      "title": "新皇崗交滙處路滑 多次發生跣胎意外",
+      "url": "https://www.hkej.com/dailynews/hknews/article/4565836/%E6%96%B0%E7%9A%87%E5%B4%97%E4%BA%A4%E6%BB%99%E8%99%95%E8%B7%AF%E6%BB%91++%E5%A4%9A%E6%AC%A1%E7%99%BC%E7%94%9F%E8%B7%A3%E8%83%8E%E6%84%8F%E5%A4%96",
       "source_sections": [
         "daily_toc"
       ],
@@ -2020,12 +1705,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565266",
-      "title": "微軟全球大死機近一天 否認遭網攻 電郵AI助理等癱瘓 殃及74國4.3億用戶",
-      "url": "https://www.hkej.com/dailynews/international/article/4565266/%E5%BE%AE%E8%BB%9F%E5%85%A8%E7%90%83%E5%A4%A7%E6%AD%BB%E6%A9%9F%E8%BF%91%E4%B8%80%E5%A4%A9+%E5%90%A6%E8%AA%8D%E9%81%AD%E7%B6%B2%E6%94%BB",
+      "article_id": "4565847",
+      "title": "APEC工商峰會將發倡議 30年首次 明起前海舉行兩天 聚焦AI創新議題",
+      "url": "https://www.hkej.com/dailynews/cntw/article/4565847/APEC%E5%B7%A5%E5%95%86%E5%B3%B0%E6%9C%83%E5%B0%87%E7%99%BC%E5%80%A1%E8%AD%B0+30%E5%B9%B4%E9%A6%96%E6%AC%A1",
       "source_sections": [
         "daily_toc"
       ],
@@ -2040,12 +1725,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565267",
-      "title": "港交所電郵受影響 交易如常",
-      "url": "https://www.hkej.com/dailynews/international/article/4565267/%E6%B8%AF%E4%BA%A4%E6%89%80%E9%9B%BB%E9%83%B5%E5%8F%97%E5%BD%B1%E9%9F%BF+%E4%BA%A4%E6%98%93%E5%A6%82%E5%B8%B8",
+      "article_id": "4565848",
+      "title": "港享三重紅利 助加快進RCEP",
+      "url": "https://www.hkej.com/dailynews/cntw/article/4565848/%E6%B8%AF%E4%BA%AB%E4%B8%89%E9%87%8D%E7%B4%85%E5%88%A9++%E5%8A%A9%E5%8A%A0%E5%BF%AB%E9%80%B2RCEP",
       "source_sections": [
         "daily_toc"
       ],
@@ -2060,12 +1745,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565268",
-      "title": "美特使：歐洲將加入俄烏談判",
-      "url": "https://www.hkej.com/dailynews/international/article/4565268/%E7%BE%8E%E7%89%B9%E4%BD%BF%EF%BC%9A%E6%AD%90%E6%B4%B2%E5%B0%87%E5%8A%A0%E5%85%A5%E4%BF%84%E7%83%8F%E8%AB%87%E5%88%A4",
+      "article_id": "4565849",
+      "title": "中美俄元首會談 料不達協議",
+      "url": "https://www.hkej.com/dailynews/cntw/article/4565849/%E4%B8%AD%E7%BE%8E%E4%BF%84%E5%85%83%E9%A6%96%E6%9C%83%E8%AB%87+%E6%96%99%E4%B8%8D%E9%81%94%E5%8D%94%E8%AD%B0",
       "source_sections": [
         "daily_toc"
       ],
@@ -2080,12 +1765,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565269",
-      "title": "FBI揭北韓黑客靠AI換臉 盜虛幣31億",
-      "url": "https://www.hkej.com/dailynews/international/article/4565269/FBI%E6%8F%AD%E5%8C%97%E9%9F%93%E9%BB%91%E5%AE%A2%E9%9D%A0AI%E6%8F%9B%E8%87%89+%E7%9B%9C%E8%99%9B%E5%B9%A331%E5%84%84",
+      "article_id": "4565850",
+      "title": "粵推218參訪點 介紹現代化實踐",
+      "url": "https://www.hkej.com/dailynews/cntw/article/4565850/%E7%B2%B5%E6%8E%A8218%E5%8F%83%E8%A8%AA%E9%BB%9E+%E4%BB%8B%E7%B4%B9%E7%8F%BE%E4%BB%A3%E5%8C%96%E5%AF%A6%E8%B8%90",
       "source_sections": [
         "daily_toc"
       ],
@@ -2100,12 +1785,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565270",
-      "title": "華盛頓爆槍擊1死4傷 兇手自轟亡",
-      "url": "https://www.hkej.com/dailynews/international/article/4565270/%E8%8F%AF%E7%9B%9B%E9%A0%93%E7%88%86%E6%A7%8D%E6%93%8A1%E6%AD%BB4%E5%82%B7+%E5%85%87%E6%89%8B%E8%87%AA%E8%BD%9F%E4%BA%A1",
+      "article_id": "4565851",
+      "title": "南韓指中方表明 與朝重經濟合作",
+      "url": "https://www.hkej.com/dailynews/cntw/article/4565851/%E5%8D%97%E9%9F%93%E6%8C%87%E4%B8%AD%E6%96%B9%E8%A1%A8%E6%98%8E++%E8%88%87%E6%9C%9D%E9%87%8D%E7%B6%93%E6%BF%9F%E5%90%88%E4%BD%9C",
       "source_sections": [
         "daily_toc"
       ],
@@ -2120,12 +1805,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565271",
-      "title": "訓斥美防長喧鬧 衞兵獲頒獎章",
-      "url": "https://www.hkej.com/dailynews/international/article/4565271/%E8%A8%93%E6%96%A5%E7%BE%8E%E9%98%B2%E9%95%B7%E5%96%A7%E9%AC%A7+%E8%A1%9E%E5%85%B5%E7%8D%B2%E9%A0%92%E7%8D%8E%E7%AB%A0",
+      "article_id": "4565852",
+      "title": "台女自稱佛祖代言人 騙富商逾億",
+      "url": "https://www.hkej.com/dailynews/cntw/article/4565852/%E5%8F%B0%E5%A5%B3%E8%87%AA%E7%A8%B1%E4%BD%9B%E7%A5%96%E4%BB%A3%E8%A8%80%E4%BA%BA+%E9%A8%99%E5%AF%8C%E5%95%86%E9%80%BE%E5%84%84",
       "source_sections": [
         "daily_toc"
       ],
@@ -2140,12 +1825,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565273",
-      "title": "SpaceX併Tesla 最快12月公布 加速敲定細節 催生超級綜合企業",
-      "url": "https://www.hkej.com/dailynews/international/article/4565273/SpaceX%E4%BD%B5Tesla+%E6%9C%80%E5%BF%AB12%E6%9C%88%E5%85%AC%E5%B8%83",
+      "article_id": "4565854",
+      "title": "14萬人聯署施壓 要求黃仁勳復職 輝達股東員工聲援 馬斯克加入力挺",
+      "url": "https://www.hkej.com/dailynews/international/article/4565854/14%E8%90%AC%E4%BA%BA%E8%81%AF%E7%BD%B2%E6%96%BD%E5%A3%93+%E8%A6%81%E6%B1%82%E9%BB%83%E4%BB%81%E5%8B%B3%E5%BE%A9%E8%81%B7",
       "source_sections": [
         "daily_toc"
       ],
@@ -2160,12 +1845,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565274",
-      "title": "思科展望全年收入升至5912億",
-      "url": "https://www.hkej.com/dailynews/international/article/4565274/%E6%80%9D%E7%A7%91%E5%B1%95%E6%9C%9B%E5%85%A8%E5%B9%B4%E6%94%B6%E5%85%A5%E5%8D%87%E8%87%B35912%E5%84%84",
+      "article_id": "4565855",
+      "title": "被指在星馬建後門 滿足中國客戶需求",
+      "url": "https://www.hkej.com/dailynews/international/article/4565855/%E8%A2%AB%E6%8C%87%E5%9C%A8%E6%98%9F%E9%A6%AC%E5%BB%BA%E5%BE%8C%E9%96%80++%E6%BB%BF%E8%B6%B3%E4%B8%AD%E5%9C%8B%E5%AE%A2%E6%88%B6%E9%9C%80%E6%B1%82",
       "source_sections": [
         "daily_toc"
       ],
@@ -2180,12 +1865,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565275",
-      "title": "儲局明年10月會議 不表決利率",
-      "url": "https://www.hkej.com/dailynews/international/article/4565275/%E5%84%B2%E5%B1%80%E6%98%8E%E5%B9%B410%E6%9C%88%E6%9C%83%E8%AD%B0+%E4%B8%8D%E8%A1%A8%E6%B1%BA%E5%88%A9%E7%8E%87",
+      "article_id": "4565856",
+      "title": "美航空通訊故障 全國停飛4小時",
+      "url": "https://www.hkej.com/dailynews/international/article/4565856/%E7%BE%8E%E8%88%AA%E7%A9%BA%E9%80%9A%E8%A8%8A%E6%95%85%E9%9A%9C+%E5%85%A8%E5%9C%8B%E5%81%9C%E9%A3%9B4%E5%B0%8F%E6%99%82",
       "source_sections": [
         "daily_toc"
       ],
@@ -2200,12 +1885,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565276",
-      "title": "日本三大銀行績佳 齊回購兼上調盈測",
-      "url": "https://www.hkej.com/dailynews/international/article/4565276/%E6%97%A5%E6%9C%AC%E4%B8%89%E5%A4%A7%E9%8A%80%E8%A1%8C%E7%B8%BE%E4%BD%B3++%E9%BD%8A%E5%9B%9E%E8%B3%BC%E5%85%BC%E4%B8%8A%E8%AA%BF%E7%9B%88%E6%B8%AC",
+      "article_id": "4565857",
+      "title": "凱特王妃陪夫赴印度 抗癌後最矚目外訪",
+      "url": "https://www.hkej.com/dailynews/international/article/4565857/%E5%87%B1%E7%89%B9%E7%8E%8B%E5%A6%83%E9%99%AA%E5%A4%AB%E8%B5%B4%E5%8D%B0%E5%BA%A6+%E6%8A%97%E7%99%8C%E5%BE%8C%E6%9C%80%E7%9F%9A%E7%9B%AE%E5%A4%96%E8%A8%AA",
       "source_sections": [
         "daily_toc"
       ],
@@ -2220,12 +1905,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565277",
-      "title": "日圓跌穿160 官方又口頭干預",
-      "url": "https://www.hkej.com/dailynews/international/article/4565277/%E6%97%A5%E5%9C%93%E8%B7%8C%E7%A9%BF160+%E5%AE%98%E6%96%B9%E5%8F%88%E5%8F%A3%E9%A0%AD%E5%B9%B2%E9%A0%90",
+      "article_id": "4565858",
+      "title": "韓稅務師「狀元」涉用AI作弊自首",
+      "url": "https://www.hkej.com/dailynews/international/article/4565858/%E9%9F%93%E7%A8%85%E5%8B%99%E5%B8%AB%E3%80%8C%E7%8B%80%E5%85%83%E3%80%8D%E6%B6%89%E7%94%A8AI%E4%BD%9C%E5%BC%8A%E8%87%AA%E9%A6%96",
       "source_sections": [
         "daily_toc"
       ],
@@ -2240,12 +1925,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565278",
-      "title": "卡地亞母企銷售增長放緩至13%",
-      "url": "https://www.hkej.com/dailynews/international/article/4565278/%E5%8D%A1%E5%9C%B0%E4%BA%9E%E6%AF%8D%E4%BC%81%E9%8A%B7%E5%94%AE%E5%A2%9E%E9%95%B7%E6%94%BE%E7%B7%A9%E8%87%B313%25",
+      "article_id": "4565860",
+      "title": "SpaceX筷子臂夾住飛船 成功回收 星艦升空22小時返航 推進器自毀墮海",
+      "url": "https://www.hkej.com/dailynews/international/article/4565860/SpaceX%E7%AD%B7%E5%AD%90%E8%87%82%E5%A4%BE%E4%BD%8F%E9%A3%9B%E8%88%B9+%E6%88%90%E5%8A%9F%E5%9B%9E%E6%94%B6",
       "source_sections": [
         "daily_toc"
       ],
@@ -2260,12 +1945,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565280",
-      "title": "周五主要經濟數據",
-      "url": "https://www.hkej.com/dailynews/international/article/4565280/%E5%91%A8%E4%BA%94%E4%B8%BB%E8%A6%81%E7%B6%93%E6%BF%9F%E6%95%B8%E6%93%9A",
+      "article_id": "4565861",
+      "title": "法國學界示威降溫 家長教師籲返校",
+      "url": "https://www.hkej.com/dailynews/international/article/4565861/%E6%B3%95%E5%9C%8B%E5%AD%B8%E7%95%8C%E7%A4%BA%E5%A8%81%E9%99%8D%E6%BA%AB+%E5%AE%B6%E9%95%B7%E6%95%99%E5%B8%AB%E7%B1%B2%E8%BF%94%E6%A0%A1",
       "source_sections": [
         "daily_toc"
       ],
@@ -2280,12 +1965,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565281",
-      "title": "後黃仁勳時代 輝達失重心恐爆權鬥 扁平化管理山頭多 鋪路家族接班惹不滿",
-      "url": "https://www.hkej.com/dailynews/international/article/4565281/%E5%BE%8C%E9%BB%83%E4%BB%81%E5%8B%B3%E6%99%82%E4%BB%A3+%E8%BC%9D%E9%81%94%E5%A4%B1%E9%87%8D%E5%BF%83%E6%81%90%E7%88%86%E6%AC%8A%E9%AC%A5",
+      "article_id": "4565862",
+      "title": "美倡烏割頓巴斯予俄 換加入北約",
+      "url": "https://www.hkej.com/dailynews/international/article/4565862/%E7%BE%8E%E5%80%A1%E7%83%8F%E5%89%B2%E9%A0%93%E5%B7%B4%E6%96%AF%E4%BA%88%E4%BF%84+%E6%8F%9B%E5%8A%A0%E5%85%A5%E5%8C%97%E7%B4%84",
       "source_sections": [
         "daily_toc"
       ],
@@ -2300,12 +1985,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565282",
-      "title": "40載婚姻倘終結 妻可獲分6240億",
-      "url": "https://www.hkej.com/dailynews/international/article/4565282/40%E8%BC%89%E5%A9%9A%E5%A7%BB%E5%80%98%E7%B5%82%E7%B5%90++%E5%A6%BB%E5%8F%AF%E7%8D%B2%E5%88%866240%E5%84%84",
+      "article_id": "4565863",
+      "title": "東盟峰會揭幕 聚焦南海爭議中東戰火",
+      "url": "https://www.hkej.com/dailynews/international/article/4565863/%E6%9D%B1%E7%9B%9F%E5%B3%B0%E6%9C%83%E6%8F%AD%E5%B9%95+%E8%81%9A%E7%84%A6%E5%8D%97%E6%B5%B7%E7%88%AD%E8%AD%B0%E4%B8%AD%E6%9D%B1%E6%88%B0%E7%81%AB",
       "source_sections": [
         "daily_toc"
       ],
@@ -2320,12 +2005,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565283",
-      "title": "「美人計」屢見不鮮 各國嚴防滲透",
-      "url": "https://www.hkej.com/dailynews/international/article/4565283/%E3%80%8C%E7%BE%8E%E4%BA%BA%E8%A8%88%E3%80%8D%E5%B1%A2%E8%A6%8B%E4%B8%8D%E9%AE%AE+%E5%90%84%E5%9C%8B%E5%9A%B4%E9%98%B2%E6%BB%B2%E9%80%8F",
+      "article_id": "4565864",
+      "title": "世衞將撤美麻疹消除國地位",
+      "url": "https://www.hkej.com/dailynews/international/article/4565864/%E4%B8%96%E8%A1%9E%E5%B0%87%E6%92%A4%E7%BE%8E%E9%BA%BB%E7%96%B9%E6%B6%88%E9%99%A4%E5%9C%8B%E5%9C%B0%E4%BD%8D",
       "source_sections": [
         "daily_toc"
       ],
@@ -2340,12 +2025,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565284",
-      "title": "經典美人計案例",
-      "url": "https://www.hkej.com/dailynews/international/article/4565284/%E7%B6%93%E5%85%B8%E7%BE%8E%E4%BA%BA%E8%A8%88%E6%A1%88%E4%BE%8B",
+      "article_id": "4565865",
+      "title": "Meta擅取用戶數據 意國罰70億",
+      "url": "https://www.hkej.com/dailynews/international/article/4565865/Meta%E6%93%85%E5%8F%96%E7%94%A8%E6%88%B6%E6%95%B8%E6%93%9A+%E6%84%8F%E5%9C%8B%E7%BD%B070%E5%84%84",
       "source_sections": [
         "daily_toc"
       ],
@@ -2360,12 +2045,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559717",
-      "title": "大和女于歸香江 港男魅力沒法擋",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559717/%E5%A4%A7%E5%92%8C%E5%A5%B3%E4%BA%8E%E6%AD%B8%E9%A6%99%E6%B1%9F+%E6%B8%AF%E7%94%B7%E9%AD%85%E5%8A%9B%E6%B2%92%E6%B3%95%E6%93%8B",
+      "article_id": "4565866",
+      "title": "輝達周二放榜 分析籲低撈 《巴隆氏》唱好 估盈利年均增逾80%",
+      "url": "https://www.hkej.com/dailynews/international/article/4565866/%E8%BC%9D%E9%81%94%E5%91%A8%E4%BA%8C%E6%94%BE%E6%A6%9C+%E5%88%86%E6%9E%90%E7%B1%B2%E4%BD%8E%E6%92%88",
       "source_sections": [
         "daily_toc"
       ],
@@ -2380,12 +2065,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559718",
-      "title": "㗎妹「外嫁」潮",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559718/%E3%97%8E%E5%A6%B9%E3%80%8C%E5%A4%96%E5%AB%81%E3%80%8D%E6%BD%AE",
+      "article_id": "4565867",
+      "title": "Anthropic IPO拒內地香港投資者認購",
+      "url": "https://www.hkej.com/dailynews/international/article/4565867/Anthropic+IPO%E6%8B%92%E5%85%A7%E5%9C%B0%E9%A6%99%E6%B8%AF%E6%8A%95%E8%B3%87%E8%80%85%E8%AA%8D%E8%B3%BC",
       "source_sections": [
         "daily_toc"
       ],
@@ -2400,12 +2085,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559719",
-      "title": "建築教授怎設計大學？",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559719/%E5%BB%BA%E7%AF%89%E6%95%99%E6%8E%88%E6%80%8E%E8%A8%AD%E8%A8%88%E5%A4%A7%E5%AD%B8%EF%BC%9F",
+      "article_id": "4565868",
+      "title": "美銀料儲局下月起連續加息三次",
+      "url": "https://www.hkej.com/dailynews/international/article/4565868/%E7%BE%8E%E9%8A%80%E6%96%99%E5%84%B2%E5%B1%80%E4%B8%8B%E6%9C%88%E8%B5%B7%E9%80%A3%E7%BA%8C%E5%8A%A0%E6%81%AF%E4%B8%89%E6%AC%A1",
       "source_sections": [
         "daily_toc"
       ],
@@ -2420,12 +2105,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559720",
-      "title": "被遺忘的熱腸",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559720/%E8%A2%AB%E9%81%BA%E5%BF%98%E7%9A%84%E7%86%B1%E8%85%B8",
+      "article_id": "4565869",
+      "title": "Cybercab開放個人訂購 售23萬",
+      "url": "https://www.hkej.com/dailynews/international/article/4565869/Cybercab%E9%96%8B%E6%94%BE%E5%80%8B%E4%BA%BA%E8%A8%82%E8%B3%BC+%E5%94%AE23%E8%90%AC",
       "source_sections": [
         "daily_toc"
       ],
@@ -2440,12 +2125,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559721",
-      "title": "開館五年正青春 總策展人：M+見世界",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559721/%E9%96%8B%E9%A4%A8%E4%BA%94%E5%B9%B4%E6%AD%A3%E9%9D%92%E6%98%A5+%E7%B8%BD%E7%AD%96%E5%B1%95%E4%BA%BA%EF%BC%9AM%2B%E8%A6%8B%E4%B8%96%E7%95%8C",
+      "article_id": "4565870",
+      "title": "哈塞特否認離任白宮經濟顧問",
+      "url": "https://www.hkej.com/dailynews/international/article/4565870/%E5%93%88%E5%A1%9E%E7%89%B9%E5%90%A6%E8%AA%8D%E9%9B%A2%E4%BB%BB%E7%99%BD%E5%AE%AE%E7%B6%93%E6%BF%9F%E9%A1%A7%E5%95%8F",
       "source_sections": [
         "daily_toc"
       ],
@@ -2460,12 +2145,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559723",
-      "title": "墨海觀瀾 黃君實的詩書畫世界",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559723/%E5%A2%A8%E6%B5%B7%E8%A7%80%E7%80%BE+%E9%BB%83%E5%90%9B%E5%AF%A6%E7%9A%84%E8%A9%A9%E6%9B%B8%E7%95%AB%E4%B8%96%E7%95%8C",
+      "article_id": "4565580",
+      "title": "倫敦「大惡臭」事件",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565580/%E5%80%AB%E6%95%A6%E3%80%8C%E5%A4%A7%E6%83%A1%E8%87%AD%E3%80%8D%E4%BA%8B%E4%BB%B6",
       "source_sections": [
         "daily_toc"
       ],
@@ -2480,12 +2165,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559724",
-      "title": "餐飲界新動力",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559724/%E9%A4%90%E9%A3%B2%E7%95%8C%E6%96%B0%E5%8B%95%E5%8A%9B",
+      "article_id": "4565582",
+      "title": "病毒殺到 應否接種疫苗惹爭論 打流感針不只護己 更是責任",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565582/%E7%97%85%E6%AF%92%E6%AE%BA%E5%88%B0+%E6%87%89%E5%90%A6%E6%8E%A5%E7%A8%AE%E7%96%AB%E8%8B%97%E6%83%B9%E7%88%AD%E8%AB%96++%E6%89%93%E6%B5%81%E6%84%9F%E9%87%9D%E4%B8%8D%E5%8F%AA%E8%AD%B7%E5%B7%B1+%E6%9B%B4%E6%98%AF%E8%B2%AC%E4%BB%BB",
       "source_sections": [
         "daily_toc"
       ],
@@ -2500,12 +2185,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559725",
-      "title": "《淚之紗》舞台戲劇張力 華麗婚紗背後血汗",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559725/%E3%80%8A%E6%B7%9A%E4%B9%8B%E7%B4%97%E3%80%8B%E8%88%9E%E5%8F%B0%E6%88%B2%E5%8A%87%E5%BC%B5%E5%8A%9B+%E8%8F%AF%E9%BA%97%E5%A9%9A%E7%B4%97%E8%83%8C%E5%BE%8C%E8%A1%80%E6%B1%97",
+      "article_id": "4565586",
+      "title": "佛教破「我執」",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565586/%E4%BD%9B%E6%95%99%E7%A0%B4%E3%80%8C%E6%88%91%E5%9F%B7%E3%80%8D",
       "source_sections": [
         "daily_toc"
       ],
@@ -2520,12 +2205,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565007",
-      "title": "史密斯難題：人性利己還是利他",
-      "url": "https://www.hkej.com/dailynews/culture/article/4565007/%E5%8F%B2%E5%AF%86%E6%96%AF%E9%9B%A3%E9%A1%8C%EF%BC%9A%E4%BA%BA%E6%80%A7%E5%88%A9%E5%B7%B1%E9%82%84%E6%98%AF%E5%88%A9%E4%BB%96",
+      "article_id": "4565587",
+      "title": "病院驚見炸彈 女人「搏命」懷孕 婦產醫生李君婷 阿富汗絕地接生",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565587/%E7%97%85%E9%99%A2%E9%A9%9A%E8%A6%8B%E7%82%B8%E5%BD%88+%E5%A5%B3%E4%BA%BA%E3%80%8C%E6%90%8F%E5%91%BD%E3%80%8D%E6%87%B7%E5%AD%95++%E5%A9%A6%E7%94%A2%E9%86%AB%E7%94%9F%E6%9D%8E%E5%90%9B%E5%A9%B7+%E9%98%BF%E5%AF%8C%E6%B1%97%E7%B5%95%E5%9C%B0%E6%8E%A5%E7%94%9F",
       "source_sections": [
         "daily_toc"
       ],
@@ -2540,12 +2225,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559727",
-      "title": "中東買豬肉",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559727/%E4%B8%AD%E6%9D%B1%E8%B2%B7%E8%B1%AC%E8%82%89",
+      "article_id": "4565588",
+      "title": "暴風雨前 歡樂時刻",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565588/%E6%9A%B4%E9%A2%A8%E9%9B%A8%E5%89%8D+%E6%AD%A1%E6%A8%82%E6%99%82%E5%88%BB",
       "source_sections": [
         "daily_toc"
       ],
@@ -2560,12 +2245,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559728",
-      "title": "當預約不再等於承諾",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559728/%E7%95%B6%E9%A0%90%E7%B4%84%E4%B8%8D%E5%86%8D%E7%AD%89%E6%96%BC%E6%89%BF%E8%AB%BE",
+      "article_id": "4565589",
+      "title": "惹味魚羊鮮 過橋黃魚片 寧波時令菜 立冬進補溫而不燥",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565589/%E6%83%B9%E5%91%B3%E9%AD%9A%E7%BE%8A%E9%AE%AE+%E9%81%8E%E6%A9%8B%E9%BB%83%E9%AD%9A%E7%89%87++%E5%AF%A7%E6%B3%A2%E6%99%82%E4%BB%A4%E8%8F%9C+%E7%AB%8B%E5%86%AC%E9%80%B2%E8%A3%9C%E6%BA%AB%E8%80%8C%E4%B8%8D%E7%87%A5",
       "source_sections": [
         "daily_toc"
       ],
@@ -2580,12 +2265,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559729",
-      "title": "恐懼嫉妒",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559729/%E6%81%90%E6%87%BC%E5%AB%89%E5%A6%92",
+      "article_id": "4565590",
+      "title": "錯杯糟蹋酒",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565590/%E9%8C%AF%E6%9D%AF%E7%B3%9F%E8%B9%8B%E9%85%92",
       "source_sections": [
         "daily_toc"
       ],
@@ -2600,12 +2285,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559730",
-      "title": "常將有日思無日 幾時都要Be Ready",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559730/%E5%B8%B8%E5%B0%87%E6%9C%89%E6%97%A5%E6%80%9D%E7%84%A1%E6%97%A5+%E5%B9%BE%E6%99%82%E9%83%BD%E8%A6%81Be+Ready",
+      "article_id": "4565591",
+      "title": "美酒佳餚配",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565591/%E7%BE%8E%E9%85%92%E4%BD%B3%E9%A4%9A%E9%85%8D",
       "source_sections": [
         "daily_toc"
       ],
@@ -2620,12 +2305,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559731",
-      "title": "三大原則 六大範疇",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559731/%E4%B8%89%E5%A4%A7%E5%8E%9F%E5%89%87+%E5%85%AD%E5%A4%A7%E7%AF%84%E7%96%87",
+      "article_id": "4565592",
+      "title": "普捷天奴勇闖地獄 拚死救紅魔",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565592/%E6%99%AE%E6%8D%B7%E5%A4%A9%E5%A5%B4%E5%8B%87%E9%97%96%E5%9C%B0%E7%8D%84+%E6%8B%9A%E6%AD%BB%E6%95%91%E7%B4%85%E9%AD%94",
       "source_sections": [
         "daily_toc"
       ],
@@ -2640,12 +2325,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559732",
-      "title": "外遊準備",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559732/%E5%A4%96%E9%81%8A%E6%BA%96%E5%82%99",
+      "article_id": "4565593",
+      "title": "「字母哥」令舊老細收聲",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565593/%E3%80%8C%E5%AD%97%E6%AF%8D%E5%93%A5%E3%80%8D%E4%BB%A4%E8%88%8A%E8%80%81%E7%B4%B0%E6%94%B6%E8%81%B2",
       "source_sections": [
         "daily_toc"
       ],
@@ -2660,12 +2345,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559733",
-      "title": "丙午閉眼冬 防寒濕損陽",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559733/%E4%B8%99%E5%8D%88%E9%96%89%E7%9C%BC%E5%86%AC+%E9%98%B2%E5%AF%92%E6%BF%95%E6%90%8D%E9%99%BD",
+      "article_id": "4565595",
+      "title": "「造王者」卡希爾榮休",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565595/%E3%80%8C%E9%80%A0%E7%8E%8B%E8%80%85%E3%80%8D%E5%8D%A1%E5%B8%8C%E7%88%BE%E6%A6%AE%E4%BC%91",
       "source_sections": [
         "daily_toc"
       ],
@@ -2680,12 +2365,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559734",
-      "title": "選舉失利 猶有餘暉",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559734/%E9%81%B8%E8%88%89%E5%A4%B1%E5%88%A9+%E7%8C%B6%E6%9C%89%E9%A4%98%E6%9A%89",
+      "article_id": "4565602",
+      "title": "「如」樂章起伏",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565602/%E3%80%8C%E5%A6%82%E3%80%8D%E6%A8%82%E7%AB%A0%E8%B5%B7%E4%BC%8F",
       "source_sections": [
         "daily_toc"
       ],
@@ -2700,12 +2385,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559735",
-      "title": "丁未羊年風水地運",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559735/%E4%B8%81%E6%9C%AA%E7%BE%8A%E5%B9%B4%E9%A2%A8%E6%B0%B4%E5%9C%B0%E9%81%8B",
+      "article_id": "4565603",
+      "title": "莫扎特寵物",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565603/%E8%8E%AB%E6%89%8E%E7%89%B9%E5%AF%B5%E7%89%A9",
       "source_sections": [
         "daily_toc"
       ],
@@ -2720,12 +2405,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559736",
-      "title": "西線有華工",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559736/%E8%A5%BF%E7%B7%9A%E6%9C%89%E8%8F%AF%E5%B7%A5",
+      "article_id": "4565604",
+      "title": "巴黎小確幸",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565604/%E5%B7%B4%E9%BB%8E%E5%B0%8F%E7%A2%BA%E5%B9%B8",
       "source_sections": [
         "daily_toc"
       ],
@@ -2740,12 +2425,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559737",
-      "title": "好在有朋友",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559737/%E5%A5%BD%E5%9C%A8%E6%9C%89%E6%9C%8B%E5%8F%8B",
+      "article_id": "4565605",
+      "title": "又一場社交宿醉",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565605/%E5%8F%88%E4%B8%80%E5%A0%B4%E7%A4%BE%E4%BA%A4%E5%AE%BF%E9%86%89",
       "source_sections": [
         "daily_toc"
       ],
@@ -2760,12 +2445,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559738",
-      "title": "歷史認知來自戲劇",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559738/%E6%AD%B7%E5%8F%B2%E8%AA%8D%E7%9F%A5%E4%BE%86%E8%87%AA%E6%88%B2%E5%8A%87",
+      "article_id": "4565606",
+      "title": "多瑙河多煩惱",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565606/%E5%A4%9A%E7%91%99%E6%B2%B3%E5%A4%9A%E7%85%A9%E6%83%B1",
       "source_sections": [
         "daily_toc"
       ],
@@ -2780,12 +2465,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559739",
-      "title": "憶淡思淡",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559739/%E6%86%B6%E6%B7%A1%E6%80%9D%E6%B7%A1",
+      "article_id": "4565607",
+      "title": "雙協奏曲寄哀愁",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565607/%E9%9B%99%E5%8D%94%E5%A5%8F%E6%9B%B2%E5%AF%84%E5%93%80%E6%84%81",
       "source_sections": [
         "daily_toc"
       ],
@@ -2800,12 +2485,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559740",
+      "article_id": "4565608",
       "title": "加菲貓漫畫",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559740/%E5%8A%A0%E8%8F%B2%E8%B2%93%E6%BC%AB%E7%95%AB",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565608/%E5%8A%A0%E8%8F%B2%E8%B2%93%E6%BC%AB%E7%95%AB",
       "source_sections": [
         "daily_toc"
       ],
@@ -2820,12 +2505,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559741",
-      "title": "有錢人出事 關公先開工",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559741/%E6%9C%89%E9%8C%A2%E4%BA%BA%E5%87%BA%E4%BA%8B+%E9%97%9C%E5%85%AC%E5%85%88%E9%96%8B%E5%B7%A5",
+      "article_id": "4565609",
+      "title": "不錯過",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565609/%E4%B8%8D%E9%8C%AF%E9%81%8E",
       "source_sections": [
         "daily_toc"
       ],
@@ -2840,12 +2525,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559742",
-      "title": "睇餸煮飯",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559742/%E7%9D%87%E9%A4%B8%E7%85%AE%E9%A3%AF",
+      "article_id": "4565610",
+      "title": "泉薈館",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565610/%E6%B3%89%E8%96%88%E9%A4%A8",
       "source_sections": [
         "daily_toc"
       ],
@@ -2860,12 +2545,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559743",
-      "title": "母親的外遇",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559743/%E6%AF%8D%E8%A6%AA%E7%9A%84%E5%A4%96%E9%81%87",
+      "article_id": "4565611",
+      "title": "六安的誤會",
+      "url": "https://www.hkej.com/dailynews/culture/article/4565611/%E5%85%AD%E5%AE%89%E7%9A%84%E8%AA%A4%E6%9C%83",
       "source_sections": [
         "daily_toc"
       ],
@@ -2880,112 +2565,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4559744",
-      "title": "軍人犯罪陰霾無礙悠閒氛圍 沖繩美國村與山林百年古厝",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559744/%E8%BB%8D%E4%BA%BA%E7%8A%AF%E7%BD%AA%E9%99%B0%E9%9C%BE%E7%84%A1%E7%A4%99%E6%82%A0%E9%96%92%E6%B0%9B%E5%9C%8D+%E6%B2%96%E7%B9%A9%E7%BE%8E%E5%9C%8B%E6%9D%91%E8%88%87%E5%B1%B1%E6%9E%97%E7%99%BE%E5%B9%B4%E5%8F%A4%E5%8E%9D",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4559746",
-      "title": "國際賽新帥處境各異",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559746/%E5%9C%8B%E9%9A%9B%E8%B3%BD%E6%96%B0%E5%B8%A5%E8%99%95%E5%A2%83%E5%90%84%E7%95%B0",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4559750",
-      "title": "賓福特如何培育下一代蜂迷？",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559750/%E8%B3%93%E7%A6%8F%E7%89%B9%E5%A6%82%E4%BD%95%E5%9F%B9%E8%82%B2%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%9C%82%E8%BF%B7%EF%BC%9F",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4559752",
-      "title": "劍橋教授自殺",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559752/%E5%8A%8D%E6%A9%8B%E6%95%99%E6%8E%88%E8%87%AA%E6%AE%BA",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4559753",
-      "title": "哥斯拉 殺不死你就利用你",
-      "url": "https://www.hkej.com/dailynews/culture/article/4559753/%E5%93%A5%E6%96%AF%E6%8B%89+%E6%AE%BA%E4%B8%8D%E6%AD%BB%E4%BD%A0%E5%B0%B1%E5%88%A9%E7%94%A8%E4%BD%A0",
-      "source_sections": [
-        "daily_toc"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "headline_only",
-      "summary": "",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564824",
-      "title": "恒指走勢丨三連跌再挫370點失兩萬四及20天線 全周累跌844點",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564824/%E6%81%92%E6%8C%87%E8%B5%B0%E5%8B%A2%E4%B8%A8%E4%B8%89%E9%80%A3%E8%B7%8C%E5%86%8D%E6%8C%AB370%E9%BB%9E%E5%A4%B1%E5%85%A9%E8%90%AC%E5%9B%9B%E5%8F%8A20%E5%A4%A9%E7%B7%9A+%E5%85%A8%E5%91%A8%E7%B4%AF%E8%B7%8C844%E9%BB%9E",
+      "article_id": "4565952",
+      "title": "港股走勢丨恒指高開71點 新世界復牌插水逾45%",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565952/%E6%B8%AF%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E6%81%92%E6%8C%87%E9%AB%98%E9%96%8B71%E9%BB%9E+%E6%96%B0%E4%B8%96%E7%95%8C%E5%BE%A9%E7%89%8C%E6%8F%92%E6%B0%B4%E9%80%BE45%25",
       "source_sections": [
         "instant_stock"
       ],
@@ -2994,13 +2579,213 @@
       "publication_precision": "",
       "publication_evidence": "",
       "text_access": "public_summary",
-      "summary": "美股隔晚續受壓，亞太區主要股市今早個別發展，港股延續過去兩日跌勢繼續尋底，恒指全日再跌370點，進一...",
+      "summary": "美國最新物價數據有助紓緩對聯儲局進取加息的擔憂，美股上周五個別發展，反映中國概念股表現的金龍指數則升...",
       "full_text_verified": false,
       "article_access": "public_summary",
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565963",
+      "title": "異動股丨康方生物插逾兩成 與美合作夥伴抗癌藥未獲FDA批准",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565963/%E7%95%B0%E5%8B%95%E8%82%A1%E4%B8%A8%E5%BA%B7%E6%96%B9%E7%94%9F%E7%89%A9%E6%8F%92%E9%80%BE%E5%85%A9%E6%88%90+%E8%88%87%E7%BE%8E%E5%90%88%E4%BD%9C%E5%A4%A5%E4%BC%B4%E6%8A%97%E7%99%8C%E8%97%A5%E6%9C%AA%E7%8D%B2FDA%E6%89%B9%E5%87%86",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "康方生物(09926)與美國合作夥伴的抗癌藥遭FDA拒批，股價急挫，暫時最多下挫31.8%，低見56 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565954",
+      "title": "異動股丨新世界插逾四成 1供11籌249億",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565954/%E7%95%B0%E5%8B%95%E8%82%A1%E4%B8%A8%E6%96%B0%E4%B8%96%E7%95%8C%E6%8F%92%E9%80%BE%E5%9B%9B%E6%88%90+1%E4%BE%9B11%E7%B1%8C249%E5%84%84",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "新世界發展(00017)大折讓82%，以「1供11」大比例供股籌集249億元，今早復牌，股價大幅低開 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565925",
+      "title": "凱樂士科技擬斥最多1億回購H股",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565925/%E5%87%B1%E6%A8%82%E5%A3%AB%E7%A7%91%E6%8A%80%E6%93%AC%E6%96%A5%E6%9C%80%E5%A4%9A1%E5%84%84%E5%9B%9E%E8%B3%BCH%E8%82%A1",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "凱樂士科技(02729)公告H股回購計劃，稱擬視乎市況不時在公開市場回購H股，總回購金額不超過1億元 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565904",
+      "title": "新股IPO丨先通醫藥招股籌逾4.4億 入場費3434元",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565904/%E6%96%B0%E8%82%A1IPO%E4%B8%A8%E5%85%88%E9%80%9A%E9%86%AB%E8%97%A5%E6%8B%9B%E8%82%A1%E7%B1%8C%E9%80%BE4.4%E5%84%84+%E5%85%A5%E5%A0%B4%E8%B2%BB3434%E5%85%83",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "放射性藥物公司先通醫藥(09941)今日起至11月19日招股，每股招股價介乎52元至68元，發售65 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565736",
+      "title": "跨市博弈丨一份關於存長期主義幻覺的備忘錄",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565736/%E8%B7%A8%E5%B8%82%E5%8D%9A%E5%BC%88%E4%B8%A8%E4%B8%80%E4%BB%BD%E9%97%9C%E6%96%BC%E5%AD%98%E9%95%B7%E6%9C%9F%E4%B8%BB%E7%BE%A9%E5%B9%BB%E8%A6%BA%E7%9A%84%E5%82%99%E5%BF%98%E9%8C%84",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "華爾街最成功的一句謊言，從來不是「我們與客戶利益一致」，而是「只要長線持有，終必穩贏」。 這句話最陰 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565733",
+      "title": "搏拳實錄丨牛仔為何前仆後繼",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565733/%E6%90%8F%E6%8B%B3%E5%AF%A6%E9%8C%84%E4%B8%A8%E7%89%9B%E4%BB%94%E7%82%BA%E4%BD%95%E5%89%8D%E4%BB%86%E5%BE%8C%E7%B9%BC",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "美國晶片頂尖企業輝達(Nvidia)前行政總裁黃仁勳事件，不但拖累輝達股價在華爾街急挫，個別在港上市 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565732",
+      "title": "多家醫藥公司公布有藥品納入國家醫保目錄",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565732/%E5%A4%9A%E5%AE%B6%E9%86%AB%E8%97%A5%E5%85%AC%E5%8F%B8%E5%85%AC%E5%B8%83%E6%9C%89%E8%97%A5%E5%93%81%E7%B4%8D%E5%85%A5%E5%9C%8B%E5%AE%B6%E9%86%AB%E4%BF%9D%E7%9B%AE%E9%8C%84",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "多家本港上市的醫藥股公布有藥品納入國家醫保目錄，包括遠大醫藥(00512)、派格生物醫藥(02565 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565728",
+      "title": "新世界供股丨大股東真金白銀出資 估計涉最多187億",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565728/%E6%96%B0%E4%B8%96%E7%95%8C%E4%BE%9B%E8%82%A1%E4%B8%A8%E5%A4%A7%E8%82%A1%E6%9D%B1%E7%9C%9F%E9%87%91%E7%99%BD%E9%8A%80%E5%87%BA%E8%B3%87+%E4%BC%B0%E8%A8%88%E6%B6%89%E6%9C%80%E5%A4%9A187%E5%84%84",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "新世界發展(00017)宣布供股集資249億元，供股由周大福企業及滙豐銀行擔任聯席牽頭包銷商，星展銀 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565724",
+      "title": "綠茶集團獨立非執董Mercier辭任 遭泰國DSI調查",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565724/%E7%B6%A0%E8%8C%B6%E9%9B%86%E5%9C%98%E7%8D%A8%E7%AB%8B%E9%9D%9E%E5%9F%B7%E8%91%A3Mercier%E8%BE%AD%E4%BB%BB+%E9%81%AD%E6%B3%B0%E5%9C%8BDSI%E8%AA%BF%E6%9F%A5",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "綠茶集團(06831)公布，上周五接獲獨立非執行董事Bruno Robert Mercier通知，泰 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565718",
+      "title": "新世界發展供股集資249億",
+      "url": "https://www.hkej.com/instantnews/stock/article/4565718/%E6%96%B0%E4%B8%96%E7%95%8C%E7%99%BC%E5%B1%95%E4%BE%9B%E8%82%A1%E9%9B%86%E8%B3%87249%E5%84%84",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "新世界發展(00017)公布，以1供11方式供股，每股供股價0.9元，以悉數包銷基準發行約276.8 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4565633",
@@ -3020,7 +2805,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4565622",
@@ -3040,7 +2825,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4565576",
@@ -3060,7 +2845,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4565539",
@@ -3080,7 +2865,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4565412",
@@ -3100,7 +2885,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4565423",
@@ -3120,7 +2905,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4565397",
@@ -3140,7 +2925,7 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4565037",
@@ -3160,7 +2945,27 @@
       "link_verified": true,
       "http_status": 200,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4564824",
+      "title": "恒指走勢丨三連跌再挫370點失兩萬四及20天線 全周累跌844點",
+      "url": "https://www.hkej.com/instantnews/stock/article/4564824/%E6%81%92%E6%8C%87%E8%B5%B0%E5%8B%A2%E4%B8%A8%E4%B8%89%E9%80%A3%E8%B7%8C%E5%86%8D%E6%8C%AB370%E9%BB%9E%E5%A4%B1%E5%85%A9%E8%90%AC%E5%9B%9B%E5%8F%8A20%E5%A4%A9%E7%B7%9A+%E5%85%A8%E5%91%A8%E7%B4%AF%E8%B7%8C844%E9%BB%9E",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "public_summary",
+      "summary": "美股隔晚續受壓，亞太區主要股市今早個別發展，港股延續過去兩日跌勢繼續尋底，恒指全日再跌370點，進一 ...",
+      "full_text_verified": false,
+      "article_access": "public_summary",
+      "link_verified": true,
+      "http_status": 200,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4564825",
@@ -3176,11 +2981,11 @@
       "text_access": "public_summary",
       "summary": "中國民營的商業航天業公司國星宇航(06935)首日掛牌，低見23.8元，較招股價24.9元，跌4.4 ...",
       "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4564769",
@@ -3196,11 +3001,11 @@
       "text_access": "public_summary",
       "summary": "美股隔晚續受壓，亞太區主要股市今早個別發展，惟港股延續過去兩日跌勢繼續尋底，大市再度失守兩萬四關口， ...",
       "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4564770",
@@ -3216,11 +3021,11 @@
       "text_access": "public_summary",
       "summary": "鍋圈(02517)第三季核心經營利潤下跌逾43%，股價下挫一成，暫時最多下挫10.9%，低見1.1元 ...",
       "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4564715",
@@ -3236,11 +3041,11 @@
       "text_access": "public_summary",
       "summary": "美股隔晚續受壓，亞太區主要股市今早個別發展，A股靠穩，惟港股延續過去兩日跌勢繼續尋底，恒指半日跌逾2 ...",
       "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4564694",
@@ -3256,11 +3061,11 @@
       "text_access": "public_summary",
       "summary": "美股隔晚續受壓，日韓台等亞太區主要股市今早向好，A股靠穩，惟港股延續過去兩日跌勢繼續尋底，恒指早段跌 ...",
       "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
       "article_id": "4564690",
@@ -3276,236 +3081,16 @@
       "text_access": "public_summary",
       "summary": "新秀麗(01910)公布業績兼計劃再回購股份，股價造好，暫時最多升7.8%，高見15.88元。 截至 ...",
       "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564679",
-      "title": "新世界傳擬供股集資最多250億",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564679/%E6%96%B0%E4%B8%96%E7%95%8C%E5%82%B3%E6%93%AC%E4%BE%9B%E8%82%A1%E9%9B%86%E8%B3%87%E6%9C%80%E5%A4%9A250%E5%84%84",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "彭博引述知情人士透露，新世界發展(00017)已聘請銀行準備供股，擬集資不超過250億元。 知情人士 ...",
-      "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564663",
-      "title": "異動股丨中芯升近半成 第三季多賺1.2倍",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564663/%E7%95%B0%E5%8B%95%E8%82%A1%E4%B8%A8%E4%B8%AD%E8%8A%AF%E5%8D%87%E8%BF%91%E5%8D%8A%E6%88%90+%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%A4%9A%E8%B3%BA1.2%E5%80%8D",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "中芯國際(00981)第三季多賺1.2倍，股價造好，暫時最多升4.9%，高見51.15元。 截至上午 ...",
-      "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564659",
-      "title": "新股上市丨國星宇航低開1.8%",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564659/%E6%96%B0%E8%82%A1%E4%B8%8A%E5%B8%82%E4%B8%A8%E5%9C%8B%E6%98%9F%E5%AE%87%E8%88%AA%E4%BD%8E%E9%96%8B1.8%25",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "中國民營的商業航天業公司國星宇航(06935)首日掛牌，開市報24.44元，較招股價24.9元，跌1 ...",
-      "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564647",
-      "title": "港股走勢丨恒指低開136點 科網股向淡",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564647/%E6%B8%AF%E8%82%A1%E8%B5%B0%E5%8B%A2%E4%B8%A8%E6%81%92%E6%8C%87%E4%BD%8E%E9%96%8B136%E9%BB%9E+%E7%A7%91%E7%B6%B2%E8%82%A1%E5%90%91%E6%B7%A1",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "美國債息再度抽升，加上黃仁勳宣布辭去輝達(Nvidia)行政總裁職務，美股隔晚續受壓，反映中國概念股 ...",
-      "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564644",
-      "title": "新世界發展停牌",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564644/%E6%96%B0%E4%B8%96%E7%95%8C%E7%99%BC%E5%B1%95%E5%81%9C%E7%89%8C",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "新世界發展(00017)停牌，以待公司發出有關若干內幕消息的公告。 該股停牌前報4.87元。 ...",
-      "full_text_verified": false,
-      "article_access": "public_summary",
-      "link_verified": true,
-      "http_status": 200,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564623",
-      "title": "中國黃金國際第三季多賺79%",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564623/%E4%B8%AD%E5%9C%8B%E9%BB%83%E9%87%91%E5%9C%8B%E9%9A%9B%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%A4%9A%E8%B3%BA79%25",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "中國黃金國際(02099)公布截至9月底止季度業績，股東應佔溢利2.52億元(美元．下同)，按年升7 ...",
-      "full_text_verified": false,
       "article_access": "not_checked",
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4563784",
-      "title": "價值工房丨新舊經濟業務互補 長和價值投資首選",
-      "url": "https://www.hkej.com/instantnews/stock/article/4563784/%E5%83%B9%E5%80%BC%E5%B7%A5%E6%88%BF%E4%B8%A8%E6%96%B0%E8%88%8A%E7%B6%93%E6%BF%9F%E6%A5%AD%E5%8B%99%E4%BA%92%E8%A3%9C+%E9%95%B7%E5%92%8C%E5%83%B9%E5%80%BC%E6%8A%95%E8%B3%87%E9%A6%96%E9%81%B8",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "10月底開始恒指見起色，雖從10月30日至11月5日見五連升，並且累升逾1800點，年初計起仍淨跌3 ...",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564616",
-      "title": "EJFQ信析丨資金泊入助破頂 歐股高追限小注",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564616/EJFQ%E4%BF%A1%E6%9E%90%E4%B8%A8%E8%B3%87%E9%87%91%E6%B3%8A%E5%85%A5%E5%8A%A9%E7%A0%B4%E9%A0%82+%E6%AD%90%E8%82%A1%E9%AB%98%E8%BF%BD%E9%99%90%E5%B0%8F%E6%B3%A8",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "華爾街股市近日焦點集中在輝達行政總裁黃仁勳事件及人工智能(AI)獨角獸Anthropic招股進入直路 ...",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564602",
-      "title": "恒指夜期丨收報23914點",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564602/%E6%81%92%E6%8C%87%E5%A4%9C%E6%9C%9F%E4%B8%A8%E6%94%B6%E5%A0%B123914%E9%BB%9E",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "夜市期指收報23914點，跌70點，較昨日恒指收市24008點，低水95點，成交14710張。 夜市 ...",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564451",
-      "title": "新股IPO丨國星宇航一手中籤率60%",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564451/%E6%96%B0%E8%82%A1IPO%E4%B8%A8%E5%9C%8B%E6%98%9F%E5%AE%87%E8%88%AA%E4%B8%80%E6%89%8B%E4%B8%AD%E7%B1%A4%E7%8E%8760%25",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "中國民營的商業航天業公司國星宇航(06935)明日掛牌，配發結果顯示，每股以24.9元定價，所得款項 ...",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564452",
-      "title": "恒指夜期丨報24064 升80點",
-      "url": "https://www.hkej.com/instantnews/stock/article/4564452/%E6%81%92%E6%8C%87%E5%A4%9C%E6%9C%9F%E4%B8%A8%E5%A0%B124064+%E5%8D%8780%E9%BB%9E",
-      "source_sections": [
-        "instant_stock"
-      ],
-      "publication_time": "",
-      "publication_time_verified": false,
-      "publication_precision": "",
-      "publication_evidence": "",
-      "text_access": "public_summary",
-      "summary": "夜市期貨造好，截至晚上約10時29分，11月期指夜市最新報24064點，升80點或0.33%，高水5 ...",
-      "full_text_verified": false,
-      "article_access": "not_checked",
-      "link_verified": false,
-      "http_status": null,
-      "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
-    },
-    {
-      "article_id": "4564504",
-      "title": "市建局削賠償 舊樓價值動搖",
-      "url": "https://www.hkej.com/dailynews/finnews/article/4564504/%E5%B8%82%E5%BB%BA%E5%B1%80%E5%89%8A%E8%B3%A0%E5%84%9F+%E8%88%8A%E6%A8%93%E5%83%B9%E5%80%BC%E5%8B%95%E6%90%96",
+      "article_id": "4565872",
+      "title": "康方生物美合作夥伴 抗癌藥遭FDA拒批",
+      "url": "https://www.hkej.com/instantnews/international/article/4565872/%E5%BA%B7%E6%96%B9%E7%94%9F%E7%89%A9%E7%BE%8E%E5%90%88%E4%BD%9C%E5%A4%A5%E4%BC%B4+%E6%8A%97%E7%99%8C%E8%97%A5%E9%81%ADFDA%E6%8B%92%E6%89%B9",
       "source_sections": [
         "instant_stock"
       ],
@@ -3520,12 +3105,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565652",
-      "title": "維港泳今早舉行 海陸交通有特別安排",
-      "url": "https://www.hkej.com/instantnews/current/article/4565652/%E7%B6%AD%E6%B8%AF%E6%B3%B3%E4%BB%8A%E6%97%A9%E8%88%89%E8%A1%8C+%E6%B5%B7%E9%99%B8%E4%BA%A4%E9%80%9A%E6%9C%89%E7%89%B9%E5%88%A5%E5%AE%89%E6%8E%92",
+      "article_id": "4565881",
+      "title": "FT:黃仁勳獲盟友支持 密謀重返輝達任CEO",
+      "url": "https://www.hkej.com/instantnews/international/article/4565881/FT%3A%E9%BB%83%E4%BB%81%E5%8B%B3%E7%8D%B2%E7%9B%9F%E5%8F%8B%E6%94%AF%E6%8C%81+%E5%AF%86%E8%AC%80%E9%87%8D%E8%BF%94%E8%BC%9D%E9%81%94%E4%BB%BBCEO",
       "source_sections": [
         "instant_stock"
       ],
@@ -3540,12 +3125,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565653",
-      "title": "謝鋒:中美應共同促進亞太經濟開放繁榮",
-      "url": "https://www.hkej.com/instantnews/current/article/4565653/%E8%AC%9D%E9%8B%92%3A%E4%B8%AD%E7%BE%8E%E6%87%89%E5%85%B1%E5%90%8C%E4%BF%83%E9%80%B2%E4%BA%9E%E5%A4%AA%E7%B6%93%E6%BF%9F%E9%96%8B%E6%94%BE%E7%B9%81%E6%A6%AE",
+      "article_id": "4565882",
+      "title": "ULA發射Vulcan火箭失敗 40衞星未能入軌",
+      "url": "https://www.hkej.com/instantnews/current/article/4565882/ULA%E7%99%BC%E5%B0%84Vulcan%E7%81%AB%E7%AE%AD%E5%A4%B1%E6%95%97+40%E8%A1%9E%E6%98%9F%E6%9C%AA%E8%83%BD%E5%85%A5%E8%BB%8C",
       "source_sections": [
         "instant_stock"
       ],
@@ -3560,12 +3145,12 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     },
     {
-      "article_id": "4565654",
-      "title": "港珠澳大橋香港段半馬拉松今早舉行",
-      "url": "https://www.hkej.com/instantnews/current/article/4565654/%E6%B8%AF%E7%8F%A0%E6%BE%B3%E5%A4%A7%E6%A9%8B%E9%A6%99%E6%B8%AF%E6%AE%B5%E5%8D%8A%E9%A6%AC%E6%8B%89%E6%9D%BE%E4%BB%8A%E6%97%A9%E8%88%89%E8%A1%8C",
+      "article_id": "4565875",
+      "title": "彭博：輝達遊說台灣放生涉走私晶片經理",
+      "url": "https://www.hkej.com/instantnews/current/article/4565875/%E5%BD%AD%E5%8D%9A%EF%BC%9A%E8%BC%9D%E9%81%94%E9%81%8A%E8%AA%AA%E5%8F%B0%E7%81%A3%E6%94%BE%E7%94%9F%E6%B6%89%E8%B5%B0%E7%A7%81%E6%99%B6%E7%89%87%E7%B6%93%E7%90%86",
       "source_sections": [
         "instant_stock"
       ],
@@ -3580,23 +3165,143 @@
       "link_verified": false,
       "http_status": null,
       "error": "",
-      "fetched_at_utc": "2026-11-15T02:02:07.448608+00:00"
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565874",
+      "title": "美財長：輝達新CEO要從外部尋找",
+      "url": "https://www.hkej.com/instantnews/international/article/4565874/%E7%BE%8E%E8%B2%A1%E9%95%B7%EF%BC%9A%E8%BC%9D%E9%81%94%E6%96%B0CEO%E8%A6%81%E5%BE%9E%E5%A4%96%E9%83%A8%E5%B0%8B%E6%89%BE",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565885",
+      "title": "美與盟友簽署協議保護AI供應鏈抗中國",
+      "url": "https://www.hkej.com/instantnews/current/article/4565885/%E7%BE%8E%E8%88%87%E7%9B%9F%E5%8F%8B%E7%B0%BD%E7%BD%B2%E5%8D%94%E8%AD%B0%E4%BF%9D%E8%AD%B7AI%E4%BE%9B%E6%87%89%E9%8F%88%E6%8A%97%E4%B8%AD%E5%9C%8B",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565878",
+      "title": "黃仁勳到國會作證時間仍待定 唯不用傳票",
+      "url": "https://www.hkej.com/instantnews/current/article/4565878/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%88%B0%E5%9C%8B%E6%9C%83%E4%BD%9C%E8%AD%89%E6%99%82%E9%96%93%E4%BB%8D%E5%BE%85%E5%AE%9A+%E5%94%AF%E4%B8%8D%E7%94%A8%E5%82%B3%E7%A5%A8",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565883",
+      "title": "堪薩斯儲銀總裁指通脹過高要採取行動",
+      "url": "https://www.hkej.com/instantnews/international/article/4565883/%E5%A0%AA%E8%96%A9%E6%96%AF%E5%84%B2%E9%8A%80%E7%B8%BD%E8%A3%81%E6%8C%87%E9%80%9A%E8%84%B9%E9%81%8E%E9%AB%98%E8%A6%81%E6%8E%A1%E5%8F%96%E8%A1%8C%E5%8B%95",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565876",
+      "title": "愛沙尼亞12月起關閉與俄羅斯邊境口岸",
+      "url": "https://www.hkej.com/instantnews/current/article/4565876/%E6%84%9B%E6%B2%99%E5%B0%BC%E4%BA%9E12%E6%9C%88%E8%B5%B7%E9%97%9C%E9%96%89%E8%88%87%E4%BF%84%E7%BE%85%E6%96%AF%E9%82%8A%E5%A2%83%E5%8F%A3%E5%B2%B8",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
+    },
+    {
+      "article_id": "4565884",
+      "title": "伊朗海軍稱油輪在霍爾木茲海峽觸雷起火",
+      "url": "https://www.hkej.com/instantnews/current/article/4565884/%E4%BC%8A%E6%9C%97%E6%B5%B7%E8%BB%8D%E7%A8%B1%E6%B2%B9%E8%BC%AA%E5%9C%A8%E9%9C%8D%E7%88%BE%E6%9C%A8%E8%8C%B2%E6%B5%B7%E5%B3%BD%E8%A7%B8%E9%9B%B7%E8%B5%B7%E7%81%AB",
+      "source_sections": [
+        "instant_stock"
+      ],
+      "publication_time": "",
+      "publication_time_verified": false,
+      "publication_precision": "",
+      "publication_evidence": "",
+      "text_access": "headline_only",
+      "summary": "",
+      "full_text_verified": false,
+      "article_access": "not_checked",
+      "link_verified": false,
+      "http_status": null,
+      "error": "",
+      "fetched_at_utc": "2026-11-16T02:19:14.449944+00:00"
     }
   ],
-  "duplicates_removed": 78,
+  "duplicates_removed": 92,
   "detail_limit": 40,
   "article_limit": 180,
   "truncated": false,
-  "count": 176,
+  "count": 161,
   "links_verified": 40,
   "publication_dates_verified": 20,
   "article_dates": {
-    "2026-11-14": 20,
-    "unknown": 156
+    "2026-11-16": 20,
+    "unknown": 141
   },
   "access_counts": {
-    "public_summary": 61,
-    "headline_only": 115
+    "public_summary": 67,
+    "headline_only": 94
   },
   "source_success_rate": 1.0
 }
