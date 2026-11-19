@@ -1,18 +1,18 @@
 # HKEJ public news collection
 
-Collected: 2026-11-18T03:47:13.881482+00:00 / HKT 2026-11-18
-Result: **partial**; unique articles: **171**
+Collected: 2026-11-19T03:45:08.234547+00:00 / HKT 2026-11-19
+Result: **partial**; unique articles: **175**
 
 | Source | Status | Articles |
 |---|---|---:|
-| daily_toc | success | 135 |
-| daily_finnews | success | 33 |
+| daily_toc | success | 139 |
+| daily_finnews | success | 37 |
 | instant_stock | success | 36 |
 
 Verified publication dates: 20
-Dates (HKT): `{"2026-11-18": 20, "unknown": 151}`
+Dates (HKT): `{"2026-11-19": 20, "unknown": 155}`
 Article links visited successfully: 40
-Access: `{"public_summary": 65, "headline_only": 106}`
+Access: `{"public_summary": 69, "headline_only": 106}`
 Errors: 0. See latest.json and collection.log.
 
 Collection date is not article publication date. Unchecked links are not verified.
