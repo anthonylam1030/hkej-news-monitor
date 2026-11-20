@@ -1,11 +1,11 @@
 {
-  "run_id": 44453576096,
+  "run_id": 44669103032,
   "run_attempt": "1",
-  "run_url": "https://github.com/anthonylam1030/hkej-news-monitor/actions/runs/44453576096",
-  "artifact_url": "https://github.com/anthonylam1030/hkej-news-monitor/actions/runs/44453576096/artifacts/14496692454",
+  "run_url": "https://github.com/anthonylam1030/hkej-news-monitor/actions/runs/44669103032",
+  "artifact_url": "https://github.com/anthonylam1030/hkej-news-monitor/actions/runs/44669103032/artifacts/14598154535",
   "status": "success",
   "collection_status": "partial",
-  "article_count": 175,
-  "finished_at_utc": "2026-11-19T03:46:32.309Z",
-  "commit_sha": "08f7fa9cadea253637ac9fffdf66928599a79a13"
+  "article_count": 173,
+  "finished_at_utc": "2026-11-20T03:40:44.441Z",
+  "commit_sha": "f9659eca3e6a321e97d5abdaac673c6af5eb8745"
 }
